@@ -307,6 +307,87 @@ body[data-server="delta"] #live .live-copy h3{color:#fff0f2!important}
 @media(min-width:480px) and (max-width:760px){.merch-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.merch-card:last-child{grid-column:1/-1}.merch-art{height:190px}.merch-body{padding:15px}.merch-body h3{font-size:15px}.merch-bottom{align-items:flex-start;flex-direction:column}.merch-bottom .btn{width:100%}.merch-bottom strong{font-size:19px}}
 @media(max-width:479px){.merch-grid{grid-template-columns:1fr;gap:14px}.merch-art{height:205px}.merch-bottom{flex-direction:row;align-items:center}.merch-bottom .btn{width:auto}.hero{padding-top:40px;padding-bottom:42px}.hero h1{font-size:clamp(49px,15vw,68px)}.hero-photo img{height:245px}.section{padding:42px 0}.section-head{margin-bottom:23px}.live-copy{padding:24px}.ticket{padding:23px}.server-switch{padding:9px 10px;font-size:8px}.logo{font-size:17px}}
 
+
+/* CLEAN LABELS + COMPLETE DELTAMINE RED PALETTE + LIGHTWEIGHT MOTION */
+.merch-card:nth-child(1) .merch-art:before,
+.merch-card:nth-child(2) .merch-art:before,
+.merch-card:nth-child(3) .merch-art:before,
+.gate-card:first-child:after,
+.gate-card:nth-child(2):after{display:none!important;content:none!important}
+
+/* Delta: tint the actual hero artwork and every server-choice state red */
+body[data-server="delta"] .hero-photo img{
+  filter:grayscale(.22) sepia(.42) hue-rotate(300deg) saturate(1.55) contrast(1.08) brightness(.78)!important;
+}
+body[data-server="delta"] .hero-photo:before{
+  background:linear-gradient(135deg,#ff344f99,#ff344f20 55%,#ff788855)!important;
+  opacity:.72!important;
+}
+body[data-server="delta"] .hero-photo:after{
+  border-color:#ff344f70!important;
+  color:#ffc0c8!important;
+  background:#16070be8!important;
+}
+body[data-server="delta"] .hero-photo .photo-label{
+  border-color:#ff344f90!important;
+  color:#ffd0d5!important;
+  background:#16070be8!important;
+}
+body[data-server="delta"] .hero-photo .photo-label:before{
+  background:#ff5269!important;
+  box-shadow:0 0 10px #ff344f!important;
+}
+body[data-server="delta"] .gate-card,
+body[data-server="delta"] .gate-card:first-child,
+body[data-server="delta"] .gate-card:nth-child(2){
+  border-color:#ff344f90!important;
+  background:linear-gradient(145deg,#35131e,#10070b)!important;
+  box-shadow:inset 0 0 35px #ff344f0c,0 12px 35px #0008!important;
+}
+body[data-server="delta"] .gate-card:before{
+  border-color:#ff526970!important;
+  box-shadow:0 0 0 18px #ff344f12,0 0 0 38px #ff344f09!important;
+}
+body[data-server="delta"] .gate-card small,
+body[data-server="delta"] .gate-card em{color:#ff9aa7!important}
+body[data-server="delta"] .gate-card span{color:#d5b9be!important}
+body[data-server="delta"] .gate-card:hover{
+  border-color:#ff7888!important;
+  background:linear-gradient(145deg,#491522,#1a090f)!important;
+  box-shadow:0 18px 48px #000a,0 0 30px #ff344f30!important;
+}
+body[data-server="delta"] .gate-card:focus-visible{
+  outline:2px solid #ff7888!important;outline-offset:3px;
+}
+body[data-server="delta"] .server-switch{
+  color:#ff9aa7!important;border-color:#ff344f90!important;background:#ff344f12!important;
+}
+
+/* Subtle motion: transform and opacity only, avoiding expensive repaint effects */
+@keyframes n9-float{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-7px,0)}}
+@keyframes n9-glow{0%,100%{opacity:.42;transform:scale(.985)}50%{opacity:.78;transform:scale(1.015)}}
+@keyframes n9-beam{0%,100%{opacity:.32;transform:rotate(28deg) translate3d(0,-2%,0)}50%{opacity:.8;transform:rotate(28deg) translate3d(0,2%,0)}}
+@keyframes n9-reveal{from{opacity:.55;transform:translate3d(0,12px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+.hero-photo{animation:n9-reveal .8s cubic-bezier(.2,.8,.2,1) both!important}
+.hero-photo:before{animation:n9-glow 7s ease-in-out infinite!important}
+.hero .eyebrow{animation:n9-reveal .65s ease-out both!important}
+.hero h1{animation:n9-reveal .8s .08s ease-out both!important}
+.hero .lead{animation:n9-reveal .8s .16s ease-out both!important}
+.hero .buttons{animation:n9-reveal .8s .24s ease-out both!important}
+.live-word{animation:n9-float 5.5s ease-in-out infinite!important}
+.live-art:before{animation:n9-beam 6s ease-in-out infinite!important}
+.live-art:after{animation:n9-beam 7s ease-in-out -2s infinite!important}
+.voxel-head{animation:n9-float 6s ease-in-out infinite!important}
+.merch-card:nth-child(2) .voxel-head{animation-delay:-2s!important}
+.signature-art{animation:n9-glow 4.5s ease-in-out infinite!important}
+.gate-card:hover,.btn:hover,.server-switch:hover{transform:translate3d(0,-3px,0)!important}
+.btn,.server-switch,.gate-card,.merch-card{transition:transform .22s ease,background-color .22s ease,border-color .22s ease,box-shadow .22s ease!important}
+@media(prefers-reduced-motion:reduce){
+ .hero-photo,.hero-photo:before,.hero .eyebrow,.hero h1,.hero .lead,.hero .buttons,
+ .live-word,.live-art:before,.live-art:after,.voxel-head,.signature-art{animation:none!important}
+ .btn,.server-switch,.gate-card,.merch-card{transition:none!important}
+}
+
 </style></head>
 <body>
 
