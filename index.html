@@ -290,6 +290,23 @@ body[data-server="delta"] .live-panel{border-color:#ff344f90!important;box-shado
 body[data-server="delta"] #live .eyebrow{color:#ff9aa7!important}
 body[data-server="delta"] #live .live-copy h3{color:#fff0f2!important}
 
+
+/* INVENTORY DROP + WORLD TELEMETRY + MOBILE REFINEMENT */
+.merch-card{background:linear-gradient(145deg,#141b12,#080c09)!important}
+.merch-art{background-image:linear-gradient(90deg,#bdff4208 1px,transparent 1px),linear-gradient(#bdff4208 1px,transparent 1px),radial-gradient(circle at 50% 50%,#bdff382e,transparent 60%),linear-gradient(145deg,#202a1b,#090c09)!important;background-size:22px 22px,22px 22px,auto,auto!important}
+.merch-card:nth-child(1) .merch-art:before,.merch-card:nth-child(2) .merch-art:before,.merch-card:nth-child(3) .merch-art:before{position:absolute;z-index:2;top:17px;left:17px;padding:6px 9px;border:1px solid;font-size:8px;font-weight:900;letter-spacing:.16em;background:#070907d9}
+.merch-card:nth-child(1) .merch-art:before{content:"RARE · 01";color:#c5e99a;border-color:#c5e99a70}
+.merch-card:nth-child(2) .merch-art:before{content:"EPIC · 02";color:#c7a6ff;border-color:#c7a6ff70}
+.merch-card:nth-child(3) .merch-art:before{content:"LEGENDARY · 03";color:#ffe28c;border-color:#ffe28c70}
+.merch-body:after{content:"N9 INVENTORY / LIMITED DROP";display:block;margin-top:13px;padding-top:10px;border-top:1px solid #bdff4220;color:#84917c;font-size:8px;font-weight:900;letter-spacing:.16em}
+.hero-photo .photo-label{display:flex;align-items:center;gap:8px}
+.hero-photo .photo-label:before{content:"";width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:var(--acid);box-shadow:0 0 9px var(--acid)}
+.gate-card:first-child:after,.gate-card:nth-child(2):after{position:absolute;right:17px;bottom:17px;font-size:8px;letter-spacing:.16em;color:#9eaa96;opacity:.8}
+.gate-card:first-child:after{content:"DIMENSION / 01"}
+.gate-card:nth-child(2):after{content:"DIMENSION / 02";color:#ff9aa7}
+@media(min-width:480px) and (max-width:760px){.merch-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.merch-card:last-child{grid-column:1/-1}.merch-art{height:190px}.merch-body{padding:15px}.merch-body h3{font-size:15px}.merch-bottom{align-items:flex-start;flex-direction:column}.merch-bottom .btn{width:100%}.merch-bottom strong{font-size:19px}}
+@media(max-width:479px){.merch-grid{grid-template-columns:1fr;gap:14px}.merch-art{height:205px}.merch-bottom{flex-direction:row;align-items:center}.merch-bottom .btn{width:auto}.hero{padding-top:40px;padding-bottom:42px}.hero h1{font-size:clamp(49px,15vw,68px)}.hero-photo img{height:245px}.section{padding:42px 0}.section-head{margin-bottom:23px}.live-copy{padding:24px}.ticket{padding:23px}.server-switch{padding:9px 10px;font-size:8px}.logo{font-size:17px}}
+
 </style></head>
 <body>
 
