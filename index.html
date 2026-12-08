@@ -2,7 +2,13 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#070907"><meta name="description" content="NINE ANGEL — Minecraft concert on Third Planet and DeltaMine servers. KAI ANGEL × 9MICE.">\n<meta property="og:type" content="website">\n<meta property="og:title" content="NINE ANGEL — Third Planet × DeltaMine">\n<meta property="og:description" content="Minecraft concert KAI ANGEL × 9MICE. Choose your server: Third Planet or DeltaMine.">\n<meta name="twitter:card" content="summary">\n<meta name="twitter:title" content="NINE ANGEL — Third Planet × DeltaMine">\n<meta name="twitter:description" content="Minecraft concert KAI ANGEL × 9MICE on Third Planet and DeltaMine.">
+<meta name="theme-color" content="#070907"><meta name="description" content="NINE ANGEL — Minecraft concert on Third Planet and DeltaMine servers. KAI ANGEL × 9MICE.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NINE ANGEL — Third Planet × DeltaMine">
+<meta property="og:description" content="Minecraft concert KAI ANGEL × 9MICE. Choose your server: Third Planet or DeltaMine.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="NINE ANGEL — Third Planet × DeltaMine">
+<meta name="twitter:description" content="Minecraft concert KAI ANGEL × 9MICE on Third Planet and DeltaMine.">
 <title>NINE ANGEL — Third Planet × DeltaMine | NINEVERSE</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -441,6 +447,202 @@ body[data-server="delta"] .server-gate .gate-card:active{
 body[data-server="delta"] .server-gate .gate-card small,
 body[data-server="delta"] .server-gate .gate-card em{color:#ff9aa7!important;text-shadow:0 0 12px #ff344f55}
 body[data-server="delta"] .server-gate .gate-card em:after{color:#ff7888!important}
+
+/* THIRD PLANET = ELECTRIC BLUE / DELTAMINE = RED */
+body[data-server="planet"]{
+ --bg:#050a14;--surface:#0c1625;--surface2:#101e31;
+ --line:#3295ff45;--acid:#4da6ff;--acid2:#b8ddff;
+ --white:#f2f7ff;--muted:#9aacc4;
+ background-color:#050a14!important;
+ background-image:radial-gradient(ellipse at 75% -10%,#102d50 0,transparent 38%),radial-gradient(ellipse at 5% 48%,#10274388 0,transparent 35%),linear-gradient(180deg,#050a14,#07101d 48%,#040811)!important;
+}
+body[data-server="planet"]::before{
+ opacity:.2!important;
+ background-image:linear-gradient(#4da6ff12 1px,transparent 1px),linear-gradient(90deg,#4da6ff12 1px,transparent 1px)!important;
+}
+body[data-server="planet"] ::selection{background:#4da6ff!important;color:#04101f!important}
+body[data-server="planet"] .logo b,
+body[data-server="planet"] nav a:hover,
+body[data-server="planet"] .eyebrow,
+body[data-server="planet"] h1 span,
+body[data-server="planet"] .merch-bottom strong,
+body[data-server="planet"] .ticket-price,
+body[data-server="planet"] .total strong{color:#69b5ff!important}
+body[data-server="planet"] h1 span{
+ background:linear-gradient(100deg,#2588ef 0%,#d1eaff 42%,#4da6ff 65%,#a9d8ff 100%)!important;
+ background-size:220% auto!important;background-clip:text!important;-webkit-background-clip:text!important;color:transparent!important;
+}
+body[data-server="planet"] .hero .eyebrow,
+body[data-server="planet"] .event-date,
+body[data-server="planet"] .photo-label,
+body[data-server="planet"] header,
+body[data-server="planet"] .live-panel,
+body[data-server="planet"] .merch-card,
+body[data-server="planet"] .ticket,
+body[data-server="planet"] .faq-item,
+body[data-server="planet"] footer{border-color:#3295ff55!important}
+body[data-server="planet"] header{
+ background:#060d18d9!important;
+ box-shadow:0 8px 28px #0008,0 1px 0 #3295ff22!important;
+}
+body[data-server="planet"] header:after{
+ display:block!important;background:linear-gradient(90deg,transparent,#2588ef,#a8d7ff,#2588ef,transparent)!important;opacity:.9!important;
+}
+body[data-server="planet"] nav a:after{background:#4da6ff!important}
+body[data-server="planet"] .nav-cta,
+body[data-server="planet"] .server-switch{
+ color:#8bc8ff!important;border-color:#3295ff90!important;background:#2588ef14!important;
+}
+body[data-server="planet"] .nav-cta:hover,
+body[data-server="planet"] .server-switch:hover{
+ background:#2588ef26!important;box-shadow:0 0 25px #2588ef44!important;
+}
+body[data-server="planet"] .btn.primary{
+ border-color:#4da6ff!important;
+ background:linear-gradient(110deg,#176ac5,#75bdff)!important;
+ color:#04101f!important;
+ box-shadow:0 6px 25px #2588ef35!important;
+}
+body[data-server="planet"] .btn:hover,
+body[data-server="planet"] .nav-cta:hover{
+ box-shadow:0 0 25px #2588ef45!important;
+}
+body[data-server="planet"] .hero-photo:before{
+ background:linear-gradient(140deg,#2588efb5,transparent 42%,#75bdff70)!important;
+}
+body[data-server="planet"] .hero-photo img{border-color:#4da6ff80!important}
+body[data-server="planet"] .hero-photo .photo-label{
+ color:#c8e6ff!important;background:#06101eeb!important;
+}
+body[data-server="planet"] .hero-photo .photo-label:before{
+ background:#69b5ff!important;box-shadow:0 0 10px #2588ef!important;
+}
+body[data-server="planet"] .section:before{
+ background:linear-gradient(90deg,transparent,#3295ff35,transparent)!important;
+}
+body[data-server="planet"] .section h2:after{
+ background:linear-gradient(90deg,#4da6ff,transparent)!important;box-shadow:0 0 14px #3295ff70!important;
+}
+body[data-server="planet"] .live-panel{
+ background:linear-gradient(120deg,#0d1d32,#080e18)!important;
+ box-shadow:0 22px 70px #0007!important;
+}
+body[data-server="planet"] .live-panel:hover{
+ border-color:#69b5ff!important;box-shadow:0 30px 90px #0009,0 0 45px #2588ef20!important;
+}
+body[data-server="planet"] .live-art{
+ background:radial-gradient(ellipse at 50% 70%,#2588ef55,transparent 60%),linear-gradient(145deg,#122b49,#080d17)!important;
+}
+body[data-server="planet"] .live-art:before,
+body[data-server="planet"] .live-art:after{
+ background:linear-gradient(transparent,#4da6ff,#b8ddff,transparent)!important;
+}
+body[data-server="planet"] .live-word{text-shadow:0 0 35px #2588ef88!important}
+body[data-server="planet"] .live-word b{color:#69b5ff!important}
+body[data-server="planet"] .mic{
+ background:linear-gradient(90deg,#263d59,#d8ebff,#263d59)!important;
+ filter:drop-shadow(0 0 10px #4da6ff99)!important;
+}
+body[data-server="planet"] .mic:before{
+ background:linear-gradient(90deg,#263d59,#d8ebff,#263d59)!important;
+ box-shadow:0 0 20px #4da6ff99!important;
+}
+body[data-server="planet"] .merch-card{
+ background:linear-gradient(145deg,#101f33,#070d17)!important;
+}
+body[data-server="planet"] .merch-card:hover{
+ border-color:#69b5ff!important;
+ box-shadow:0 24px 60px #000a,0 0 30px #2588ef25!important;
+}
+body[data-server="planet"] .merch-art{
+ background-image:linear-gradient(90deg,#4da6ff12 1px,transparent 1px),linear-gradient(#4da6ff12 1px,transparent 1px),radial-gradient(circle at 50% 50%,#2588ef3d,transparent 60%),linear-gradient(145deg,#173354,#080e18)!important;
+}
+body[data-server="planet"] .merch-art:after{border-color:#4da6ff45!important}
+body[data-server="planet"] .merch-art small{color:#c8e6ff!important}
+body[data-server="planet"] .signature-art{filter:drop-shadow(0 0 16px #2588ef75)!important}
+body[data-server="planet"] .signature-art path{stroke:#69b5ff!important}
+body[data-server="planet"] .merch-body:after{border-color:#3295ff35!important;color:#91a9c5!important}
+body[data-server="planet"] .ticket{
+ border-color:#4da6ff85!important;
+ background:radial-gradient(circle at 90% 0%,#2588ef35,transparent 42%),linear-gradient(145deg,#122641,#080e18)!important;
+}
+body[data-server="planet"] .ticket:after{
+ border-color:#4da6ff55!important;
+ box-shadow:0 0 0 18px #2588ef12,0 0 0 38px #2588ef0a!important;
+}
+body[data-server="planet"] .faq-item{border-bottom-color:#3295ff45!important}
+body[data-server="planet"] footer{border-top-color:#3295ff55!important}
+body[data-server="planet"] .modal{
+ background:#020812ed!important;
+}
+body[data-server="planet"] .modal-box{
+ border-color:#4da6ff90!important;
+ background:linear-gradient(145deg,#122641,#080e18)!important;
+ box-shadow:0 24px 100px #000d,0 0 40px #2588ef25!important;
+}
+body[data-server="planet"] .close{color:#eaf5ff!important}
+body[data-server="planet"] .field{color:#b8ddff!important}
+body[data-server="planet"] .field input{
+ border-color:#3295ff80!important;background:#050d19!important;
+}
+body[data-server="planet"] .field input:focus{
+ border-color:#69b5ff!important;box-shadow:0 0 0 3px #2588ef35!important;
+}
+body[data-server="planet"] .warning{
+ border-left-color:#4da6ff!important;background:#2588ef18!important;color:#d9ecff!important;
+}
+body[data-server="planet"] .total{border-color:#3295ff55!important}
+body[data-server="planet"] .event-date{
+ border-color:#3295ff85!important;border-left-color:#4da6ff!important;
+ background:linear-gradient(100deg,#2588ef25,#2588ef08)!important;
+}
+body[data-server="planet"] .event-date span,
+body[data-server="planet"] .event-date i{color:#8bc8ff!important}
+body[data-server="planet"] .scroll-progress{
+ background:linear-gradient(90deg,#176ac5,#b8ddff)!important;box-shadow:0 0 15px #4da6ff!important;
+}
+body[data-server="planet"] .pointer-aura{
+ background:radial-gradient(circle,#4da6ff18,transparent 68%)!important;
+}
+body[data-server="planet"] .server-gate{
+ background:radial-gradient(ellipse at 50% 0%,#14375d 0,transparent 58%),radial-gradient(ellipse at 100% 100%,#102642 0,transparent 50%),#040811f7!important;
+}
+body[data-server="planet"] .gate-mark{color:#8bc8ff!important;text-shadow:0 0 18px #2588ef55}
+body[data-server="planet"] .gate-card,
+body[data-server="planet"] .gate-card:first-child,
+body[data-server="planet"] .gate-card:nth-child(2){
+ border-color:#3295ff90!important;background:linear-gradient(145deg,#122b49,#080e18)!important;
+ box-shadow:inset 0 0 35px #2588ef12,0 12px 35px #0009!important;
+}
+body[data-server="planet"] .gate-card:before{
+ border-color:#4da6ff70!important;box-shadow:0 0 0 18px #2588ef15,0 0 0 38px #2588ef0b!important;
+}
+body[data-server="planet"] .gate-card:after{
+ background:radial-gradient(circle at var(--mx,50%) var(--my,50%),#2588ef35,transparent 58%)!important;
+}
+body[data-server="planet"] .gate-card small,
+body[data-server="planet"] .gate-card em{color:#8bc8ff!important;text-shadow:0 0 12px #2588ef55}
+body[data-server="planet"] .gate-card:hover,
+body[data-server="planet"] .gate-card:focus-visible,
+body[data-server="planet"] .gate-card:active{
+ border-color:#b8ddff!important;background:linear-gradient(145deg,#19416b,#0b1728)!important;
+ box-shadow:0 18px 48px #000a,0 0 34px #2588ef40,inset 0 0 24px #2588ef12!important;
+}
+
+/* First server selection: each card previews its own palette before a server is chosen */
+body:not([data-server]) .server-gate{background:radial-gradient(ellipse at 20% 30%,#12345a55,transparent 45%),radial-gradient(ellipse at 80% 75%,#50152255,transparent 45%),#05070c!important}
+body:not([data-server]) .server-gate .gate-mark{color:#eaf2ff!important}
+body:not([data-server]) .server-gate .gate-card:first-child{border-color:#3295ff90!important;background:linear-gradient(145deg,#122b49,#080e18)!important}
+body:not([data-server]) .server-gate .gate-card:first-child small,
+body:not([data-server]) .server-gate .gate-card:first-child em{color:#8bc8ff!important}
+body:not([data-server]) .server-gate .gate-card:first-child:before{border-color:#4da6ff70!important;box-shadow:0 0 0 18px #2588ef15,0 0 0 38px #2588ef0b!important}
+body:not([data-server]) .server-gate .gate-card:first-child:after{background:radial-gradient(circle at var(--mx,50%) var(--my,50%),#2588ef35,transparent 58%)!important}
+body:not([data-server]) .server-gate .gate-card:nth-child(2){border-color:#ff344f90!important;background:linear-gradient(145deg,#35131e,#10070b)!important}
+body:not([data-server]) .server-gate .gate-card:nth-child(2) small,
+body:not([data-server]) .server-gate .gate-card:nth-child(2) em{color:#ff9aa7!important}
+body:not([data-server]) .server-gate .gate-card:nth-child(2):before{border-color:#ff526970!important;box-shadow:0 0 0 18px #ff344f15,0 0 0 38px #ff344f0b!important}
+body:not([data-server]) .server-gate .gate-card:nth-child(2):after{background:radial-gradient(circle at var(--mx,50%) var(--my,50%),#ff344f35,transparent 58%)!important}
+
 </style></head>
 <body>
 
