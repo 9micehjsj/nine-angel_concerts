@@ -825,6 +825,141 @@ body:not([data-server]) .server-gate .gate-card:nth-child(2):focus-visible{
  box-shadow:0 18px 48px #000a,0 0 34px #ff344f40!important;
 }
 
+
+/* FINAL FIX: black server selection panel, blue Third Planet, red DeltaMine */
+body:not([data-server]) .server-gate,
+body[data-server="planet"] .server-gate,
+body[data-server="delta"] .server-gate{
+ background:#020305!important;
+ background-image:none!important;
+}
+body:not([data-server]) .server-gate .gate-inner,
+body[data-server="planet"] .server-gate .gate-inner,
+body[data-server="delta"] .server-gate .gate-inner{
+ padding:clamp(22px,4vw,38px)!important;
+ border:1px solid #26384b!important;
+ border-radius:14px!important;
+ background:#050608!important;
+ box-shadow:0 24px 90px #000d,0 0 55px #000!important;
+}
+body:not([data-server]) .server-gate .gate-mark,
+body[data-server="planet"] .server-gate .gate-mark{color:#70bdff!important;text-shadow:0 0 15px #2588ef66!important}
+body[data-server="delta"] .server-gate .gate-mark{color:#ff8797!important;text-shadow:0 0 15px #ff344f55!important}
+body:not([data-server]) .server-gate .gate-inner h2,
+body[data-server="planet"] .server-gate .gate-inner h2,
+body[data-server="delta"] .server-gate .gate-inner h2{
+ display:inline-block;
+ padding:13px 20px!important;
+ border:1px solid #202936!important;
+ border-radius:7px!important;
+ background:#020304!important;
+ color:#f4f7ff!important;
+ box-shadow:inset 0 0 24px #000,0 8px 26px #0009!important;
+}
+body:not([data-server]) .server-gate .gate-inner>p,
+body[data-server="planet"] .server-gate .gate-inner>p,
+body[data-server="delta"] .server-gate .gate-inner>p{color:#aab7c8!important}
+body:not([data-server]) .server-gate .gate-card:first-child,
+body[data-server="planet"] .server-gate .gate-card,
+body[data-server="planet"] .server-gate .gate-card:first-child,
+body[data-server="planet"] .server-gate .gate-card:nth-child(2){
+ border-color:#3295ff90!important;
+ background:linear-gradient(145deg,#102641,#050a12)!important;
+ box-shadow:inset 0 0 30px #2588ef13,0 12px 35px #000a!important;
+}
+body:not([data-server]) .server-gate .gate-card:first-child small,
+body:not([data-server]) .server-gate .gate-card:first-child em,
+body[data-server="planet"] .server-gate .gate-card small,
+body[data-server="planet"] .server-gate .gate-card em{color:#8bc8ff!important;text-shadow:0 0 12px #2588ef55!important}
+body:not([data-server]) .server-gate .gate-card:first-child:before,
+body[data-server="planet"] .server-gate .gate-card:before{
+ border-color:#4da6ff80!important;
+ box-shadow:0 0 0 18px #2588ef16,0 0 0 38px #2588ef0c!important;
+}
+body:not([data-server]) .server-gate .gate-card:first-child:hover,
+body[data-server="planet"] .server-gate .gate-card:hover{
+ border-color:#b8ddff!important;
+ background:linear-gradient(145deg,#19416b,#080f1c)!important;
+ box-shadow:0 18px 48px #000b,0 0 34px #2588ef40!important;
+}
+body:not([data-server]) .server-gate .gate-card:nth-child(2),
+body[data-server="delta"] .server-gate .gate-card,
+body[data-server="delta"] .server-gate .gate-card:first-child,
+body[data-server="delta"] .server-gate .gate-card:nth-child(2){
+ border-color:#ff344f90!important;
+ background:linear-gradient(145deg,#32111b,#090609)!important;
+ box-shadow:inset 0 0 30px #ff344f13,0 12px 35px #000a!important;
+}
+body:not([data-server]) .server-gate .gate-card:nth-child(2) small,
+body:not([data-server]) .server-gate .gate-card:nth-child(2) em,
+body[data-server="delta"] .server-gate .gate-card small,
+body[data-server="delta"] .server-gate .gate-card em{color:#ff9aa7!important;text-shadow:0 0 12px #ff344f55!important}
+body:not([data-server]) .server-gate .gate-card:nth-child(2):before,
+body[data-server="delta"] .server-gate .gate-card:before{
+ border-color:#ff526970!important;
+ box-shadow:0 0 0 18px #ff344f16,0 0 0 38px #ff344f0c!important;
+}
+body:not([data-server]) .server-gate .gate-card:nth-child(2):hover,
+body[data-server="delta"] .server-gate .gate-card:hover{
+ border-color:#ffb1bc!important;
+ background:linear-gradient(145deg,#4a1724,#12070c)!important;
+ box-shadow:0 18px 48px #000b,0 0 34px #ff344f44!important;
+}
+
+/* LIVE VOICE — replace every remnant of green with electric blue */
+body[data-server="planet"] #live .live-panel{
+ border:1px solid #3295ff95!important;
+ background:linear-gradient(120deg,#0b1c31,#050a12)!important;
+ box-shadow:0 22px 65px #000b,0 0 34px #2588ef1c!important;
+}
+body[data-server="planet"] #live .live-art{
+ border:1px solid #3295ff95!important;
+ background:radial-gradient(ellipse at 50% 63%,#2588ef66 0,transparent 47%),radial-gradient(ellipse at 50% 0%,#2588ef35 0,transparent 60%),linear-gradient(145deg,#12365b,#050a13)!important;
+ box-shadow:inset 0 0 55px #2588ef2a,0 18px 48px #000b,0 0 28px #2588ef22!important;
+}
+body[data-server="planet"] #live .live-art:before,
+body[data-server="planet"] #live .live-art:after{
+ display:block!important;
+ content:""!important;
+ background:linear-gradient(180deg,transparent 0%,#2588ef 38%,#c7e6ff 50%,#2588ef 64%,transparent 100%)!important;
+ border:0!important;
+ opacity:.92!important;
+ filter:drop-shadow(0 0 8px #2588ef) drop-shadow(0 0 18px #2588ef)!important;
+ box-shadow:none!important;
+}
+body[data-server="planet"] #live .live-art:before{left:28%!important;right:auto!important}
+body[data-server="planet"] #live .live-art:after{right:28%!important;left:auto!important}
+body[data-server="planet"] #live .live-word{
+ color:#eff7ff!important;
+ text-shadow:0 0 18px #2588efcc,0 0 44px #2588ef99!important;
+}
+body[data-server="planet"] #live .live-word b{
+ color:#70bdff!important;
+ text-shadow:0 0 15px #2588ef,0 0 38px #2588ef!important;
+}
+body[data-server="planet"] #live .mic{
+ background:linear-gradient(90deg,#173654,#e4f2ff 48%,#173654)!important;
+ border:1px solid #70bdff!important;
+ filter:drop-shadow(0 0 8px #2588ef) drop-shadow(0 0 16px #2588ef)!important;
+}
+body[data-server="planet"] #live .mic:before{
+ background:linear-gradient(90deg,#173654,#e4f2ff 48%,#173654)!important;
+ border:1px solid #70bdff!important;
+ box-shadow:0 0 12px #2588ef,0 0 24px #2588ef!important;
+}
+body[data-server="planet"] #live .live-copy .eyebrow,
+body[data-server="planet"] #live .live-copy h3{color:#b8ddff!important}
+body[data-server="planet"] #live .live-panel:hover{
+ border-color:#b8ddff!important;
+ box-shadow:0 25px 75px #000b,0 0 45px #2588ef32!important;
+}
+
+/* Ensure old default green beam/mic styles never leak into Planet */
+body[data-server="planet"] #live .live-art,
+body[data-server="planet"] #live .live-art *,
+body[data-server="planet"] #live .live-art:before,
+body[data-server="planet"] #live .live-art:after{--acid:#4da6ff!important;--acid2:#b8ddff!important;--red:#4da6ff!important}
+
 </style></head>
 <body>
 
