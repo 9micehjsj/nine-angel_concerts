@@ -960,6 +960,19 @@ body[data-server="planet"] #live .live-art *,
 body[data-server="planet"] #live .live-art:before,
 body[data-server="planet"] #live .live-art:after{--acid:#4da6ff!important;--acid2:#b8ddff!important;--red:#4da6ff!important}
 
+
+/* Initial server chooser: pure white NINE ANGEL / SELECT YOUR SERVER label and side bars */
+body:not([data-server]) .server-gate .gate-mark{
+ color:#ffffff!important;
+ text-shadow:0 0 5px #ffffff,0 0 14px #ffffffaa,0 0 28px #ffffff66!important;
+}
+body:not([data-server]) .server-gate .gate-mark:before,
+body:not([data-server]) .server-gate .gate-mark:after{
+ background:linear-gradient(90deg,transparent 0%,#ffffff 45%,#ffffff 55%,transparent 100%)!important;
+ box-shadow:0 0 7px #ffffff,0 0 15px #ffffffaa!important;
+ opacity:1!important;
+}
+
 </style></head>
 <body>
 
