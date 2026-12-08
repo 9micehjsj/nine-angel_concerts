@@ -388,10 +388,23 @@ body[data-server="delta"] .server-switch{
  .btn,.server-switch,.gate-card,.merch-card{transition:none!important}
 }
 
+/* DELTAMINE HEADER + LIGHTWEIGHT MODAL / GATE MOTION */
+body[data-server="delta"] header,body[data-server="delta"] header.wrap{border-bottom:1px solid #ff344f70!important;box-shadow:0 8px 28px #0008,0 1px 0 #ff344f25!important}
+body[data-server="delta"] header:after{display:block!important;background:linear-gradient(90deg,transparent,#ff344f,#ff9aa7,#ff344f,transparent)!important;opacity:.9}
+.server-gate.open .gate-inner{animation:gateRise .48s cubic-bezier(.16,1,.3,1) both!important}
+.server-gate.open .gate-card{animation:gateCardIn .55s cubic-bezier(.16,1,.3,1) both!important}
+.server-gate.open .gate-card:nth-child(2){animation-delay:.08s!important}
+.modal.open{animation:modalShadeIn .22s ease-out both!important}
+.modal.open .modal-box{animation:modalPopIn .38s cubic-bezier(.16,1,.3,1) both!important}
+@keyframes gateRise{from{opacity:0;transform:translateY(22px) scale(.975)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes gateCardIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes modalShadeIn{from{opacity:0}to{opacity:1}}
+@keyframes modalPopIn{0%{opacity:0;transform:translateY(24px) scale(.94)}70%{opacity:1;transform:translateY(-3px) scale(1.012)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.server-gate.open .gate-inner,.server-gate.open .gate-card,.modal.open,.modal.open .modal-box{animation:none!important}}
 </style></head>
 <body>
 
-<div class="server-gate open" id="serverGate" role="dialog" aria-modal="true"><div class="gate-inner"><div class="gate-mark">NINE ANGEL / SELECT YOUR WORLD</div><h2>НА КАКОМ СЕРВЕРЕ<br>ТЫ ИГРАЕШЬ?</h2><p>Выбери сервер — сайт покажет только нужные цены и способы покупки.</p><div class="gate-grid"><button class="gate-card" onclick="selectServer('planet')"><small>WORLD 01 · MINECRAFT</small><strong>ТРЕТЬЯ ПЛАНЕТА</strong><span>Покупка через личные сообщения Discord</span><em>ВЫБРАТЬ СЕРВЕР ↗</em></button><button class="gate-card" onclick="selectServer('delta')"><small>WORLD 02 · MINECRAFT</small><strong>DELTAMINE</strong><span>Оплата через сайт сервера · кошелёк «Банк»</span><em>ВЫБРАТЬ СЕРВЕР ↗</em></button></div></div></div>
+<div class="server-gate open" id="serverGate" role="dialog" aria-modal="true"><div class="gate-inner"><div class="gate-mark">NINE ANGEL / SELECT YOUR SERVER</div><h2>НА КАКОМ СЕРВЕРЕ<br>ТЫ ИГРАЕШЬ?</h2><p>Выбери сервер — сайт покажет только нужные цены и способы покупки.</p><div class="gate-grid"><button class="gate-card" onclick="selectServer('planet')"><small>СЕРВЕР 1 · MINECRAFT</small><strong>ТРЕТЬЯ ПЛАНЕТА</strong><span>Покупка через личные сообщения Discord</span><em>ВЫБРАТЬ СЕРВЕР ↗</em></button><button class="gate-card" onclick="selectServer('delta')"><small>СЕРВЕР 2 · MINECRAFT</small><strong>DELTAMINE</strong><span>Оплата через сайт сервера · кошелёк «Банк»</span><em>ВЫБРАТЬ СЕРВЕР ↗</em></button></div></div></div>
 <header class="wrap"><a class="logo" href="#">NINE <b>ANGEL</b></a><nav><a href="#live">LIVE</a><a href="#merch">МЕРЧ</a><a href="#tickets">БИЛЕТ</a><a href="#faq">FAQ</a></nav><button class="server-switch" onclick="changeServer()">СМЕНИТЬ СЕРВЕР ↗</button></header>
 <main>
 <section class="hero wrap"><div><div class="eyebrow">MINECRAFT LIVE EVENT · NINEVERSE</div><h1>ENTER THE<br><span>NINEVERSE.</span></h1><p class="lead planet-only">KAI ANGEL × 9MICE — музыкальное событие в Minecraft на сервере «Третья планета». Для покупки напиши организатору в Discord.</p><p class="lead delta-only">KAI ANGEL × 9MICE — музыкальное событие в Minecraft на сервере DeltaMine. Оплата через сайт сервера в кошелёк «Банк».</p><div class="buttons"><a class="btn primary" href="#tickets">КУПИТЬ БИЛЕТ ↗</a><a class="btn secondary" href="#live">О ПРОГРАММЕ</a></div></div><div class="hero-photo"><img src="https://media.discordapp.net/attachments/1578406586097999882/1578421919240429658/image.png?ex=6b176f37&is=6b161db7&hm=ea17bf71faeb678267378a31abd62b8f0a49cc096a70741012c6991d024fbc0b&format=webp&quality=lossless" alt="Minecraft concert stage on DeltaMine"><div class="photo-label"><span class="planet-only">ТРЕТЬЯ ПЛАНЕТА · LIVE STAGE</span><span class="delta-only">DELTAMINE · LIVE STAGE</span></div></div></section>
@@ -424,3 +437,28 @@ document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelectorAll('.modal.open').forEach(m=>closeModal(m.id));document.getElementById('serverGate').classList.remove('open');document.body.style.overflow=''}});
 
 </script></body></html>
+
+/* DELTAMINE HEADER + LIGHTWEIGHT MODAL / GATE MOTION */
+body[data-server="delta"] header,
+body[data-server="delta"] header.wrap{
+  border-bottom:1px solid #ff344f70!important;
+  box-shadow:0 8px 28px #0008,0 1px 0 #ff344f25!important;
+}
+body[data-server="delta"] header:after{
+  display:block!important;
+  background:linear-gradient(90deg,transparent,#ff344f,#ff9aa7,#ff344f,transparent)!important;
+  opacity:.9;
+}
+.server-gate.open .gate-inner{animation:gateRise .48s cubic-bezier(.16,1,.3,1) both!important}
+.server-gate.open .gate-card{animation:gateCardIn .55s cubic-bezier(.16,1,.3,1) both!important}
+.server-gate.open .gate-card:nth-child(2){animation-delay:.08s!important}
+.modal.open{animation:modalShadeIn .22s ease-out both!important}
+.modal.open .modal-box{animation:modalPopIn .38s cubic-bezier(.16,1,.3,1) both!important}
+@keyframes gateRise{from{opacity:0;transform:translateY(22px) scale(.975)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes gateCardIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes modalShadeIn{from{opacity:0}to{opacity:1}}
+@keyframes modalPopIn{0%{opacity:0;transform:translateY(24px) scale(.94)}70%{opacity:1;transform:translateY(-3px) scale(1.012)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){
+ .server-gate.open .gate-inner,.server-gate.open .gate-card,.modal.open,.modal.open .modal-box{animation:none!important}
+}
+</style></head>
