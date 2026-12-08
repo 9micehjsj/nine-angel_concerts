@@ -163,6 +163,46 @@ footer{position:relative;overflow:hidden}footer:before{content:"";position:absol
 @keyframes gateEnter{from{opacity:0;transform:translateY(25px) scale(.97);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
 @media(max-width:760px){.hero{min-height:auto;padding-top:65px}.pointer-aura{display:none}.merch-card:hover{transform:translateY(-3px)}header{backdrop-filter:blur(14px)}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;filter:none}.pointer-aura{display:none}html{scroll-behavior:auto}}
+
+/* DELTAMINE: crimson identity, PLANET keeps the acid-green original */
+body[data-server="delta"]{--acid:#ff344f;--acid2:#ff7888;--line:#54202a;--muted:#b99a9f;background-image:radial-gradient(ellipse at 75% -10%,#5a1724 0,transparent 38%),radial-gradient(ellipse at 5% 48%,#42121d66 0,transparent 34%),linear-gradient(180deg,#100609,#10070a 48%,#080507)}
+body[data-server="delta"]:before{background-image:linear-gradient(#ff344f0c 1px,transparent 1px),linear-gradient(90deg,#ff344f0c 1px,transparent 1px)}
+body[data-server="delta"] .scroll-progress{background:linear-gradient(90deg,#b81432,#ff8797);box-shadow:0 0 15px #ff344f}
+body[data-server="delta"] .pointer-aura{background:radial-gradient(circle,#ff344f14,transparent 68%)}
+body[data-server="delta"] .hero .eyebrow{border-color:#ff344f45;background:#ff344f0d}
+body[data-server="delta"] .hero .eyebrow:before{background:#ff344f;box-shadow:0 0 12px #ff344f}
+body[data-server="delta"] h1 span{background-image:linear-gradient(100deg,#ff344f 0%,#ffc0c9 42%,#ff5269 65%,#ffe0e4 100%)}
+body[data-server="delta"] .hero-photo:before{background:#ff344f}
+body[data-server="delta"] .section:before{background:linear-gradient(90deg,transparent,#ff344f30,transparent)}
+body[data-server="delta"] .section h2:after{background:linear-gradient(90deg,#ff344f,transparent);box-shadow:0 0 14px #ff344f70}
+body[data-server="delta"] .live-art{background-image:radial-gradient(ellipse at 50% 40%,#661b2c,#1c090f 70%)}
+body[data-server="delta"] .live-art:before,body[data-server="delta"] .live-art:after{background:#ff344f}
+body[data-server="delta"] .mic{filter:drop-shadow(0 0 10px #ff344f90)}
+body[data-server="delta"] .merch-card:hover{border-color:#ff344fbb;box-shadow:0 24px 60px #000a,0 0 30px #ff344f20}
+body[data-server="delta"] .merch-card:nth-child(3) .signature-art{filter:drop-shadow(0 0 12px #ff344f70)}
+body[data-server="delta"] .merch-card:hover .merch-bottom strong{text-shadow:0 0 18px #ff344f70}
+body[data-server="delta"] .btn.primary{background:#ff344f;color:#fff;border-color:#ff344f}
+body[data-server="delta"] .btn.primary:hover{box-shadow:0 12px 35px #ff344f55}
+body[data-server="delta"] .btn.secondary{border-color:#ff344f70;color:#ff9aa7}
+body[data-server="delta"] .btn.secondary:hover{border-color:#ff344f;background:#ff344f14}
+body[data-server="delta"] .ticket:hover{border-color:#ff344f;box-shadow:0 28px 75px #000a,0 0 35px #ff344f20}
+body[data-server="delta"] .ticket:before{background:linear-gradient(120deg,transparent 20%,#ff344f10 48%,transparent 72%)}
+body[data-server="delta"] .faq-item:hover{border-color:#ff344f90}
+body[data-server="delta"] .faq-item:hover b{color:#ff7888}
+body[data-server="delta"] nav a:after{background:#ff344f}
+body[data-server="delta"] .server-switch{border-color:#ff344f70;background:#ff344f12;color:#ff7888}
+body[data-server="delta"] .server-switch:hover{background:#ff344f24;box-shadow:0 0 24px #ff344f33}
+body[data-server="delta"] header:after{background:linear-gradient(90deg,transparent,#ff344f80,transparent)}
+body[data-server="delta"] footer:before{background:#ff344f;box-shadow:0 0 20px #ff344f}
+body[data-server="delta"] .gate-mark{color:#ff7888}
+body[data-server="delta"] .gate-mark:before,body[data-server="delta"] .gate-mark:after{background:linear-gradient(90deg,transparent,#ff344f)}
+body[data-server="delta"] .gate-card{border-color:#ff344f55;background:linear-gradient(145deg,#2b1118,#10090c)}
+body[data-server="delta"] .gate-card small,body[data-server="delta"] .gate-card em{color:#ff7888}
+body[data-server="delta"] .gate-card:before{border-color:#ff344f40;box-shadow:0 0 0 18px #ff344f09,0 0 0 38px #ff344f06}
+body[data-server="delta"] .gate-card:after{background:radial-gradient(circle at var(--mx,50%) var(--my,50%),#ff344f25,transparent 50%)}
+body[data-server="delta"] .gate-card:hover{border-color:#ff344f;background:linear-gradient(145deg,#3b1420,#16090e);box-shadow:0 24px 65px #0009,0 0 35px #ff344f20}
+body[data-server="delta"] .modal-box{box-shadow:0 30px 120px #000e,0 0 55px #ff344f22}
+body[data-server="delta"] ::selection{background:#ff344f;color:#fff}
 </style></head>
 <body><div class="scroll-progress" id="scrollProgress"></div><div class="pointer-aura" id="pointerAura"></div>
 
