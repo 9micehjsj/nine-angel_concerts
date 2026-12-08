@@ -218,13 +218,34 @@ header{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;bac
 .merch-card:before,.merch-card:hover:before{display:none!important}
 .modal-box{backdrop-filter:none!important;box-shadow:0 18px 48px #000b!important;animation:none!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* FINAL VISUAL FIXES */
+.server-gate{background:#050705!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.server-gate.open{z-index:1000}
+body[data-server="delta"] .merch-card{background:linear-gradient(145deg,#241017,#10090c)!important;border-color:#642431!important}
+body[data-server="delta"] .merch-art{background:radial-gradient(circle at 50% 50%,#ff344f30,transparent 62%),linear-gradient(145deg,#35131e,#12090d)!important}
+body[data-server="delta"] .merch-art:after{border-color:#ff344f40!important}
+body[data-server="delta"] .merch-art small{color:#ffb1bc!important}
+body[data-server="delta"] .signature-art path{stroke:#ff5269!important}
+body[data-server="delta"] .ticket{background:radial-gradient(circle at 90% 0%,#ff344f26,transparent 45%),linear-gradient(145deg,#2b1119,#10090d)!important;border-color:#ff344f80!important}
+body[data-server="delta"] .ticket-price,body[data-server="delta"] .merch-bottom strong{color:#ff7888!important}
+body[data-server="delta"] .live-panel{background:linear-gradient(120deg,#241017,#10090c)!important;border-color:#642431!important}
+body[data-server="delta"] .section h2:after{background:linear-gradient(90deg,#ff344f,transparent)!important}
+body[data-server="delta"] .faq-item{border-color:#54202a!important}
+body[data-server="delta"] .eyebrow{color:#ff7888}
+body[data-server="delta"] .modal-box{background:linear-gradient(145deg,#28121a,#10090d)!important;border-color:#ff344f80!important}
+body[data-server="delta"] .field input{border-color:#ff344f70!important}
+body[data-server="delta"] .warning{border-left-color:#ff344f!important;background:#ff344f12!important}
+body[data-server="delta"] .gate-card:nth-child(2){border-color:#ff344f80;background:linear-gradient(145deg,#35131e,#12090d)}
+body[data-server="delta"] .gate-card:nth-child(2) small,body[data-server="delta"] .gate-card:nth-child(2) em{color:#ff7888}
+.hero-photo img{background:#101410;min-height:220px}
 </style></head>
 <body>
 
 <div class="server-gate open" id="serverGate" role="dialog" aria-modal="true"><div class="gate-inner"><div class="gate-mark">NINE ANGEL / SELECT YOUR WORLD</div><h2>НА КАКОМ СЕРВЕРЕ<br>ТЫ ИГРАЕШЬ?</h2><p>Выбери сервер — сайт покажет только нужные цены и способы покупки.</p><div class="gate-grid"><button class="gate-card" onclick="selectServer('planet')"><small>WORLD 01 · MINECRAFT</small><strong>ТРЕТЬЯ ПЛАНЕТА</strong><span>Покупка через личные сообщения Discord</span><em>ВЫБРАТЬ СЕРВЕР ↗</em></button><button class="gate-card" onclick="selectServer('delta')"><small>WORLD 02 · MINECRAFT</small><strong>DELTAMINE</strong><span>Оплата через сайт сервера · кошелёк «Банк»</span><em>ВЫБРАТЬ СЕРВЕР ↗</em></button></div></div></div>
 <header class="wrap"><a class="logo" href="#">NINE <b>ANGEL</b></a><nav><a href="#live">LIVE</a><a href="#merch">МЕРЧ</a><a href="#tickets">БИЛЕТ</a><a href="#faq">FAQ</a></nav><button class="server-switch" onclick="changeServer()">СМЕНИТЬ СЕРВЕР ↗</button></header>
 <main>
-<section class="hero wrap"><div><div class="eyebrow">MINECRAFT LIVE EVENT · NINEVERSE</div><h1>ENTER THE<br><span>NINEVERSE.</span></h1><p class="lead planet-only">KAI ANGEL × 9MICE — музыкальное событие в Minecraft на сервере «Третья планета». Для покупки напиши организатору в Discord.</p><p class="lead delta-only">KAI ANGEL × 9MICE — музыкальное событие в Minecraft на сервере DeltaMine. Оплата через сайт сервера в кошелёк «Банк».</p><div class="buttons"><a class="btn primary" href="#tickets">КУПИТЬ БИЛЕТ ↗</a><a class="btn secondary" href="#live">О ПРОГРАММЕ</a></div></div><div class="hero-photo"><img src="https://media.discordapp.net/attachments/1578406586097999882/1578421919240429658/image.png?format=webp&quality=75&width=1200" alt="Minecraft concert stage on DeltaMine"><div class="photo-label"><span class="planet-only">ТРЕТЬЯ ПЛАНЕТА · LIVE STAGE</span><span class="delta-only">DELTAMINE · LIVE STAGE</span></div></div></section>
+<section class="hero wrap"><div><div class="eyebrow">MINECRAFT LIVE EVENT · NINEVERSE</div><h1>ENTER THE<br><span>NINEVERSE.</span></h1><p class="lead planet-only">KAI ANGEL × 9MICE — музыкальное событие в Minecraft на сервере «Третья планета». Для покупки напиши организатору в Discord.</p><p class="lead delta-only">KAI ANGEL × 9MICE — музыкальное событие в Minecraft на сервере DeltaMine. Оплата через сайт сервера в кошелёк «Банк».</p><div class="buttons"><a class="btn primary" href="#tickets">КУПИТЬ БИЛЕТ ↗</a><a class="btn secondary" href="#live">О ПРОГРАММЕ</a></div></div><div class="hero-photo"><img src="https://media.discordapp.net/attachments/1578406586097999882/1578421919240429658/image.png?ex=6b176f37&is=6b161db7&hm=ea17bf71faeb678267378a31abd62b8f0a49cc096a70741012c6991d024fbc0b&format=webp&quality=lossless" alt="Minecraft concert stage on DeltaMine"><div class="photo-label"><span class="planet-only">ТРЕТЬЯ ПЛАНЕТА · LIVE STAGE</span><span class="delta-only">DELTAMINE · LIVE STAGE</span></div></div></section>
 <section class="section wrap" id="live"><div class="section-head"><div><div class="eyebrow">LIVE PERFORMANCE</div><h2>ЖИВОЕ ПЕНИЕ.</h2></div><div><p class="copy">Часть концерта прозвучит живым голосом — прямо во время встречи в Minecraft.</p><button class="btn primary" onclick="document.getElementById('liveInfo').classList.add('open')">ПОДРОБНЕЕ ↗</button></div></div><div class="live-panel"><div class="live-art"><div class="live-word">LIVE<br><b>VOICE</b></div><div class="mic"></div></div><div class="live-copy"><div class="eyebrow">ONE NIGHT · ONE WORLD</div><h3>ГОЛОС. СЦЕНА.<br>ОДИН ОБЩИЙ МОМЕНТ.</h3><p class="copy planet-only">Музыкальное выступление на виртуальной сцене «Третьей планеты». Присоединяйся к игрокам и стань частью концерта.</p><p class="copy delta-only">Музыкальное выступление на виртуальной сцене DeltaMine. Присоединяйся к игрокам и стань частью концерта.</p></div></div></section>
 <section class="section wrap" id="merch"><div class="section-head"><div><div class="eyebrow">NINEVERSE DROP</div><h2>МЕРЧ СОБЫТИЯ.</h2></div><p class="copy planet-only">Коллекционные предметы NINE ANGEL. Оплата алмазами или AR.</p><p class="copy delta-only">Коллекционные предметы NINE ANGEL. Оплата в AR через кошелёк «Банк» на сайте сервера.</p></div>
 <div class="merch-grid">
