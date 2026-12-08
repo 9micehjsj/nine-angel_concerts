@@ -643,6 +643,188 @@ body:not([data-server]) .server-gate .gate-card:nth-child(2) em{color:#ff9aa7!im
 body:not([data-server]) .server-gate .gate-card:nth-child(2):before{border-color:#ff526970!important;box-shadow:0 0 0 18px #ff344f15,0 0 0 38px #ff344f0b!important}
 body:not([data-server]) .server-gate .gate-card:nth-child(2):after{background:radial-gradient(circle at var(--mx,50%) var(--my,50%),#ff344f35,transparent 58%)!important}
 
+
+/* RR VIPER BLUE FINISH — clean every leftover green accent on Third Planet */
+body[data-server="planet"] .hero .eyebrow,
+body[data-server="planet"] .hero .eyebrow:before{border-color:#4da6ff70!important;color:#9bd1ff!important;background-color:#2588ef14!important;box-shadow:0 0 14px #2588ef55!important}
+body[data-server="planet"] .hero .eyebrow:before{background:#69b5ff!important}
+body[data-server="planet"] .hero-photo{
+ border:1px solid #4da6ff55!important;border-radius:14px!important;
+ box-shadow:0 22px 70px #000b,0 0 35px #2588ef18!important;
+}
+body[data-server="planet"] .hero-photo:before{
+ background:linear-gradient(135deg,#2588efbb,#4da6ff20 52%,#a9d8ff88)!important;
+ opacity:.7!important;
+}
+body[data-server="planet"] .hero-photo:after{
+ background:linear-gradient(115deg,transparent 20%,#b8ddff24 48%,transparent 65%)!important;
+ box-shadow:inset 0 0 0 1px #4da6ff80, inset 0 0 55px #2588ef20!important;
+}
+body[data-server="planet"] .hero-photo img{
+ border-color:#4da6ff90!important;
+ filter:saturate(.72) contrast(1.12) brightness(.8)!important;
+}
+body[data-server="planet"] .photo-label{
+ border-color:#4da6ff90!important;color:#d9edff!important;
+ background:linear-gradient(100deg,#07172bed,#09111fee)!important;
+ box-shadow:0 0 22px #2588ef25!important;
+}
+
+/* Merch: replace all green grid strokes, frames, shadows and signature strokes */
+body[data-server="planet"] #merch .merch-card{
+ border:1px solid #3295ff70!important;
+ background:linear-gradient(145deg,#102440,#070d18)!important;
+ box-shadow:0 14px 40px #0008, inset 0 1px 0 #b8ddff12!important;
+}
+body[data-server="planet"] #merch .merch-card:hover{
+ border-color:#a9d8ff!important;
+ box-shadow:0 24px 60px #000b,0 0 32px #2588ef38!important;
+}
+body[data-server="planet"] #merch .merch-card:before{
+ background:linear-gradient(120deg,transparent 25%,#d9edff16 45%,transparent 65%)!important;
+}
+body[data-server="planet"] #merch .merch-art{
+ border-bottom:1px solid #3295ff55!important;
+ background-image:
+  linear-gradient(90deg,#4da6ff16 1px,transparent 1px),
+  linear-gradient(#4da6ff16 1px,transparent 1px),
+  radial-gradient(circle at 50% 50%,#2588ef48,transparent 60%),
+  linear-gradient(145deg,#17375c,#080f1c)!important;
+ background-size:22px 22px,22px 22px,auto,auto!important;
+}
+body[data-server="planet"] #merch .merch-art:after{
+ border:1px solid #4da6ff60!important;
+ box-shadow:inset 0 0 22px #2588ef18,0 0 18px #2588ef14!important;
+}
+body[data-server="planet"] #merch .merch-art small{
+ color:#c8e6ff!important;text-shadow:0 0 12px #2588ef55!important;
+}
+body[data-server="planet"] #merch .merch-body:after{
+ border-top-color:#3295ff55!important;color:#91bde9!important;
+}
+body[data-server="planet"] #merch .signature-art{
+ filter:drop-shadow(0 0 16px #2588ef88)!important;
+}
+body[data-server="planet"] #merch .signature-art path{
+ stroke:#69b5ff!important;
+}
+body[data-server="planet"] #merch .merch-bottom strong{
+ color:#8bc8ff!important;text-shadow:0 0 15px #2588ef30!important;
+}
+
+/* Live Voice: the two moving light beams and microphone are blue, never green */
+body[data-server="planet"] #live .live-panel{
+ border-color:#3295ff80!important;
+ background:linear-gradient(120deg,#0d2038,#070d18)!important;
+ box-shadow:0 20px 65px #0008,0 0 35px #2588ef12!important;
+}
+body[data-server="planet"] #live .live-art{
+ background:radial-gradient(ellipse at 50% 70%,#2588ef65,transparent 62%),linear-gradient(145deg,#14365c,#070d18)!important;
+}
+body[data-server="planet"] #live .live-art:before,
+body[data-server="planet"] #live .live-art:after{
+ background:linear-gradient(180deg,transparent,#2588ef,#b8ddff,transparent)!important;
+ opacity:.8!important;filter:drop-shadow(0 0 9px #2588ef)!important;
+}
+body[data-server="planet"] #live .live-word{
+ color:#e7f3ff!important;text-shadow:0 0 18px #2588efaa,0 0 48px #2588ef70!important;
+}
+body[data-server="planet"] #live .live-word b{color:#69b5ff!important}
+body[data-server="planet"] #live .mic{
+ background:linear-gradient(90deg,#27496d,#e0f0ff,#27496d)!important;
+ filter:drop-shadow(0 0 12px #4da6ffbb)!important;
+}
+body[data-server="planet"] #live .mic:before{
+ background:linear-gradient(90deg,#27496d,#e0f0ff,#27496d)!important;
+ box-shadow:0 0 22px #4da6ffbb!important;
+}
+body[data-server="planet"] #live .live-copy h3{color:#eaf4ff!important}
+body[data-server="planet"] #live .live-copy .eyebrow{color:#8bc8ff!important}
+
+/* Ticket, modal, headings, separators and interactive states */
+body[data-server="planet"] .section:before{background:linear-gradient(90deg,transparent,#3295ff55,transparent)!important}
+body[data-server="planet"] .section h2:after{background:linear-gradient(90deg,#4da6ff,transparent)!important;box-shadow:0 0 16px #2588ef66!important}
+body[data-server="planet"] .ticket{
+ border-color:#4da6ff90!important;
+ background:radial-gradient(circle at 90% 0%,#2588ef38,transparent 44%),linear-gradient(145deg,#142c4b,#080f1c)!important;
+ box-shadow:0 18px 55px #0009,0 0 28px #2588ef18!important;
+}
+body[data-server="planet"] .ticket:after{border-color:#4da6ff55!important;box-shadow:0 0 0 18px #2588ef14,0 0 0 38px #2588ef0a!important}
+body[data-server="planet"] .faq-item{border-bottom-color:#3295ff55!important}
+body[data-server="planet"] footer{border-top-color:#3295ff65!important}
+body[data-server="planet"] .modal-box{
+ border-color:#4da6ff90!important;
+ background:linear-gradient(145deg,#142b49,#080f1b)!important;
+ box-shadow:0 24px 100px #000d,0 0 42px #2588ef28!important;
+}
+body[data-server="planet"] .modal-box .eyebrow,
+body[data-server="planet"] .field{color:#9bd1ff!important}
+body[data-server="planet"] .field input{border-color:#3295ff80!important;background:#050d19!important}
+body[data-server="planet"] .warning{border-left-color:#4da6ff!important;background:#2588ef18!important}
+body[data-server="planet"] .btn.secondary{
+ border-color:#4da6ff70!important;color:#d6eaff!important;background:linear-gradient(120deg,#2588ef12,#ffffff06)!important;
+}
+body[data-server="planet"] .btn.primary{
+ border-color:#78c1ff!important;background:linear-gradient(110deg,#176ac5,#75bdff)!important;
+ box-shadow:0 7px 28px #2588ef44,inset 0 1px 0 #d9edff55!important;
+}
+body[data-server="planet"] .btn.primary:hover{
+ box-shadow:0 12px 35px #2588ef66!important;
+}
+body[data-server="planet"] .event-date{
+ border-color:#4da6ff80!important;border-left-color:#69b5ff!important;
+ background:linear-gradient(100deg,#2588ef24,#2588ef07)!important;
+ box-shadow:0 8px 26px #0007,0 0 24px #2588ef12!important;
+}
+body[data-server="planet"] .event-date span,
+body[data-server="planet"] .event-date i{color:#8bc8ff!important}
+
+/* RR VIPER visual language: blue chrome, sharp edges, restrained energy */
+body[data-server="planet"] .gate-card,
+body[data-server="planet"] .merch-card,
+body[data-server="planet"] .ticket,
+body[data-server="planet"] .live-panel{position:relative}
+body[data-server="planet"] .merch-card:after{
+ content:"RR / N9";position:absolute;z-index:4;right:14px;top:14px;
+ padding:5px 8px;border-left:1px solid #69b5ff;border-top:1px solid #69b5ff55;
+ color:#a9d8ff;background:#061426d9;font-size:8px;font-weight:900;letter-spacing:.2em;
+}
+body[data-server="planet"] .gate-card{
+ border-color:#3295ff85!important;
+ background:linear-gradient(145deg,#122b49,#080e18)!important;
+ box-shadow:inset 0 0 30px #2588ef12,0 12px 35px #0009!important;
+}
+body[data-server="planet"] .gate-card:before{
+ border-color:#69b5ff85!important;box-shadow:0 0 0 18px #2588ef16,0 0 0 38px #2588ef0b!important;
+}
+body[data-server="planet"] .gate-card:after{
+ background:radial-gradient(circle at var(--mx,50%) var(--my,50%),#2588ef40,transparent 58%)!important;
+}
+body[data-server="planet"] .gate-card small,
+body[data-server="planet"] .gate-card em{color:#9bd1ff!important;text-shadow:0 0 12px #2588ef55!important}
+body[data-server="planet"] .gate-card:hover,
+body[data-server="planet"] .gate-card:focus-visible{
+ border-color:#c3e4ff!important;background:linear-gradient(145deg,#1b416b,#0a1729)!important;
+ box-shadow:0 18px 50px #000b,0 0 36px #2588ef44,inset 0 0 24px #2588ef16!important;
+}
+body[data-server="planet"] .scroll-progress{background:linear-gradient(90deg,#176ac5,#c5e5ff)!important;box-shadow:0 0 16px #4da6ff!important}
+body[data-server="planet"] .pointer-aura{background:radial-gradient(circle,#4da6ff20,transparent 68%)!important}
+
+/* On first visit, each server card shows its own palette, including hover/focus */
+body:not([data-server]) .server-gate .gate-card:first-child:hover,
+body:not([data-server]) .server-gate .gate-card:first-child:focus-visible{
+ border-color:#b8ddff!important;background:linear-gradient(145deg,#19416b,#0b1728)!important;
+ box-shadow:0 18px 48px #000a,0 0 34px #2588ef44!important;
+}
+body:not([data-server]) .server-gate .gate-card:first-child:after{
+ background:radial-gradient(circle at var(--mx,50%) var(--my,50%),#2588ef40,transparent 58%)!important;
+}
+body:not([data-server]) .server-gate .gate-card:nth-child(2):hover,
+body:not([data-server]) .server-gate .gate-card:nth-child(2):focus-visible{
+ border-color:#ff9aa7!important;background:linear-gradient(145deg,#4a1724,#190910)!important;
+ box-shadow:0 18px 48px #000a,0 0 34px #ff344f40!important;
+}
+
 </style></head>
 <body>
 
