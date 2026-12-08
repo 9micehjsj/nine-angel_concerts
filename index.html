@@ -2,8 +2,8 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#070907"><meta name="description" content="NINE ANGEL — Minecraft concert on the Third Planet server">
-<title>NINE ANGEL — NINEVERSE</title>
+<meta name="theme-color" content="#070907"><meta name="description" content="NINE ANGEL — Minecraft concert on Third Planet and DeltaMine servers. KAI ANGEL × 9MICE.">\n<meta property="og:type" content="website">\n<meta property="og:title" content="NINE ANGEL — Third Planet × DeltaMine">\n<meta property="og:description" content="Minecraft concert KAI ANGEL × 9MICE. Choose your server: Third Planet or DeltaMine.">\n<meta name="twitter:card" content="summary">\n<meta name="twitter:title" content="NINE ANGEL — Third Planet × DeltaMine">\n<meta name="twitter:description" content="Minecraft concert KAI ANGEL × 9MICE on Third Planet and DeltaMine.">
+<title>NINE ANGEL — Third Planet × DeltaMine | NINEVERSE</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -409,6 +409,38 @@ body[data-server="delta"] header:after{display:block!important;background:linear
 body[data-server="delta"] .event-date{border-color:#ff344f70;border-left-color:#ff344f;background:linear-gradient(100deg,#ff344f18,#ff344f05)}
 body[data-server="delta"] .event-date span,body[data-server="delta"] .event-date i{color:#ff7888}
 @media(max-width:600px){.event-date{max-width:100%;padding:10px 12px}.event-date strong{line-height:1.6}}
+
+/* DeltaMine: make every server-picker glow and hover effect red */
+body[data-server="delta"] .server-gate{
+ background:radial-gradient(ellipse at 50% 0%,#501522 0,transparent 58%),radial-gradient(ellipse at 100% 100%,#3b101b 0,transparent 52%),#050507!important;
+}
+body[data-server="delta"] .server-gate .gate-mark{color:#ff9aa7!important;text-shadow:0 0 18px #ff344f55}
+body[data-server="delta"] .server-gate .gate-mark:before,
+body[data-server="delta"] .server-gate .gate-mark:after{background:linear-gradient(90deg,transparent,#ff344f,transparent)!important;box-shadow:0 0 12px #ff344f!important}
+body[data-server="delta"] .server-gate .gate-card,
+body[data-server="delta"] .server-gate .gate-card:first-child,
+body[data-server="delta"] .server-gate .gate-card:nth-child(2){
+ border-color:#ff344f88!important;
+ background:linear-gradient(145deg,#35131e,#10070b)!important;
+ box-shadow:inset 0 0 35px #ff344f12,0 12px 35px #0009!important;
+}
+body[data-server="delta"] .server-gate .gate-card:before{
+ border-color:#ff526970!important;
+ box-shadow:0 0 0 18px #ff344f15,0 0 0 38px #ff344f0b!important;
+}
+body[data-server="delta"] .server-gate .gate-card:after{
+ background:radial-gradient(circle at var(--mx,50%) var(--my,50%),#ff344f35,transparent 58%)!important;
+}
+body[data-server="delta"] .server-gate .gate-card:hover,
+body[data-server="delta"] .server-gate .gate-card:focus-visible,
+body[data-server="delta"] .server-gate .gate-card:active{
+ border-color:#ff9aa7!important;
+ background:linear-gradient(145deg,#4a1724,#190910)!important;
+ box-shadow:0 18px 48px #000a,0 0 34px #ff344f40,inset 0 0 24px #ff344f12!important;
+}
+body[data-server="delta"] .server-gate .gate-card small,
+body[data-server="delta"] .server-gate .gate-card em{color:#ff9aa7!important;text-shadow:0 0 12px #ff344f55}
+body[data-server="delta"] .server-gate .gate-card em:after{color:#ff7888!important}
 </style></head>
 <body>
 
