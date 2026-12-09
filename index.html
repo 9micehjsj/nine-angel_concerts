@@ -1132,41 +1132,22 @@ body.motion-ready .reveal-item.is-visible{opacity:1;transform:translate3d(0,0,0)
 @media(max-width:760px){.xmas-garland{height:34px;padding:0 1%}.garland-bulb{width:7px;height:10px;margin-top:13px}.garland-bulb:before{left:1.5px;width:4px}}
 @media(prefers-reduced-motion:reduce){.garland-bulb{animation-duration:2.8s!important}.snowflake{animation-duration:18s!important}}
 
-/* FIXED WINTER LAYER + SETTINGS + HERO ART */
-.hero-visual{height:420px;overflow:hidden;border:1px solid #55b5ff70;border-radius:14px;background:#071323;box-shadow:0 24px 75px #000b,0 0 42px #278de833;position:relative}
-.hero-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#06101a08 35%,#03070d99 100%),linear-gradient(115deg,transparent 25%,#ffffff12 48%,transparent 68%);pointer-events:none}
-.hero-visual svg{display:block;width:100%;height:100%;object-fit:cover;animation:heroStagePulse 7s ease-in-out infinite alternate}
-@keyframes heroStagePulse{from{filter:saturate(.9) brightness(.82)}to{filter:saturate(1.18) brightness(1.12)}}
-@media(max-width:760px){.hero-visual{height:290px}}
-.settings-trigger{display:inline-flex;align-items:center;gap:8px;flex-shrink:0;padding:10px 13px;border:1px solid #5db8ff88;border-radius:7px;background:linear-gradient(135deg,#102b48dd,#08111ddd);color:#c9e8ff;font-size:10px;font-weight:900;letter-spacing:.1em;cursor:pointer;box-shadow:0 0 22px #238de822;transition:.25s}
-.settings-trigger:hover{border-color:#a6ddff;box-shadow:0 0 25px #4da6ff55;transform:translateY(-2px)}
-.settings-modal{position:fixed;inset:0;z-index:150;display:none;align-items:center;justify-content:center;padding:18px;background:#020712dc;backdrop-filter:blur(14px)}
-.settings-modal.open{display:flex}
-.settings-panel{position:relative;width:min(460px,100%);padding:30px;border:1px solid #59baff88;border-radius:16px;background:radial-gradient(circle at 100% 0,#1b4770 0,transparent 42%),linear-gradient(145deg,#101f31,#080d16);box-shadow:0 28px 100px #000e,0 0 45px #2588ef22}
-.settings-panel h3{margin:12px 0 5px;font-size:30px;letter-spacing:-.06em}.settings-panel>p{margin:0 0 20px;color:#aabed2;font-size:12px}
-.settings-close{position:absolute;right:14px;top:10px;border:0;background:none;color:#e8f6ff;font-size:29px;cursor:pointer}
-.theme-options{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.theme-option{display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-width:0;padding:12px;border:1px solid #6a829b66;border-radius:11px;background:#071321;color:#edf7ff;text-align:left;cursor:pointer;transition:.22s}
-.theme-option:hover{transform:translateY(-3px);border-color:#72c4ff}
-.theme-option.active{border-color:#73c7ff;background:linear-gradient(145deg,#12385a,#091827);box-shadow:0 0 24px #329fff2c}
-.theme-option strong{font-size:12px}.theme-option small{color:#9db2c8;font-size:10px;line-height:1.45}
-.theme-preview{display:grid;place-items:center;width:100%;height:74px;border-radius:7px;font-size:23px;font-weight:900;letter-spacing:.15em}
-.winter-preview{color:#eaf7ff;background:radial-gradient(circle at 50% 30%,#3b91d8,#0b1c31 72%)}
-.plain-preview{color:#72c4ff;background:linear-gradient(135deg,#0d1724,#050a12);font-size:17px}
-.theme-status{margin:15px 0 0;color:#91cfff;font-size:10px;letter-spacing:.08em}
-.settings-done{width:100%;margin-top:18px}
-body[data-theme="plain"] .xmas-world{display:none!important}
-.xmas-world{position:fixed!important;inset:0!important;z-index:110!important;display:block!important;overflow:visible!important;pointer-events:none!important}
-.xmas-garland{position:fixed!important;z-index:112!important;top:0!important;left:0!important;width:100%!important;height:64px!important;padding:0 1%!important;display:flex!important;justify-content:space-around!important;align-items:flex-start!important;pointer-events:none!important;opacity:1!important;filter:drop-shadow(0 5px 10px #000b)}
-.xmas-garland:before{content:""!important;position:absolute!important;left:-2%!important;right:-2%!important;top:-20px!important;height:58px!important;border:0!important;border-bottom:3px solid transparent!important;border-radius:0 0 50% 50%!important;background:linear-gradient(transparent calc(100% - 3px),#182e43 calc(100% - 3px),#d6efff 100%)!important;clip-path:polygon(0 0,100% 0,100% 90%,85% 72%,70% 58%,55% 48%,40% 43%,25% 48%,10% 62%,0 76%)!important;filter:drop-shadow(0 2px 3px #8acfff88)!important}
-.garland-bulb{width:12px!important;height:18px!important;margin-top:27px!important;border-radius:48% 48% 55% 55%!important;background:radial-gradient(circle at 32% 22%,#fff 0 8%,#fff9 12%,var(--bulb,#68baff) 38%,color-mix(in srgb,var(--bulb,#68baff),#050b14 28%) 100%)!important;box-shadow:0 0 8px var(--bulb),0 0 20px var(--bulb),0 0 36px color-mix(in srgb,var(--bulb),transparent 30%)!important}
-.garland-bulb:before{top:-5px!important;left:3px!important;width:6px!important;height:6px!important}
-.snow-field{position:fixed!important;inset:0!important;z-index:111!important;pointer-events:none!important;overflow:hidden!important}
-.snowflake{z-index:113!important;top:-35px!important;min-width:22px;min-height:22px;filter:drop-shadow(0 0 5px #bde8ff)}
-.snow-burst{position:fixed!important;z-index:114!important}
-@media(max-width:760px){.xmas-garland{height:48px!important}.garland-bulb{width:8px!important;height:12px!important;margin-top:21px!important}.settings-trigger{padding:9px 10px;font-size:9px}.settings-trigger span{display:none}}
-@media(max-width:420px){.theme-options{grid-template-columns:1fr}.theme-preview{height:56px}}
 
+/* WINTER FX V2 — elegant festoon + visible snowfall */
+.xmas-world{position:fixed!important;inset:0!important;z-index:999!important;display:block!important;pointer-events:none!important;overflow:visible!important}
+.xmas-garland{position:fixed!important;z-index:1001!important;top:0!important;left:0!important;width:100%!important;height:112px!important;padding:0!important;display:block!important;pointer-events:none!important;opacity:1!important;filter:drop-shadow(0 3px 8px #000b)!important}
+.xmas-garland:before{content:none!important}
+.garland-wire{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.garland-wire path{fill:none;stroke:#9db6c8;stroke-width:2.4;stroke-linecap:round;filter:drop-shadow(0 1px 3px #000)}
+.garland-wire path+path{stroke:#f0f8ff;stroke-width:.7;opacity:.65}
+.garland-bulb{position:absolute!important;display:block!important;width:13px!important;height:17px!important;margin:0!important;border:1px solid #ffffff55!important;border-radius:48% 48% 55% 55%!important;background:radial-gradient(circle at 34% 22%,#fff 0 9%,#fff9 12%,var(--bulb) 38%,color-mix(in srgb,var(--bulb),#030712 22%) 100%)!important;box-shadow:0 0 7px 2px var(--bulb),0 0 17px 4px var(--bulb),0 0 33px 6px color-mix(in srgb,var(--bulb),transparent 40%)!important;animation:garlandGlow var(--blink,1.4s) ease-in-out infinite!important;animation-delay:var(--delay,0s)!important;transform-origin:50% -12px!important}
+.garland-bulb:before{content:""!important;position:absolute!important;top:-6px!important;left:3px!important;width:5px!important;height:6px!important;border-radius:2px 2px 0 0!important;background:linear-gradient(90deg,#657789,#f4fbff,#657789)!important}
+.garland-bulb:after{content:""!important;position:absolute!important;top:2px!important;left:3px!important;width:3px!important;height:6px!important;border-radius:50%!important;background:#fff!important;opacity:.8!important;filter:blur(.5px)!important}
+@keyframes garlandGlow{0%,100%{opacity:.68;filter:brightness(.85);transform:scale(.92)}45%{opacity:1;filter:brightness(1.7);transform:scale(1.12)}70%{opacity:.9;filter:brightness(1.25)}}
+.snow-field{position:fixed!important;inset:0!important;z-index:1000!important;display:block!important;overflow:hidden!important;pointer-events:none!important}
+.snowflake{position:absolute!important;top:-40px!important;z-index:1002!important;display:grid!important;place-items:center!important;min-width:28px!important;min-height:28px!important;padding:0!important;border:0!important;background:transparent!important;color:#f4fbff!important;font-family:Arial,sans-serif!important;font-weight:400!important;line-height:1!important;pointer-events:auto!important;cursor:pointer!important;text-shadow:0 0 5px #fff,0 0 13px #9bdcff,0 0 24px #48aaff!important;opacity:var(--flake-opacity,.9)!important;animation:snowFall var(--fall-time,9s) linear forwards!important;will-change:transform!important}
+.snow-burst{position:fixed!important;z-index:1003!important;pointer-events:none!important;color:#fff!important;text-shadow:0 0 10px #8bd5ff,0 0 22px #fff!important}
+@media(max-width:760px){.xmas-garland{height:82px!important}.garland-bulb{width:9px!important;height:13px!important}}
 </style></head>
 <body data-server="planet">
 
@@ -1258,27 +1239,37 @@ document.addEventListener('keydown',event=>{if(event.key==='Escape'){document.qu
 
 function createGarland(){
  const garland=document.getElementById('xmasGarland');
- if(!garland||garland.children.length)return;
- const colors=['#68baff','#ffd166','#f78fb3','#b7f7d8','#c7a6ff','#ff8e72'];
- for(let i=0;i<42;i++){
-  const bulb=document.createElement('span');
-  bulb.className='garland-bulb';
-  bulb.style.setProperty('--delay',(-Math.random()*2.8)+'s');
-  bulb.style.setProperty('--blink',(1.05+Math.random()*1.7)+'s');
+ if(!garland)return;
+ garland.replaceChildren();
+ const ns='http://www.w3.org/2000/svg';
+ const wire=document.createElementNS(ns,'svg');
+ wire.setAttribute('class','garland-wire');wire.setAttribute('viewBox','0 0 1200 112');wire.setAttribute('preserveAspectRatio','none');
+ const path=document.createElementNS(ns,'path');path.setAttribute('d','M-10 15 C 150 15 170 76 300 76 S 470 15 600 15 S 770 76 900 76 S 1070 15 1210 15');wire.appendChild(path);
+ const highlight=document.createElementNS(ns,'path');highlight.setAttribute('d','M-10 13 C 150 13 170 74 300 74 S 470 13 600 13 S 770 74 900 74 S 1070 13 1210 13');wire.appendChild(highlight);
+ garland.appendChild(wire);
+ const colors=['#ff5268','#ffd166','#58c7ff','#b68cff','#61e6a8','#ff8bcb'];
+ const count=Math.max(24,Math.min(48,Math.floor(window.innerWidth/28)));
+ for(let i=0;i<count;i++){
+  const x=5+i*(90/(count-1));
+  const y=15+61*(.5-.5*Math.cos((x/100)*Math.PI*4));
+  const bulb=document.createElement('span');bulb.className='garland-bulb';
+  bulb.style.left=x+'%';bulb.style.top=(y+3)+'px';
+  bulb.style.setProperty('--delay',(-Math.random()*2.5)+'s');
+  bulb.style.setProperty('--blink',(1.1+Math.random()*1.7)+'s');
   bulb.style.setProperty('--bulb',colors[i%colors.length]);
   garland.appendChild(bulb);
  }
 }
 function createSnowflake(){
  const field=document.getElementById('snowField');
- if(!field||field.childElementCount>34)return;
+ if(!field||field.childElementCount>58)return;
  const flake=document.createElement('button');
  flake.type='button';flake.className='snowflake';flake.setAttribute('aria-label','Разбить снежинку');
  flake.textContent=['❄','✦','❅','❆','✧'][Math.floor(Math.random()*5)];
  flake.style.left=(Math.random()*100)+'%';
- flake.style.setProperty('--flake-size',(9+Math.random()*14)+'px');
- flake.style.setProperty('--flake-opacity',(0.42+Math.random()*.5).toFixed(2));
- flake.style.setProperty('--fall-time',(8+Math.random()*8)+'s');
+ flake.style.setProperty('--flake-size',(14+Math.random()*15)+'px');
+ flake.style.setProperty('--flake-opacity',(0.72+Math.random()*.28).toFixed(2));
+ flake.style.setProperty('--fall-time',(7+Math.random()*6)+'s');
  flake.style.setProperty('--drift',(-45+Math.random()*90)+'px');
  flake.addEventListener('click',event=>{
   event.preventDefault();event.stopPropagation();playIceSound();
@@ -1300,23 +1291,23 @@ function makeSnow(){
  clearInterval(snowTimer);
  const field=document.getElementById('snowField');
  if(!field||document.body.dataset.theme==='plain')return;
- for(let i=0;i<26;i++)setTimeout(createSnowflake,i*105);
- snowTimer=setInterval(createSnowflake,390);
+ for(let i=0;i<48;i++)setTimeout(createSnowflake,i*75);
+ snowTimer=setInterval(createSnowflake,190);
 }
 function setTheme(theme){
  const winter=theme==='winter';
  document.body.dataset.theme=winter?'winter':'plain';
- try{localStorage.setItem('nineangel_theme_choice',winter?'winter':'plain')}catch(e){}
+ try{localStorage.setItem('nineangel_theme_choice_v2',winter?'winter':'plain')}catch(e){}
  document.querySelectorAll('[data-theme-choice]').forEach(button=>button.classList.toggle('active',button.dataset.themeChoice===(winter?'winter':'plain')));
  const status=document.getElementById('themeStatus');
  if(status)status.textContent=winter?'Зимняя тема включена':'Обычная тема включена';
- if(winter)makeSnow();else{clearInterval(snowTimer);const field=document.getElementById('snowField');if(field)field.replaceChildren()}
+ if(winter){makeSnow();}else{clearInterval(snowTimer);const field=document.getElementById('snowField');if(field)field.replaceChildren()}
 }
 function openSettings(){document.getElementById('settingsModal').classList.add('open');document.body.style.overflow='hidden'}
 function closeSettings(){document.getElementById('settingsModal').classList.remove('open');document.body.style.overflow=''}
 document.getElementById('settingsModal').addEventListener('click',event=>{if(event.target.id==='settingsModal')closeSettings()});
 createGarland();
-let savedTheme='winter';try{savedTheme=localStorage.getItem('nineangel_theme_choice')||'winter'}catch(e){}
+let savedTheme='winter';try{savedTheme=localStorage.getItem('nineangel_theme_choice_v2')||'winter'}catch(e){}
 setTheme(savedTheme);
 
 if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){try{const targets=document.querySelectorAll('.hero-photo,.section-head,.live-panel,.merch-card,.ticket,.faq-item');const observer=new IntersectionObserver((entries,obs)=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');obs.unobserve(entry.target)}})},{threshold:.12,rootMargin:'0px 0px -36px 0px'});targets.forEach((el,i)=>{el.classList.add('reveal-item');el.style.setProperty('--reveal-delay',(i%3)*75+'ms');observer.observe(el)});document.body.classList.add('motion-ready')}catch(e){}}
