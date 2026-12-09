@@ -1291,6 +1291,61 @@ body[data-server="delta"] .hero-photo img {
   body[data-server="delta"] .hero-photo img { height: 100% !important; }
 }
 
+
+/* HERO SCALE PASS: larger headline, readable copy, and a bigger square cover */
+@media (min-width: 761px) {
+  body[data-server="planet"] .hero,
+  body[data-server="delta"] .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(420px, 1.08fr) !important;
+    gap: clamp(32px, 4vw, 64px) !important;
+    width: min(100% - 64px, 1320px) !important;
+  }
+  body[data-server="planet"] .hero-photo,
+  body[data-server="delta"] .hero-photo {
+    width: 100% !important;
+    max-width: 620px !important;
+    justify-self: end !important;
+  }
+  body[data-server="planet"] .hero h1,
+  body[data-server="delta"] .hero h1 {
+    font-size: clamp(64px, 7.6vw, 112px) !important;
+    line-height: .91 !important;
+  }
+  body[data-server="planet"] .hero .lead,
+  body[data-server="delta"] .hero .lead {
+    max-width: 620px !important;
+    font-size: clamp(15px, 1.25vw, 18px) !important;
+    line-height: 1.85 !important;
+  }
+  body[data-server="planet"] .hero .event-date,
+  body[data-server="delta"] .hero .event-date,
+  body[data-server="planet"] .hero .eyebrow,
+  body[data-server="delta"] .hero .eyebrow {
+    font-size: 12px !important;
+  }
+}
+@media (max-width: 760px) {
+  body[data-server="planet"] .hero,
+  body[data-server="delta"] .hero {
+    gap: 25px !important;
+  }
+  body[data-server="planet"] .hero h1,
+  body[data-server="delta"] .hero h1 {
+    font-size: clamp(54px, 12vw, 76px) !important;
+  }
+  body[data-server="planet"] .hero .lead,
+  body[data-server="delta"] .hero .lead {
+    font-size: 15px !important;
+    line-height: 1.8 !important;
+  }
+  body[data-server="planet"] .hero-photo,
+  body[data-server="delta"] .hero-photo {
+    width: 100% !important;
+    max-width: 560px !important;
+    justify-self: center !important;
+  }
+}
+
 </style></head>
 <body data-server="planet">
 
