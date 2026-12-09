@@ -1177,86 +1177,6 @@ body[data-theme="winter"] .xmas-world{display:block!important}
 @keyframes settingsFade{from{opacity:0}to{opacity:1}}@keyframes settingsRise{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
 @media(max-width:480px){.settings-trigger{padding:9px 10px}.settings-trigger>span{font-size:9px}.settings-panel{padding:24px 18px}.theme-options{gap:8px}.theme-option{padding:9px}}
 
-/* WINTER SNOW — no tree */
-.snow-accumulation{position:fixed;left:0;right:0;bottom:-1px;width:100%;height:100vh;z-index:4;pointer-events:none;transform:scaleY(var(--snow-depth,.018));transform-origin:50% 100%;transition:transform 2s linear;filter:drop-shadow(0 -5px 12px #c9eaff30)}
-.snow-accumulation .snow-base{fill:url(#snowBaseGradient)}
-.snow-accumulation .snow-ridge{fill:url(#snowRidgeGradient);opacity:.94}
-.snow-accumulation .snow-glitter{fill:#fff;opacity:.72}
-body[data-theme="plain"] .snow-accumulation{display:none!important}
-@media(max-width:600px){.snow-accumulation{opacity:.92}}
-
-/* VIPERR / RRRR — high-voltage visual direction */
-:root{--acid:#b6ff35;--acid2:#e1ff9d;--line:#b6ff3530;--muted:#a3a99c;--vip-red:#ff3157;--vip-blue:#3b8cff}
-body{background-color:#050605;background-image:radial-gradient(ellipse at 82% 4%,#243d174d 0,transparent 34%),radial-gradient(ellipse at 4% 42%,#1d3b6a44 0,transparent 34%),linear-gradient(180deg,#050605 0%,#090b08 48%,#030403 100%)}
-body:before{opacity:.22;background-size:42px 42px;background-image:linear-gradient(#b6ff3509 1px,transparent 1px),linear-gradient(90deg,#b6ff3509 1px,transparent 1px)}
-::selection{background:var(--acid);color:#050605}
-header{height:72px;border-bottom:1px solid #b6ff3530;background:#050605d9}
-header:after{height:2px;background:linear-gradient(90deg,transparent,var(--acid),var(--vip-red),transparent);opacity:.75}
-.logo{font-family:Unbounded,Manrope,sans-serif;font-size:17px;letter-spacing:-.08em;text-shadow:0 0 22px #b6ff3530}
-.logo b{color:var(--acid)}
-nav{font-size:10px;letter-spacing:.17em;color:#d4d8cb}
-nav a:hover{color:var(--acid)}
-nav a:after{height:2px;background:var(--acid);box-shadow:0 0 12px var(--acid)}
-.settings-trigger{border:1px solid #b6ff3566!important;background:linear-gradient(120deg,#b6ff3518,#ffffff03)!important;color:var(--acid)!important;border-radius:3px!important;letter-spacing:.16em!important;transition:.3s var(--ease-out)}
-.settings-trigger:hover{box-shadow:0 0 28px #b6ff3528!important;transform:translateY(-2px) skewX(-3deg)}
-.hero{min-height:calc(94vh - 72px);gap:clamp(28px,5vw,76px);padding-top:clamp(72px,10vw,145px);padding-bottom:clamp(78px,11vw,145px)}
-.hero:before{content:"RRRR";position:absolute;z-index:0;right:-.04em;top:7%;font:900 clamp(130px,25vw,360px)/.8 Unbounded,sans-serif;letter-spacing:-.13em;color:#b6ff3507;pointer-events:none;white-space:nowrap;animation:rrrDrift 12s ease-in-out infinite alternate}
-.hero>div:first-child{z-index:2}
-.event-date{display:inline-flex;flex-direction:column;gap:6px;margin-bottom:24px;padding:11px 14px;border-left:2px solid var(--acid);background:linear-gradient(90deg,#b6ff3512,transparent);color:#c6cbbd;font-size:9px;letter-spacing:.15em}
-.event-date span{color:var(--acid);font-weight:900}
-.event-date strong{font-size:9px;letter-spacing:.09em}
-.eyebrow{color:var(--acid);letter-spacing:.28em}
-.hero .eyebrow{border:1px solid #b6ff3540;border-radius:2px;background:#b6ff3509}
-.hero .eyebrow:before{background:var(--acid);box-shadow:0 0 16px var(--acid)}
-h1,.section h2,.live-copy h3,.ticket h3,.merch-body h3{font-family:Unbounded,Manrope,sans-serif;text-transform:uppercase}
-h1{font-size:clamp(49px,7.8vw,104px);letter-spacing:-.105em;line-height:.91}
-h1 span{background:linear-gradient(100deg,#b6ff35 0%,#f4ffd8 30%,#7dbbff 60%,#b6ff35 82%);background-size:260% auto;text-shadow:0 0 45px #b6ff3520}
-.lead{color:#c1c7b9;font-size:13px;max-width:470px}
-.btn,.nav-cta{border-radius:2px;clip-path:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,9px 100%,0 calc(100% - 9px));letter-spacing:.17em}
-.btn.primary{border:1px solid var(--acid);background:linear-gradient(110deg,#b6ff35,#e5ff9b);color:#080b05;box-shadow:0 0 24px #b6ff3520,0 8px 28px #0009}
-.btn.secondary,.nav-cta{border-color:#b6ff3550;background:#b6ff3508;color:#e6ecd9}
-.btn:hover,.nav-cta:hover{box-shadow:0 0 32px #b6ff3540,0 14px 35px #0009;transform:translateY(-3px) skewX(-2deg)}
-.hero-photo{transform:rotate(1.2deg);transition:transform .7s var(--ease-out)}
-.hero-photo:hover{transform:rotate(0) scale(1.015)}
-.hero-photo:before{background:linear-gradient(135deg,var(--acid),transparent 40%,var(--vip-red));opacity:.48}
-.hero-photo img{border:1px solid #b6ff3566;border-radius:2px;filter:saturate(.72) contrast(1.18) brightness(.76)}
-.photo-label{border:1px solid #b6ff3566;border-radius:2px;color:var(--acid2);letter-spacing:.22em}
-.section{padding-top:clamp(64px,8vw,110px);padding-bottom:clamp(64px,8vw,110px)}
-.section:before{background:linear-gradient(90deg,transparent,#b6ff3535,transparent)}
-.section h2{letter-spacing:-.09em}
-.section h2:after{width:80px;height:2px;background:linear-gradient(90deg,var(--acid),var(--vip-red),transparent);box-shadow:0 0 18px #b6ff3555}
-.live-panel{border-color:#b6ff3540;border-radius:3px;background:linear-gradient(120deg,#12190e,#080b09);box-shadow:0 25px 90px #0009}
-.live-art{background:radial-gradient(ellipse at 50% 70%,#b6ff3524,transparent 60%),linear-gradient(145deg,#172415,#080a08)}
-.live-art:before{background:linear-gradient(transparent,var(--acid),transparent)}
-.live-word{text-shadow:0 0 38px #b6ff3555;font-family:Unbounded,sans-serif}
-.live-word b{color:var(--acid)}
-.live-copy h3{letter-spacing:-.09em}
-.merch-card{border-color:#b6ff3528;border-radius:3px;background:linear-gradient(145deg,#12170f,#070907)}
-.merch-card:hover{border-color:#b6ff35a8;box-shadow:0 25px 65px #000b,0 0 35px #b6ff3518}
-.merch-art{background:radial-gradient(circle at 50% 50%,#b6ff3522,transparent 60%),linear-gradient(145deg,#172415,#080a08)}
-.merch-art:after{border-color:#b6ff3535;border-radius:2px}
-.merch-art small{color:var(--acid2)}
-.merch-bottom strong,.ticket-price{color:var(--acid)}
-.ticket{border-color:#b6ff3577;border-radius:3px;background:radial-gradient(circle at 90% 0%,#b6ff3519,transparent 42%),linear-gradient(145deg,#131b10,#080a08);box-shadow:0 24px 70px #000a}
-.ticket h3{letter-spacing:-.08em}
-.faq-item{border-color:#b6ff352c}
-.faq-item b{font-family:Unbounded,sans-serif;font-size:11px;letter-spacing:-.03em}
-footer{border-color:#b6ff3533;background:#040504;color:#8f9987}
-.modal-box,.settings-panel{border-color:#b6ff356b!important;border-radius:3px!important;background:linear-gradient(145deg,#151d10,#070907)!important;box-shadow:0 30px 110px #000e,0 0 40px #b6ff3512!important}
-.field input{border-color:#b6ff3555;background:#070a06}
-.field input:focus{border-color:var(--acid);box-shadow:0 0 0 3px #b6ff3522}
-.total{border-color:#b6ff3533}
-.total strong{color:var(--acid)}
-.warning{border-color:var(--acid);background:#b6ff350d;color:#e7f2d5!important}
-.xmas-garland{opacity:.85}
-.garland-bulb{filter:saturate(1.25)}
-.snow-accumulation{opacity:.72;filter:drop-shadow(0 -5px 18px #b6ff3515)}
-.scroll-progress{background:linear-gradient(90deg,var(--acid),#fff,var(--vip-red));box-shadow:0 0 18px #b6ff35}
-@keyframes rrrDrift{from{transform:translate3d(0,0,0) skewX(-5deg);opacity:.45}to{transform:translate3d(-2%,9px,0) skewX(4deg);opacity:1}}
-@keyframes viperrFlicker{0%,94%,100%{text-shadow:0 0 22px #b6ff3520}95%{text-shadow:-4px 0 #ff315766,4px 0 #3b8cff66}}
-h1{animation:heroTitle 1.05s var(--ease-out) .08s both,viperrFlicker 7s steps(1) 2s infinite}
-@media(max-width:760px){header{height:64px}.hero{min-height:auto;padding-top:68px}.hero:before{top:12%;font-size:42vw}.event-date{max-width:100%}.event-date strong{font-size:8px}.hero-photo{transform:none}}
-@media(prefers-reduced-motion:reduce){.hero:before,h1{animation:none!important}}
 </style></head>
 <body data-server="planet">
 
@@ -1277,15 +1197,7 @@ h1{animation:heroTitle 1.05s var(--ease-out) .08s both,viperrFlicker 7s steps(1)
 <div class="xmas-world" id="xmasWorld">
 <div class="xmas-garland" id="xmasGarland"></div>
 <div class="snow-field" id="snowField"></div>
-<svg class="snow-accumulation" id="snowAccumulation" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
-<defs>
- <linearGradient id="snowBaseGradient" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8fdff"/><stop offset=".38" stop-color="#dceefa"/><stop offset="1" stop-color="#9fc5e4"/></linearGradient>
- <linearGradient id="snowRidgeGradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#eaf6ff"/><stop offset="1" stop-color="#b9d8f0"/></linearGradient>
-</defs>
-<path class="snow-base" d="M0 900V790 Q95 744 190 786 T390 776 T610 794 T820 770 T1030 792 T1240 764 T1440 790V900Z"/>
-<path class="snow-ridge" d="M0 900V832 Q140 786 270 829 Q390 858 520 812 Q650 768 780 820 Q930 864 1050 811 Q1190 750 1320 814 Q1390 840 1440 817V900Z"/>
-<g class="snow-glitter"><circle cx="110" cy="820" r="3"/><circle cx="340" cy="840" r="2"/><circle cx="590" cy="812" r="3"/><circle cx="900" cy="838" r="2.5"/><circle cx="1170" cy="820" r="3"/><circle cx="1360" cy="840" r="2"/></g>
-</svg>
+
 </div>
 
 <div class="settings-modal" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle"><div class="settings-panel"><button class="settings-close" type="button" onclick="closeSettings()" aria-label="Закрыть">×</button><div class="eyebrow">NINEVERSE / DISPLAY</div><h3 id="settingsTitle">НАСТРОЙКИ</h3><p>Выбери оформление сайта.</p><div class="theme-options"><button type="button" class="theme-option" data-theme-choice="winter" onclick="setTheme('winter')"><span class="theme-preview winter-preview">❄ ✦ ❄</span><strong>Зимняя тема</strong><small>Гирлянда и падающий снег</small></button><button type="button" class="theme-option" data-theme-choice="plain" onclick="setTheme('plain')"><span class="theme-preview plain-preview">N / A</span><strong>Обычная тема</strong><small>Чистый NINEVERSE без снега</small></button></div><div class="theme-status" id="themeStatus">Зимняя тема включена</div><button class="btn secondary settings-done" type="button" onclick="closeSettings()">ГОТОВО</button></div></div>
@@ -1300,9 +1212,6 @@ h1{animation:heroTitle 1.05s var(--ease-out) .08s both,viperrFlicker 7s steps(1)
 
 let uiAudioContext=null;
 let snowTimer=null;
-let snowBuildTimer=null;
-let snowBuildStarted=Date.now();
-const SNOW_BUILD_DURATION=45*60*1000;
 
 function ensureAudio(){
  try{
@@ -1440,18 +1349,6 @@ function createSnowflake(){
  flake.addEventListener('animationend',()=>flake.remove());
  field.appendChild(flake);
 }
-function updateSnowAccumulation(){
- const layer=document.getElementById('snowAccumulation');
- if(!layer||document.body.dataset.theme!=='winter')return;
- const progress=Math.min(1,(Date.now()-snowBuildStarted)/SNOW_BUILD_DURATION);
- const eased=progress*progress*(3-2*progress);
- layer.style.setProperty('--snow-depth',(0.018+eased*1.12).toFixed(4));
-}
-function startSnowBuild(){
- clearInterval(snowBuildTimer);
- updateSnowAccumulation();
- snowBuildTimer=setInterval(updateSnowAccumulation,12000);
-}
 function makeSnow(){
  clearInterval(snowTimer);
  const field=document.getElementById('snowField');
@@ -1467,7 +1364,7 @@ function setTheme(theme){
  document.querySelectorAll('[data-theme-choice]').forEach(button=>button.classList.toggle('active',button.dataset.themeChoice===(winter?'winter':'plain')));
  const status=document.getElementById('themeStatus');
  if(status)status.textContent=winter?'Зимняя тема включена':'Обычная тема включена';
- if(winter){makeSnow();startSnowBuild();}else{clearInterval(snowTimer);clearInterval(snowBuildTimer);const field=document.getElementById('snowField');if(field)field.replaceChildren();const layer=document.getElementById('snowAccumulation');if(layer)layer.style.setProperty('--snow-depth','.018')}
+ if(winter){makeSnow();}else{clearInterval(snowTimer);const field=document.getElementById('snowField');if(field)field.replaceChildren();}
 }
 function openSettings(){document.getElementById('settingsModal').classList.add('open');document.body.style.overflow='hidden'}
 function closeSettings(){document.getElementById('settingsModal').classList.remove('open');document.body.style.overflow=''}
