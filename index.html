@@ -1177,6 +1177,34 @@ body[data-theme="winter"] .xmas-world{display:block!important}
 @keyframes settingsFade{from{opacity:0}to{opacity:1}}@keyframes settingsRise{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
 @media(max-width:480px){.settings-trigger{padding:9px 10px}.settings-trigger>span{font-size:9px}.settings-panel{padding:24px 18px}.theme-options{gap:8px}.theme-option{padding:9px}}
 
+
+/* NINEVERSE PERFORMANCE PASS — crisp visuals, restrained GPU work */
+:root{color-scheme:dark;--line:#4da6ff38}
+body:after,.pointer-aura{display:none!important}
+header{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(7,10,15,.96)!important}
+.server-gate{backdrop-filter:none!important}
+.hero-photo:before{filter:none!important;opacity:.32}
+.hero-photo img{box-shadow:0 18px 48px #0009!important}
+.section{content-visibility:auto;contain-intrinsic-size:auto 680px}
+.btn,.nav-cta,.settings-trigger,.theme-option,.gate-card{touch-action:manipulation}
+button:focus-visible,a:focus-visible{outline:2px solid #b8ddff;outline-offset:4px}
+.merch-card,.live-panel,.ticket{box-shadow:0 14px 42px #0005}
+.merch-card:hover{transform:translateY(-4px)!important}
+.hero-photo:hover img{transform:none!important}
+@media(hover:none){.merch-card:hover,.live-panel:hover,.gate-card:hover{transform:none!important;box-shadow:0 14px 42px #0005!important}.hero-photo:hover img{filter:saturate(.68) contrast(1.13) brightness(.78)!important}}
+@media(max-width:760px){
+  .hero{min-height:0;padding-top:48px;padding-bottom:48px}
+  .hero-photo img{height:min(68vw,340px)}
+  .section{padding:42px 0}
+  .section:before{opacity:.6}
+  .live-panel:hover{transform:none}
+  .merch-card:hover{transform:none}
+  .modal-box{backdrop-filter:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-photo,.hero-photo:before,.hero-photo:after,.hero .eyebrow,h1,.hero .lead,.hero .buttons,.live-word,.mic,.live-art,.voxel-head,.merch-card:before{animation:none!important;transition:none!important}
+}
+
 </style></head>
 <body data-server="planet">
 
@@ -1319,7 +1347,7 @@ function createGarland(){
 }
 function createSnowflake(){
  const field=document.getElementById('snowField');
- if(!field||field.childElementCount>58)return;
+ if(!field||field.childElementCount>=34||document.hidden)return;
  const flake=document.createElement('button');
  flake.type='button';flake.className='snowflake';flake.setAttribute('aria-label','Разбить снежинку');
  const kind=Math.random();
@@ -1353,8 +1381,8 @@ function makeSnow(){
  clearInterval(snowTimer);
  const field=document.getElementById('snowField');
  if(!field||document.body.dataset.theme==='plain')return;
- for(let i=0;i<48;i++)setTimeout(createSnowflake,i*75);
- snowTimer=setInterval(createSnowflake,190);
+ for(let i=0;i<22;i++)setTimeout(createSnowflake,i*105);
+ snowTimer=setInterval(()=>{if(!document.hidden)createSnowflake()},420);
 }
 function setTheme(theme){
  const winter=theme==='winter';
