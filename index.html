@@ -1176,6 +1176,23 @@ body[data-theme="winter"] .xmas-world{display:block!important}
 .settings-done{width:100%;margin-top:12px}
 @keyframes settingsFade{from{opacity:0}to{opacity:1}}@keyframes settingsRise{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
 @media(max-width:480px){.settings-trigger{padding:9px 10px}.settings-trigger>span{font-size:9px}.settings-panel{padding:24px 18px}.theme-options{gap:8px}.theme-option{padding:9px}}
+
+/* WINTER SCENE — slowly building snowdrifts and a decorated tree */
+.snow-accumulation{position:fixed;left:0;right:0;bottom:-1px;width:100%;height:100vh;z-index:4;pointer-events:none;transform:scaleY(var(--snow-depth,.018));transform-origin:50% 100%;transition:transform 2s linear;filter:drop-shadow(0 -5px 12px #c9eaff30)}
+.snow-accumulation .snow-base{fill:url(#snowBaseGradient)}
+.snow-accumulation .snow-ridge{fill:url(#snowRidgeGradient);opacity:.94}
+.snow-accumulation .snow-glitter{fill:#fff;opacity:.72}
+.winter-tree{position:fixed;right:clamp(10px,2.4vw,34px);bottom:clamp(7px,1.3vh,16px);width:clamp(100px,12vw,166px);height:auto;z-index:7;pointer-events:none;filter:drop-shadow(0 9px 16px #0009);transform-origin:50% 100%;animation:treeBreathe 5.8s ease-in-out infinite}
+.winter-tree .tree-light{animation:treeTwinkle var(--twinkle,2s) ease-in-out infinite alternate;animation-delay:var(--delay,0s)}
+.winter-tree .tree-star{transform-box:fill-box;transform-origin:center;animation:starPulse 3.2s ease-in-out infinite}
+.winter-tree .tree-snow{filter:drop-shadow(0 1px 2px #fff8)}
+.winter-tree .tree-bauble{stroke:#ffffffaa;stroke-width:1.2}
+@keyframes treeBreathe{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes treeTwinkle{0%{opacity:.42;filter:brightness(.75)}100%{opacity:1;filter:brightness(1.7) drop-shadow(0 0 5px currentColor)}}
+@keyframes starPulse{0%,100%{transform:scale(.92) rotate(-5deg)}50%{transform:scale(1.08) rotate(5deg)}}
+body[data-theme="plain"] .snow-accumulation,body[data-theme="plain"] .winter-tree{display:none!important}
+@media(max-width:600px){.winter-tree{width:clamp(78px,23vw,112px);right:7px;bottom:5px}.snow-accumulation{opacity:.92}}
+@media(prefers-reduced-motion:reduce){.winter-tree,.winter-tree .tree-star,.winter-tree .tree-light{animation:none!important}}
 </style></head>
 <body data-server="planet">
 
@@ -1193,7 +1210,50 @@ body[data-theme="winter"] .xmas-world{display:block!important}
 <section class="section wrap" id="faq"><div class="faq"><div><div class="eyebrow">GOOD TO KNOW</div><h2>ВОПРОСЫ<br>И ОТВЕТЫ.</h2></div><div><div class="faq-item"><b>Где пройдёт концерт?</b><p class="planet-only">Концерт пройдёт на сервере «Третья планета». Инструкции по входу и точка сбора будут опубликованы отдельно.</p><p class="delta-only">Концерт пройдёт на сервере DeltaMine. Инструкции по входу и точка сбора будут опубликованы отдельно.</p></div><div class="faq-item"><b>Когда состоится событие?</b><p>Событие запланировано на субботу, 12 декабря, и воскресенье, 13 декабря 2026 года. Время начала организаторы объявят отдельно.</p></div><div class="faq-item"><b>Как оплатить покупку?</b><p class="planet-only">Напиши в личные сообщения Discord пользователю 9mice_viperr. Билет — 16 алмазов или 12 AR; головы — 10 алмазов или 7 AR; роспись — 8 алмазов или 5 AR.</p><p class="delta-only">Переведи стоимость покупки через сайт DeltaMine на кошелёк «Банк». Билет стоит 16 AR, стоимость мерча указана в карточках.</p></div></div></div></section>
 </main><footer><div class="wrap"><span class="logo">NINE <b>ANGEL</b></span><span>KAI ANGEL × 9MICE</span><span class="planet-only">MINECRAFT CONCERT · ТРЕТЬЯ ПЛАНЕТА</span><span class="delta-only">MINECRAFT CONCERT · DELTAMINE</span></div></footer>
 
-<div class="xmas-world" id="xmasWorld"><div class="xmas-garland" id="xmasGarland"></div><div class="snow-field" id="snowField"></div></div>
+<div class="xmas-world" id="xmasWorld">
+<div class="xmas-garland" id="xmasGarland"></div>
+<div class="snow-field" id="snowField"></div>
+<svg class="snow-accumulation" id="snowAccumulation" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+ <linearGradient id="snowBaseGradient" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8fdff"/><stop offset=".38" stop-color="#dceefa"/><stop offset="1" stop-color="#9fc5e4"/></linearGradient>
+ <linearGradient id="snowRidgeGradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#eaf6ff"/><stop offset="1" stop-color="#b9d8f0"/></linearGradient>
+</defs>
+<path class="snow-base" d="M0 900V790 Q95 744 190 786 T390 776 T610 794 T820 770 T1030 792 T1240 764 T1440 790V900Z"/>
+<path class="snow-ridge" d="M0 900V832 Q140 786 270 829 Q390 858 520 812 Q650 768 780 820 Q930 864 1050 811 Q1190 750 1320 814 Q1390 840 1440 817V900Z"/>
+<g class="snow-glitter"><circle cx="110" cy="820" r="3"/><circle cx="340" cy="840" r="2"/><circle cx="590" cy="812" r="3"/><circle cx="900" cy="838" r="2.5"/><circle cx="1170" cy="820" r="3"/><circle cx="1360" cy="840" r="2"/></g>
+</svg>
+</div>
+<svg class="winter-tree" id="winterTree" viewBox="0 0 220 310" role="img" aria-label="Нарядная новогодняя ёлка" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="treeGreen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#42d99a"/><stop offset=".42" stop-color="#08784f"/><stop offset="1" stop-color="#03402f"/></linearGradient>
+ <linearGradient id="treeDeep" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16885e"/><stop offset="1" stop-color="#022e28"/></linearGradient>
+ <linearGradient id="treeGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4b1"/><stop offset=".5" stop-color="#e8ad35"/><stop offset="1" stop-color="#9a5c12"/></linearGradient>
+ <radialGradient id="treeRed"><stop stop-color="#fff0e8"/><stop offset=".28" stop-color="#ff9b88"/><stop offset="1" stop-color="#a91f37"/></radialGradient>
+ <radialGradient id="treeBlue"><stop stop-color="#e8fbff"/><stop offset=".3" stop-color="#82dcff"/><stop offset="1" stop-color="#1765ad"/></radialGradient>
+ <filter id="treeGlow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<ellipse cx="111" cy="294" rx="78" ry="10" fill="#020b16" opacity=".48"/>
+<path d="M99 235h25v53H99z" fill="#754322"/><path d="M105 235h7v53h-7z" fill="#b77b42" opacity=".65"/>
+<path d="M111 20L70 93h24L48 150h32L25 215q-4 9 10 9h151q14 0 10-9l-55-65h31l-46-57h23z" fill="url(#treeGreen)" stroke="#8be5b9" stroke-opacity=".22" stroke-width="2"/>
+<path d="M111 20L70 93l25 0-46 57 32 0-56 65q-4 9 10 9h24q28-19 42-49z" fill="url(#treeDeep)" opacity=".55"/>
+<path class="tree-snow" d="M111 20L95 49l10-4 6 7 8-7 9 5zM70 93l24 0 8-8 9 8 11-7 8 7 10 0-8 12H63zM48 150h32l10-9 13 9 12-8 14 8h31l10 12H39zM25 215q-4 9 10 9h151q14 0 10-9l-8-10-13 8-13-6-15 7-14-7-15 7-16-7-14 8-18-8-18 8-15-8z" fill="#f3fbff"/>
+<path d="M78 104q34 15 69 0M58 163q51 20 106 0M40 211q69 21 140 0" fill="none" stroke="#73e6b5" stroke-width="2" opacity=".35"/>
+<path d="M70 112q39 32 79 1M51 177q58 37 119 0" fill="none" stroke="#f3cf75" stroke-width="2.3" stroke-linecap="round" opacity=".8"/>
+<g filter="url(#treeGlow)">
+<circle class="tree-light" cx="110" cy="70" r="4" fill="#ffe58c" style="--twinkle:1.7s;--delay:.2s"/>
+<circle class="tree-light" cx="81" cy="126" r="4" fill="#ff7e9b" style="--twinkle:2.1s;--delay:.8s"/>
+<circle class="tree-light" cx="139" cy="127" r="4" fill="#8bdcff" style="--twinkle:1.5s;--delay:.4s"/>
+<circle class="tree-light" cx="58" cy="184" r="4" fill="#ffe58c" style="--twinkle:2.3s;--delay:1s"/>
+<circle class="tree-light" cx="108" cy="174" r="4" fill="#8dffbd" style="--twinkle:1.8s;--delay:.6s"/>
+<circle class="tree-light" cx="162" cy="184" r="4" fill="#ff8bab" style="--twinkle:2s;--delay:.1s"/>
+</g>
+<g class="tree-bauble"><circle cx="96" cy="91" r="7" fill="url(#treeRed)"/><circle cx="126" cy="111" r="6" fill="url(#treeGold)"/><circle cx="69" cy="151" r="8" fill="url(#treeBlue)"/><circle cx="145" cy="157" r="8" fill="url(#treeRed)"/><circle cx="104" cy="204" r="8" fill="url(#treeGold)"/><circle cx="174" cy="204" r="6" fill="url(#treeBlue)"/></g>
+<path d="M108 24l3-12 3 12 12 4-12 3-3 12-3-12-12-3z" fill="#ffe69a" stroke="#fff4c9" stroke-width="1.5" class="tree-star" filter="url(#treeGlow)"/>
+<path d="M16 278q-4-10 8-12h36q10 3 8 12l-3 13H20z" fill="#9c2545" stroke="#ffd99a" stroke-width="2"/>
+<path d="M25 267v24m29-24v24M20 278h44" stroke="#f8d98d" stroke-width="3"/>
+<path d="M144 281q-3-9 8-11h38q10 2 7 11l-4 12h-46z" fill="#155d9b" stroke="#d7efff" stroke-width="2"/>
+<path d="M155 270v23m30-23v23m-37-12h49" stroke="#d7efff" stroke-width="3"/>
+</svg>
 <div class="settings-modal" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle"><div class="settings-panel"><button class="settings-close" type="button" onclick="closeSettings()" aria-label="Закрыть">×</button><div class="eyebrow">NINEVERSE / DISPLAY</div><h3 id="settingsTitle">НАСТРОЙКИ</h3><p>Выбери оформление сайта.</p><div class="theme-options"><button type="button" class="theme-option" data-theme-choice="winter" onclick="setTheme('winter')"><span class="theme-preview winter-preview">❄ ✦ ❄</span><strong>Зимняя тема</strong><small>Гирлянда и падающий снег</small></button><button type="button" class="theme-option" data-theme-choice="plain" onclick="setTheme('plain')"><span class="theme-preview plain-preview">N / A</span><strong>Обычная тема</strong><small>Чистый NINEVERSE без снега</small></button></div><div class="theme-status" id="themeStatus">Зимняя тема включена</div><button class="btn secondary settings-done" type="button" onclick="closeSettings()">ГОТОВО</button></div></div>
 <div class="modal" id="liveInfo" role="dialog" aria-modal="true"><div class="modal-box"><button class="close" onclick="closeModal('liveInfo')">×</button><div class="eyebrow">LIVE VOCALS / IMPORTANT</div><h3>ЧТО БУДЕТ ЗВУЧАТЬ ВЖИВУЮ?</h3><p>Только часть программы будет исполнена настоящим голосом вживую. Остальная музыкальная часть может быть представлена заранее подготовленными аудиофрагментами и игровыми эффектами. Точный список живых выступлений будет объявлен отдельно.</p><button class="btn primary" onclick="closeModal('liveInfo')">ПОНЯТНО</button></div></div>
 <div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orderTitle"><div class="modal-box"><button class="close" onclick="closeModal('orderModal')">×</button>
@@ -1206,6 +1266,9 @@ body[data-theme="winter"] .xmas-world{display:block!important}
 
 let uiAudioContext=null;
 let snowTimer=null;
+let snowBuildTimer=null;
+let snowBuildStarted=Date.now();
+const SNOW_BUILD_DURATION=45*60*1000;
 
 function ensureAudio(){
  try{
@@ -1343,6 +1406,18 @@ function createSnowflake(){
  flake.addEventListener('animationend',()=>flake.remove());
  field.appendChild(flake);
 }
+function updateSnowAccumulation(){
+ const layer=document.getElementById('snowAccumulation');
+ if(!layer||document.body.dataset.theme!=='winter')return;
+ const progress=Math.min(1,(Date.now()-snowBuildStarted)/SNOW_BUILD_DURATION);
+ const eased=progress*progress*(3-2*progress);
+ layer.style.setProperty('--snow-depth',(0.018+eased*1.12).toFixed(4));
+}
+function startSnowBuild(){
+ clearInterval(snowBuildTimer);
+ updateSnowAccumulation();
+ snowBuildTimer=setInterval(updateSnowAccumulation,12000);
+}
 function makeSnow(){
  clearInterval(snowTimer);
  const field=document.getElementById('snowField');
@@ -1358,7 +1433,7 @@ function setTheme(theme){
  document.querySelectorAll('[data-theme-choice]').forEach(button=>button.classList.toggle('active',button.dataset.themeChoice===(winter?'winter':'plain')));
  const status=document.getElementById('themeStatus');
  if(status)status.textContent=winter?'Зимняя тема включена':'Обычная тема включена';
- if(winter){makeSnow();}else{clearInterval(snowTimer);const field=document.getElementById('snowField');if(field)field.replaceChildren()}
+ if(winter){makeSnow();startSnowBuild();}else{clearInterval(snowTimer);clearInterval(snowBuildTimer);const field=document.getElementById('snowField');if(field)field.replaceChildren();const layer=document.getElementById('snowAccumulation');if(layer)layer.style.setProperty('--snow-depth','.018')}
 }
 function openSettings(){document.getElementById('settingsModal').classList.add('open');document.body.style.overflow='hidden'}
 function closeSettings(){document.getElementById('settingsModal').classList.remove('open');document.body.style.overflow=''}
