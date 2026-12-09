@@ -998,10 +998,126 @@ body[data-server="planet"] .event-date span,body[data-server="planet"] .event-da
 body[data-server="planet"] .scroll-progress{background:linear-gradient(90deg,#176ac5,#b8ddff)!important}
 .delta-only,.delta-block{display:none!important}
 
+
+/* NINE ANGEL / THIRD PLANET — concert ticketing direction */
+:root{--accent-blue:#4da6ff;--accent-ice:#c8e6ff}
+body[data-server="planet"]{background-color:#040811!important;background-image:radial-gradient(ellipse at 70% -14%,#123b68 0,transparent 38%),radial-gradient(ellipse at 8% 42%,#0a1e38 0,transparent 33%),linear-gradient(180deg,#040811 0%,#07111f 47%,#03060c 100%)!important}
+body[data-server="planet"]:before{opacity:.22!important;background-image:linear-gradient(#4da6ff0b 1px,transparent 1px),linear-gradient(90deg,#4da6ff0b 1px,transparent 1px)!important;background-size:64px 64px!important}
+body[data-server="planet"] header{min-height:78px;background:linear-gradient(180deg,#050a13f2,#060d18df)!important;border-bottom:1px solid #4da6ff66!important;box-shadow:0 12px 35px #0008,0 1px 0 #8bc8ff22!important}
+body[data-server="planet"] .logo{letter-spacing:.18em;text-shadow:0 0 24px #2588ef22!important}
+body[data-server="planet"] nav{gap:clamp(14px,2.4vw,30px)!important;color:#c4d6eb!important}
+body[data-server="planet"] nav a{font-size:10px!important;letter-spacing:.14em!important}
+body[data-server="planet"] nav a:after{background:linear-gradient(90deg,#2588ef,#c8e6ff)!important;box-shadow:0 0 12px #2588ef66!important}
+body[data-server="planet"] .sound-toggle{
+ display:inline-flex;align-items:center;gap:9px;padding:10px 12px;
+ border:1px solid #4da6ff65;border-radius:4px;background:#071426;color:#b8ddff;
+ font:900 9px Manrope,Arial,sans-serif;letter-spacing:.16em;cursor:pointer;
+ transition:transform .25s,border-color .25s,background .25s,box-shadow .25s;
+}
+body[data-server="planet"] .sound-toggle:hover{transform:translateY(-2px);border-color:#b8ddff;background:#0b1d34;box-shadow:0 0 24px #2588ef30}
+.sound-bars{height:13px;display:flex;align-items:center;gap:2px}
+.sound-bars i{display:block;width:2px;height:5px;border-radius:2px;background:#70bdff;transition:height .2s}
+.sound-bars i:nth-child(2){height:10px}
+.sound-bars i:nth-child(3){height:7px}
+.sound-toggle[aria-pressed="true"] .sound-bars i{animation:soundBar .65s ease-in-out infinite alternate}
+.sound-toggle[aria-pressed="true"] .sound-bars i:nth-child(2){animation-delay:-.35s}
+.sound-toggle[aria-pressed="true"] .sound-bars i:nth-child(3){animation-delay:-.18s}
+@keyframes soundBar{from{height:3px}to{height:13px}}
+body[data-server="planet"] .hero{min-height:calc(88vh - 78px);padding-top:clamp(60px,8vw,106px);padding-bottom:clamp(58px,8vw,95px);gap:clamp(28px,5vw,68px)}
+body[data-server="planet"] .hero .eyebrow{border:1px solid #4da6ff55;background:linear-gradient(110deg,#2588ef16,#2588ef04);padding:10px 13px;color:#b8ddff!important;letter-spacing:.2em}
+body[data-server="planet"] h1{font-size:clamp(58px,8.5vw,112px);letter-spacing:-.095em;line-height:.84;text-shadow:0 14px 55px #000b}
+body[data-server="planet"] h1 span{background:linear-gradient(105deg,#f1f8ff 0%,#91caff 24%,#2787ee 56%,#d4ecff 78%,#4da6ff 100%)!important;background-size:220% 100%!important;background-clip:text!important;-webkit-background-clip:text!important;color:transparent!important}
+body[data-server="planet"] .lead{max-width:530px;color:#b2c4da!important;font-size:14px;line-height:1.9}
+body[data-server="planet"] .hero .buttons{gap:13px;margin-top:30px}
+body[data-server="planet"] .hero .btn{min-height:48px;padding-inline:22px;letter-spacing:.16em}
+body[data-server="planet"] .hero-photo{isolation:isolate;border-radius:5px;transform:translateZ(0)}
+body[data-server="planet"] .hero-photo:before{inset:-10px!important;border-radius:8px!important;background:linear-gradient(135deg,#4da6ff99,#2588ef12 48%,#b8ddff77)!important;filter:blur(19px)!important;opacity:.65!important}
+body[data-server="planet"] .hero-photo img{height:clamp(330px,41vw,500px)!important;border:1px solid #75bdff99!important;border-radius:4px!important;box-shadow:0 28px 85px #000c,0 0 32px #2588ef26!important;object-position:center!important}
+body[data-server="planet"] .photo-label{left:18px!important;bottom:18px!important;border:1px solid #75bdff85!important;border-radius:3px!important;background:#030a14ed!important;color:#d9edff!important;font-size:9px!important;letter-spacing:.2em!important}
+body[data-server="planet"] .event-date{border-radius:3px!important;border:1px solid #4da6ff75!important;border-left:3px solid #75bdff!important;background:linear-gradient(100deg,#0e2b4a,#071321)!important;box-shadow:0 12px 32px #0007,0 0 24px #2588ef16!important}
+body[data-server="planet"] .event-date span{color:#8bc8ff!important}
+body[data-server="planet"] .section{padding-top:clamp(58px,7vw,88px);padding-bottom:clamp(58px,7vw,88px)}
+body[data-server="planet"] .section-head{margin-bottom:34px!important}
+body[data-server="planet"] .section h2{font-size:clamp(38px,5.2vw,66px)!important;letter-spacing:-.085em!important}
+body[data-server="planet"] .section h2:after{height:2px!important;width:66px!important;background:linear-gradient(90deg,#4da6ff,#b8ddff,transparent)!important;box-shadow:0 0 18px #2588ef66!important}
+body[data-server="planet"] .eyebrow{color:#8bc8ff!important}
+body[data-server="planet"] .live-panel{border:1px solid #3b8bd0!important;border-radius:5px!important;background:linear-gradient(120deg,#0b1b2e,#050a12)!important;box-shadow:0 28px 75px #0009,0 0 38px #2588ef14!important}
+body[data-server="planet"] .live-art{min-height:320px!important;border:0!important;border-right:1px solid #3295ff55!important;border-radius:0!important;background:radial-gradient(ellipse at 50% 63%,#2588ef68 0,transparent 49%),radial-gradient(ellipse at 50% 5%,#8bc8ff1b 0,transparent 58%),linear-gradient(145deg,#102d4b,#040912)!important}
+body[data-server="planet"] .live-word{font-size:clamp(62px,8vw,106px)!important;letter-spacing:-.11em!important;color:#edf6ff!important}
+body[data-server="planet"] .live-copy{padding:clamp(28px,4vw,54px)!important}
+body[data-server="planet"] .live-copy h3{color:#e8f4ff!important;font-size:clamp(27px,3.3vw,42px)!important}
+body[data-server="planet"] .merch-card{border:1px solid #2c6eaa!important;border-radius:5px!important;background:linear-gradient(155deg,#0c1a2c,#050b14)!important;box-shadow:0 16px 42px #0009!important}
+body[data-server="planet"] .merch-card:hover{border-color:#8bc8ff!important;box-shadow:0 24px 58px #000b,0 0 30px #2588ef28!important}
+body[data-server="planet"] .merch-art{height:220px!important;background-image:linear-gradient(90deg,#4da6ff11 1px,transparent 1px),linear-gradient(#4da6ff11 1px,transparent 1px),radial-gradient(circle at 50% 50%,#2588ef42,transparent 60%),linear-gradient(145deg,#173454,#060c15)!important}
+body[data-server="planet"] .merch-body{padding:22px!important}
+body[data-server="planet"] .merch-body h3{font-size:18px!important;letter-spacing:-.04em}
+body[data-server="planet"] .ticket-wrap{max-width:850px!important}
+body[data-server="planet"] .ticket{
+ display:grid!important;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"eyebrow price" "title price" "desc button";
+ align-items:center;column-gap:34px;row-gap:6px;
+ max-width:850px;padding:34px 38px!important;
+ border:1px solid #5aa8ec!important;border-radius:5px!important;
+ background:radial-gradient(circle at 93% 8%,#2588ef38,transparent 42%),linear-gradient(120deg,#102944,#050b15 70%)!important;
+ box-shadow:0 28px 75px #000a,0 0 32px #2588ef19,inset 0 1px 0 #d9edff18!important;
+}
+body[data-server="planet"] .ticket .eyebrow{grid-area:eyebrow}
+body[data-server="planet"] .ticket h3{grid-area:title;font-size:clamp(24px,3vw,36px)!important;letter-spacing:-.07em;margin:8px 0!important}
+body[data-server="planet"] .ticket-price{grid-area:price;font-size:clamp(30px,4.2vw,52px)!important;text-align:right;line-height:1.05;white-space:nowrap}
+body[data-server="planet"] .ticket p{grid-area:desc;max-width:440px;margin:6px 0 0!important;color:#aec4dc!important}
+body[data-server="planet"] .ticket .btn{grid-area:button;width:auto!important;min-width:190px;margin:10px 0 0!important}
+body[data-server="planet"] .ticket:after{right:-55px;top:-62px;width:210px;height:210px;border-color:#70bdff35!important;box-shadow:0 0 0 18px #2588ef0c,0 0 0 40px #2588ef08!important}
+body[data-server="planet"] .faq-item{border-bottom:1px solid #2d679a!important}
+body[data-server="planet"] footer{border-top:1px solid #3295ff70!important;background:#030811!important}
+body[data-server="planet"] .modal{background:#01050cee!important}
+body[data-server="planet"] .modal-box{border:1px solid #66b2f6!important;border-radius:5px!important;background:linear-gradient(145deg,#102944,#050b15)!important;box-shadow:0 25px 100px #000e,0 0 45px #2588ef24!important}
+body[data-server="planet"] .btn{border-radius:3px!important;font-weight:900!important;letter-spacing:.15em!important}
+body[data-server="planet"] .btn.secondary{border:1px solid #4da6ff72!important;background:linear-gradient(110deg,#0c1b2e,#07111e)!important;color:#d8eaff!important}
+body[data-server="planet"] .btn.secondary:hover{border-color:#b8ddff!important;background:#102d4b!important}
+
+/* High-quality motion: reveal, slow poster movement, blue light pulses. Transform/opacity only. */
+@keyframes n9HeroRise{from{opacity:0;transform:translate3d(0,24px,0) scale(.99)}to{opacity:1;transform:translate3d(0,0,0) scale(1)}}
+@keyframes n9PosterDrift{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(0,-7px,0) scale(1.012)}}
+@keyframes n9BluePulse{0%,100%{opacity:.48;transform:scale(.97)}50%{opacity:.9;transform:scale(1.035)}}
+@keyframes n9BeamSweep{0%,100%{opacity:.5;transform:rotate(28deg) translate3d(0,-2%,0)}50%{opacity:1;transform:rotate(28deg) translate3d(0,2%,0)}}
+@keyframes n9TextShine{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+body[data-server="planet"] .hero .event-date{animation:n9HeroRise .65s cubic-bezier(.16,1,.3,1) both!important}
+body[data-server="planet"] .hero .eyebrow{animation:n9HeroRise .7s .08s cubic-bezier(.16,1,.3,1) both!important}
+body[data-server="planet"] .hero h1{animation:n9HeroRise .85s .16s cubic-bezier(.16,1,.3,1) both!important}
+body[data-server="planet"] .hero .lead{animation:n9HeroRise .8s .25s cubic-bezier(.16,1,.3,1) both!important}
+body[data-server="planet"] .hero .buttons{animation:n9HeroRise .8s .34s cubic-bezier(.16,1,.3,1) both!important}
+body[data-server="planet"] .hero-photo{animation:n9HeroRise 1s .12s cubic-bezier(.16,1,.3,1) both!important}
+body[data-server="planet"] .hero-photo:before{animation:n9BluePulse 6s ease-in-out infinite!important}
+body[data-server="planet"] h1 span{background-size:220% 100%!important;animation:n9TextShine 8s ease-in-out infinite!important}
+body[data-server="planet"] #live .live-art:before{animation:n9BeamSweep 5.5s ease-in-out infinite!important}
+body[data-server="planet"] #live .live-art:after{animation:n9BeamSweep 6.5s ease-in-out -2.4s infinite!important}
+body[data-server="planet"] #live .live-word{animation:n9PosterDrift 6s ease-in-out infinite!important}
+body[data-server="planet"] .merch-card{transition:transform .38s cubic-bezier(.16,1,.3,1),border-color .3s,box-shadow .4s!important}
+body[data-server="planet"] .merch-card:hover{transform:translateY(-7px)!important}
+body[data-server="planet"] .ticket{transition:transform .4s cubic-bezier(.16,1,.3,1),box-shadow .4s!important}
+body[data-server="planet"] .ticket:hover{transform:translateY(-4px)!important;box-shadow:0 32px 85px #000b,0 0 38px #2588ef2b!important}
+body[data-server="planet"] .sound-toggle[aria-pressed="true"]{border-color:#9bd1ff;background:#0b2340;box-shadow:0 0 20px #2588ef33}
+
+/* Scroll reveals are progressive enhancement: content stays visible without JS/IO support. */
+body.motion-ready .reveal-item{opacity:0;transform:translate3d(0,22px,0);transition:opacity .72s cubic-bezier(.16,1,.3,1),transform .72s cubic-bezier(.16,1,.3,1);transition-delay:var(--reveal-delay,0ms)}
+body.motion-ready .reveal-item.is-visible{opacity:1;transform:translate3d(0,0,0)}
+@media(max-width:760px){
+ body[data-server="planet"] header{min-height:66px!important;gap:10px}
+ body[data-server="planet"] header nav{display:none!important}
+ body[data-server="planet"] .sound-toggle{padding:9px 10px}
+ body[data-server="planet"] .ticket{grid-template-columns:1fr!important;grid-template-areas:"eyebrow" "title" "price" "desc" "button"!important;padding:25px!important;row-gap:9px!important}
+ body[data-server="planet"] .ticket-price{text-align:left!important;white-space:normal!important}
+ body[data-server="planet"] .ticket .btn{width:100%!important}
+ body[data-server="planet"] .live-art{min-height:240px!important;border-right:0!important;border-bottom:1px solid #3295ff55!important}
+}
+@media(prefers-reduced-motion:reduce){
+ body[data-server="planet"] .hero .event-date,body[data-server="planet"] .hero .eyebrow,body[data-server="planet"] .hero h1,body[data-server="planet"] .hero .lead,body[data-server="planet"] .hero .buttons,body[data-server="planet"] .hero-photo,body[data-server="planet"] .hero-photo:before,body[data-server="planet"] h1 span,body[data-server="planet"] #live .live-art:before,body[data-server="planet"] #live .live-art:after,body[data-server="planet"] #live .live-word{animation:none!important}
+ body.motion-ready .reveal-item{opacity:1!important;transform:none!important;transition:none!important}
+}
+
 </style></head>
 <body data-server="planet">
 
-<header class="wrap"><a class="logo" href="#">NINE <b>ANGEL</b></a><nav><a href="#live">LIVE</a><a href="#merch">МЕРЧ</a><a href="#tickets">БИЛЕТ</a><a href="#faq">FAQ</a></nav></header>
+<header class="wrap"><a class="logo" href="#">NINE <b>ANGEL</b></a><nav><a href="#live">LIVE</a><a href="#merch">МЕРЧ</a><a href="#tickets">БИЛЕТЫ</a><a href="#faq">FAQ</a></nav><button class="sound-toggle" id="soundToggle" type="button" onclick="toggleSound()" aria-pressed="false"><span class="sound-bars"><i></i><i></i><i></i></span><span id="soundLabel">SOUND OFF</span></button></header>
 <main>
 <section class="hero wrap"><div><div class="event-date"><span>БЛИЖАЙШИЕ ВЫХОДНЫЕ</span><strong>СУББОТА · 12 ДЕКАБРЯ <i>—</i> ВОСКРЕСЕНЬЕ · 13 ДЕКАБРЯ 2026</strong></div><div class="eyebrow">MINECRAFT LIVE EVENT · NINEVERSE</div><h1>ENTER THE<br><span>NINEVERSE.</span></h1><p class="lead planet-only">KAI ANGEL × 9MICE — музыкальное событие в Minecraft на сервере «Третья планета». Для покупки напиши организатору в Discord.</p><p class="lead delta-only">KAI ANGEL × 9MICE — музыкальное событие в Minecraft на сервере DeltaMine. Оплата через сайт сервера в кошелёк «Банк».</p><div class="buttons"><a class="btn primary" href="#tickets">КУПИТЬ БИЛЕТ ↗</a><a class="btn secondary" href="#live">О ПРОГРАММЕ</a></div></div><div class="hero-photo"><img src="https://media.discordapp.net/attachments/1578406586097999882/1578421919240429658/image.png?ex=6b176f37&is=6b161db7&hm=ea17bf71faeb678267378a31abd62b8f0a49cc096a70741012c6991d024fbc0b&format=webp&quality=lossless" alt="Minecraft concert stage on DeltaMine"><div class="photo-label"><span class="planet-only">ТРЕТЬЯ ПЛАНЕТА · LIVE STAGE</span><span class="delta-only">DELTAMINE · LIVE STAGE</span></div></div></section>
 <section class="section wrap" id="live"><div class="section-head"><div><div class="eyebrow">LIVE PERFORMANCE</div><h2>ЖИВОЕ ПЕНИЕ.</h2></div><div><p class="copy">Часть концерта прозвучит живым голосом — прямо во время встречи в Minecraft.</p><button class="btn primary" onclick="document.getElementById('liveInfo').classList.add('open')">ПОДРОБНЕЕ ↗</button></div></div><div class="live-panel"><div class="live-art"><div class="live-word">LIVE<br><b>VOICE</b></div><div class="mic"></div></div><div class="live-copy"><div class="eyebrow">ONE NIGHT · ONE WORLD</div><h3>ГОЛОС. СЦЕНА.<br>ОДИН ОБЩИЙ МОМЕНТ.</h3><p class="copy planet-only">Музыкальное выступление на виртуальной сцене «Третьей планеты». Присоединяйся к игрокам и стань частью концерта.</p><p class="copy delta-only">Музыкальное выступление на виртуальной сцене DeltaMine. Присоединяйся к игрокам и стань частью концерта.</p></div></div></section>
@@ -1011,7 +1127,7 @@ body[data-server="planet"] .scroll-progress{background:linear-gradient(90deg,#17
 <article class="merch-card"><div class="merch-art"><div class="voxel-head mice"><div class="side"></div><div class="face"></div><div class="hair"></div><i class="eye left"></i><i class="eye right"></i><i class="mouth"></i></div><small>9MICE / HEAD</small></div><div class="merch-body"><h3>Голова 9MICE</h3><p>Коллекционная голова в стиле NINE ANGEL.</p><div class="merch-bottom"><strong><span class="planet-only">10 алмазов / 7 AR</span><span class="delta-only">10 AR</span></strong><button class="btn secondary" onclick="openOrder('Голова 9MICE',10,7)">КУПИТЬ</button></div></div></article>
 <article class="merch-card"><div class="merch-art"><svg class="signature-art" viewBox="0 0 260 130" role="img" aria-label="Графическая подпись"><path d="M18 90 L53 35 L45 93 L92 38 L76 95 Q91 69 110 67 Q126 65 112 88 Q99 110 125 89 L157 45 L141 95 Q165 68 180 73 Q193 80 174 95 Q163 108 191 88 L225 48" fill="none" stroke="#4da6ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 111 Q115 120 239 105" fill="none" stroke="#4da6ff" stroke-width="2" opacity=".65"/></svg><small>NINE ANGEL / SIGNATURE</small></div><div class="merch-body"><h3>Роспись</h3><p>Особая подпись / автограф в рамках игрового мерча.</p><div class="merch-bottom"><strong><span class="planet-only">8 алмазов / 5 AR</span><span class="delta-only">8 AR</span></strong><button class="btn secondary" onclick="openOrder('Роспись',8,5)">КУПИТЬ</button></div></div></article>
 </div></section>
-<section class="section wrap" id="tickets"><div class="section-head"><div><div class="eyebrow">ONE PASS · ONE NIGHT</div><h2>БИЛЕТ НА КОНЦЕРТ.</h2></div><p class="copy">Один билет — доступ ко всей программе события.</p></div><div class="ticket-wrap"><article class="ticket"><div class="eyebrow">ALL ACCESS</div><h3>NINE ANGEL PASS</h3><div class="ticket-price"><span class="planet-only">16 алмазов / 12 AR</span><span class="delta-only">16 AR</span></div><p>Доступ к концерту, музыкальной программе и общей встрече игроков.</p><button class="btn primary" onclick="openOrder('Билет NINE ANGEL PASS',16,12)">КУПИТЬ БИЛЕТ ↗</button></article></div></section>
+<section class="section wrap" id="tickets"><div class="section-head"><div><div class="eyebrow">ONE PASS · ONE NIGHT</div><h2>БИЛЕТ НА КОНЦЕРТ.</h2></div><p class="copy">Один билет — доступ ко всей программе события.</p></div><div class="ticket-wrap"><article class="ticket"><div class="eyebrow">THIRD PLANET · LIVE ACCESS</div><h3>NINE ANGEL PASS</h3><div class="ticket-price"><span class="planet-only">16 алмазов / 12 AR</span><span class="delta-only">16 AR</span></div><p>Доступ к концерту, музыкальной программе и общей встрече игроков.</p><button class="btn primary" onclick="openOrder('Билет NINE ANGEL PASS',16,12)">КУПИТЬ БИЛЕТ ↗</button></article></div></section>
 <section class="section wrap" id="faq"><div class="faq"><div><div class="eyebrow">GOOD TO KNOW</div><h2>ВОПРОСЫ<br>И ОТВЕТЫ.</h2></div><div><div class="faq-item"><b>Где пройдёт концерт?</b><p class="planet-only">Концерт пройдёт на сервере «Третья планета». Инструкции по входу и точка сбора будут опубликованы отдельно.</p><p class="delta-only">Концерт пройдёт на сервере DeltaMine. Инструкции по входу и точка сбора будут опубликованы отдельно.</p></div><div class="faq-item"><b>Когда состоится событие?</b><p>Событие запланировано на субботу, 12 декабря, и воскресенье, 13 декабря 2026 года. Время начала организаторы объявят отдельно.</p></div><div class="faq-item"><b>Как оплатить покупку?</b><p class="planet-only">Напиши в личные сообщения Discord пользователю 9mice_viperr. Билет — 16 алмазов или 12 AR; головы — 10 алмазов или 7 AR; роспись — 8 алмазов или 5 AR.</p><p class="delta-only">Переведи стоимость покупки через сайт DeltaMine на кошелёк «Банк». Билет стоит 16 AR, стоимость мерча указана в карточках.</p></div></div></div></section>
 </main><footer><div class="wrap"><span class="logo">NINE <b>ANGEL</b></span><span>KAI ANGEL × 9MICE</span><span class="planet-only">MINECRAFT CONCERT · ТРЕТЬЯ ПЛАНЕТА</span><span class="delta-only">MINECRAFT CONCERT · DELTAMINE</span></div></footer>
 <div class="modal" id="liveInfo" role="dialog" aria-modal="true"><div class="modal-box"><button class="close" onclick="closeModal('liveInfo')">×</button><div class="eyebrow">LIVE VOCALS / IMPORTANT</div><h3>ЧТО БУДЕТ ЗВУЧАТЬ ВЖИВУЮ?</h3><p>Только часть программы будет исполнена настоящим голосом вживую. Остальная музыкальная часть может быть представлена заранее подготовленными аудиофрагментами и игровыми эффектами. Точный список живых выступлений будет объявлен отдельно.</p><button class="btn primary" onclick="closeModal('liveInfo')">ПОНЯТНО</button></div></div>
@@ -1022,11 +1138,65 @@ body[data-server="planet"] .scroll-progress{background:linear-gradient(90deg,#17
 <p id="copyFeedback" class="copy" aria-live="polite"></p>
 </div></div>
 <script>
+
 let activeServer='planet';
-function openOrder(name,price,planetAR){document.getElementById('orderTitle').textContent='ОФОРМЛЕНИЕ ПОКУПКИ';document.getElementById('orderItem').textContent='Ты выбрал: '+name;document.getElementById('orderPrice').textContent=activeServer==='planet'?(planetAR+' AR или '+(name==='Роспись'?'8':(name==='Билет NINE ANGEL PASS'?'16':'10'))+' алмазов'):(price+' AR');document.getElementById('copyFeedback').textContent='';document.getElementById('orderModal').classList.add('open');document.body.style.overflow='hidden'}
+let uiSoundEnabled=false;
+let uiAudioContext=null;
+function playUiSound(kind='click'){
+  if(!uiSoundEnabled)return;
+  try{
+    const Ctx=window.AudioContext||window.webkitAudioContext;
+    if(!Ctx)return;
+    if(!uiAudioContext)uiAudioContext=new Ctx();
+    if(uiAudioContext.state==='suspended')uiAudioContext.resume();
+    const now=uiAudioContext.currentTime;
+    const tones=kind==='open'?[660,880]:kind==='close'?[440,330]:kind==='on'?[523,784]:[520,680];
+    tones.forEach((freq,index)=>{
+      const osc=uiAudioContext.createOscillator();
+      const gain=uiAudioContext.createGain();
+      const start=now+index*.045;
+      osc.type='sine';
+      osc.frequency.setValueAtTime(freq,start);
+      osc.frequency.exponentialRampToValueAtTime(freq*(kind==='close'?.72:1.16),start+.09);
+      gain.gain.setValueAtTime(.0001,start);
+      gain.gain.exponentialRampToValueAtTime(kind==='on'?.035:.018,start+.012);
+      gain.gain.exponentialRampToValueAtTime(.0001,start+.14);
+      osc.connect(gain);gain.connect(uiAudioContext.destination);
+      osc.start(start);osc.stop(start+.15);
+    });
+  }catch(e){}
+}
+function toggleSound(){
+  uiSoundEnabled=!uiSoundEnabled;
+  const button=document.getElementById('soundToggle');
+  const label=document.getElementById('soundLabel');
+  button.setAttribute('aria-pressed',String(uiSoundEnabled));
+  label.textContent=uiSoundEnabled?'SOUND ON':'SOUND OFF';
+  if(uiSoundEnabled)playUiSound('on');
+}
+function openOrder(name,price,planetAR){playUiSound('open');document.getElementById('orderTitle').textContent='ОФОРМЛЕНИЕ ПОКУПКИ';document.getElementById('orderItem').textContent='Ты выбрал: '+name;document.getElementById('orderPrice').textContent=activeServer==='planet'?(planetAR+' AR или '+(name==='Роспись'?'8':(name==='Билет NINE ANGEL PASS'?'16':'10'))+' алмазов'):(price+' AR');document.getElementById('copyFeedback').textContent='';document.getElementById('orderModal').classList.add('open');document.body.style.overflow='hidden'}
 function copyDiscord(){const name='9mice_viperr';if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(name).then(()=>{document.getElementById('copyFeedback').textContent='Ник Discord скопирован.'}).catch(()=>{document.getElementById('copyFeedback').textContent='Найди в Discord пользователя 9mice_viperr.'})}else{document.getElementById('copyFeedback').textContent='Найди в Discord пользователя 9mice_viperr.'}}
-function closeModal(id){document.getElementById(id).classList.remove('open');document.body.style.overflow=''}
+function closeModal(id){playUiSound('close');document.getElementById(id).classList.remove('open');document.body.style.overflow=''}
 document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)closeModal(m.id)}));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelectorAll('.modal.open').forEach(m=>closeModal(m.id));}});
+document.querySelectorAll('.btn').forEach(b=>b.addEventListener('click',()=>playUiSound('click')));
+
+// Reveal effects only after the browser confirms IntersectionObserver support.
+if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  try{
+    const revealTargets=document.querySelectorAll('.hero-photo,.section-head,.live-panel,.merch-card,.ticket,.faq-item');
+    const observer=new IntersectionObserver((entries,obs)=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){entry.target.classList.add('is-visible');obs.unobserve(entry.target);}
+      });
+    },{threshold:.12,rootMargin:'0px 0px -36px 0px'});
+    revealTargets.forEach((el,i)=>{
+      el.classList.add('reveal-item');
+      el.style.setProperty('--reveal-delay',(i%3)*75+'ms');
+      observer.observe(el);
+    });
+    document.body.classList.add('motion-ready');
+  }catch(e){}
+}
 
 </script></body></html>
