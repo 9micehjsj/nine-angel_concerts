@@ -1457,6 +1457,30 @@ body[data-server="planet"] .n9-sound-toggle[aria-pressed="true"]{border-color:#b
 @media(max-width:760px){body[data-server="planet"] .hero{min-height:auto;padding-top:48px}body[data-server="planet"] .hero-photo img{height:clamp(245px,70vw,380px)}body[data-server="planet"] .live-art{min-height:245px!important}body[data-server="planet"] .n9-world-mark{display:none}body[data-server="planet"] .n9-sound-toggle{right:12px;bottom:12px;padding:11px 12px}}
 @media(prefers-reduced-motion:reduce){body[data-server="planet"] .n9-sound-toggle[aria-pressed="true"] .n9-sound-icon i{animation:none!important}}
 
+
+/* HERO COVER SCALE REFINEMENT — smaller opening artwork */
+.hero-photo{
+ width:clamp(220px,32vw,390px)!important;
+ max-width:390px!important;
+ min-width:0!important;
+ justify-self:center!important;
+ margin-inline:auto!important;
+}
+.hero-photo img{
+ width:100%!important;
+ height:auto!important;
+ aspect-ratio:1/1!important;
+ max-height:none!important;
+ object-fit:cover!important;
+}
+@media(max-width:760px){
+ .hero-photo{width:min(72vw,290px)!important;max-width:290px!important}
+ .hero-photo img{width:100%!important;height:auto!important;aspect-ratio:1/1!important}
+}
+@media(max-width:420px){
+ .hero-photo{width:min(68vw,250px)!important;max-width:250px!important}
+}
+
 </style></head>
 <body data-server="planet">
 
