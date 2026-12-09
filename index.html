@@ -1133,9 +1133,10 @@ body.motion-ready .reveal-item.is-visible{opacity:1;transform:translate3d(0,0,0)
 @media(prefers-reduced-motion:reduce){.garland-bulb{animation-duration:2.8s!important}.snowflake{animation-duration:18s!important}}
 
 
-/* WINTER FX V2 — elegant festoon + visible snowfall */
-.xmas-world{position:fixed!important;inset:0!important;z-index:999!important;display:block!important;pointer-events:none!important;overflow:visible!important}
-.xmas-garland{position:fixed!important;z-index:1001!important;top:0!important;left:0!important;width:100%!important;height:112px!important;padding:0!important;display:block!important;pointer-events:none!important;opacity:1!important;filter:drop-shadow(0 3px 8px #000b)!important}
+/* WINTER FX V3 — compact, unobtrusive decorations */
+.xmas-world{position:fixed!important;inset:0!important;z-index:25!important;pointer-events:none!important;overflow:visible!important;display:none!important}
+body[data-theme="winter"] .xmas-world{display:block!important}
+.xmas-garland{position:fixed!important;z-index:1!important;top:0!important;left:0!important;width:100%!important;height:43px!important;padding:0!important;display:block!important;pointer-events:none!important;opacity:1!important;filter:drop-shadow(0 2px 5px #0009)!important}
 .xmas-garland:before{content:none!important}
 .garland-wire{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .garland-wire path{fill:none;stroke:#9db6c8;stroke-width:2.4;stroke-linecap:round;filter:drop-shadow(0 1px 3px #000)}
@@ -1144,10 +1145,37 @@ body.motion-ready .reveal-item.is-visible{opacity:1;transform:translate3d(0,0,0)
 .garland-bulb:before{content:""!important;position:absolute!important;top:-6px!important;left:3px!important;width:5px!important;height:6px!important;border-radius:2px 2px 0 0!important;background:linear-gradient(90deg,#657789,#f4fbff,#657789)!important}
 .garland-bulb:after{content:""!important;position:absolute!important;top:2px!important;left:3px!important;width:3px!important;height:6px!important;border-radius:50%!important;background:#fff!important;opacity:.8!important;filter:blur(.5px)!important}
 @keyframes garlandGlow{0%,100%{opacity:.68;filter:brightness(.85);transform:scale(.92)}45%{opacity:1;filter:brightness(1.7);transform:scale(1.12)}70%{opacity:.9;filter:brightness(1.25)}}
-.snow-field{position:fixed!important;inset:0!important;z-index:1000!important;display:block!important;overflow:hidden!important;pointer-events:none!important}
-.snowflake{position:absolute!important;top:-40px!important;z-index:1002!important;display:grid!important;place-items:center!important;min-width:28px!important;min-height:28px!important;padding:0!important;border:0!important;background:transparent!important;color:#f4fbff!important;font-family:Arial,sans-serif!important;font-weight:400!important;line-height:1!important;pointer-events:auto!important;cursor:pointer!important;text-shadow:0 0 5px #fff,0 0 13px #9bdcff,0 0 24px #48aaff!important;opacity:var(--flake-opacity,.9)!important;animation:snowFall var(--fall-time,9s) linear forwards!important;will-change:transform!important}
+.snow-field{position:fixed!important;inset:0!important;z-index:2!important;display:block!important;overflow:hidden!important;pointer-events:none!important}
+.snowflake{position:absolute!important;top:-40px!important;z-index:3!important;display:grid!important;place-items:center!important;min-width:24px!important;min-height:24px!important;padding:0!important;border:0!important;background:transparent!important;color:#f4fbff!important;font-family:Arial,sans-serif!important;font-weight:400!important;line-height:1!important;pointer-events:auto!important;cursor:pointer!important;text-shadow:0 1px 3px #7896ad,0 0 7px #d9f3ff!important;opacity:var(--flake-opacity,.8)!important;animation:snowDrift var(--fall-time,11s) linear forwards!important;will-change:transform!important;filter:blur(var(--flake-blur,0px))!important}
+.snowflake:hover{filter:brightness(1.7) drop-shadow(0 0 8px #fff)!important}
+@keyframes snowDrift{0%{transform:translate3d(0,-5vh,0) rotate(0)}12%{opacity:var(--flake-opacity,.8)}25%{transform:translate3d(calc(var(--drift)*.25),25vh,0) rotate(75deg)}50%{transform:translate3d(calc(var(--drift)*-.18),52vh,0) rotate(170deg)}75%{transform:translate3d(calc(var(--drift)*.55),78vh,0) rotate(245deg)}100%{transform:translate3d(var(--drift),110vh,0) rotate(330deg);opacity:0}}
 .snow-burst{position:fixed!important;z-index:1003!important;pointer-events:none!important;color:#fff!important;text-shadow:0 0 10px #8bd5ff,0 0 22px #fff!important}
-@media(max-width:760px){.xmas-garland{height:82px!important}.garland-bulb{width:9px!important;height:13px!important}}
+@media(max-width:760px){.xmas-garland{height:36px!important}.garland-bulb{width:7px!important;height:10px!important}}
+
+/* DISPLAY SETTINGS — complete accessible modal + compact control */
+.settings-trigger{position:relative;z-index:2;display:inline-flex;align-items:center;gap:8px;padding:10px 13px;border:1px solid #4da6ff55;border-radius:999px;background:linear-gradient(135deg,#10223a,#0b111b);color:#d9ecff;font-size:10px;font-weight:900;letter-spacing:.1em;cursor:pointer;box-shadow:inset 0 1px #ffffff12,0 5px 18px #0005;transition:transform .25s,border-color .25s,box-shadow .25s}
+.settings-trigger:hover{transform:translateY(-2px);border-color:#8bcaff;box-shadow:0 0 22px #4da6ff28}
+.settings-trigger:active{transform:scale(.97)}
+.settings-trigger>span{white-space:nowrap}
+.settings-modal{position:fixed;inset:0;z-index:150;display:none;align-items:center;justify-content:center;padding:18px;background:#020711d9;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.settings-modal.open{display:flex;animation:settingsFade .22s ease-out}
+.settings-panel{position:relative;width:min(510px,100%);padding:30px;border:1px solid #6bbaff55;border-radius:18px;background:radial-gradient(ellipse at 100% 0%,#1d4b7838,transparent 45%),linear-gradient(145deg,#111d2b,#080d15);box-shadow:0 28px 100px #000d,0 0 50px #318bdb18;animation:settingsRise .32s cubic-bezier(.16,1,.3,1)}
+.settings-panel h3{margin:12px 0 6px;font-size:clamp(28px,6vw,38px);letter-spacing:-.07em}
+.settings-panel>p{margin:0 0 22px;color:#aabbd0;font-size:12px}
+.settings-close{position:absolute;right:15px;top:13px;width:36px;height:36px;border:1px solid #ffffff20;border-radius:50%;background:#ffffff08;color:#dcecff;font-size:23px;cursor:pointer;transition:background .2s,transform .2s}
+.settings-close:hover{background:#ffffff18;transform:rotate(90deg)}
+.theme-options{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.theme-option{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0;padding:12px;border:1px solid #ffffff1b;border-radius:12px;background:#ffffff06;color:#f4f8ff;text-align:left;cursor:pointer;transition:transform .25s,border-color .25s,background .25s,box-shadow .25s}
+.theme-option:hover{transform:translateY(-3px);border-color:#6bbaff88}
+.theme-option.active{border-color:#79c3ff;background:#4da6ff12;box-shadow:0 0 0 1px #4da6ff30,0 8px 26px #0005}
+.theme-option strong{font-size:13px}.theme-option small{color:#9eafc3;font-size:10px;line-height:1.5}
+.theme-preview{display:grid;place-items:center;width:100%;height:78px;border:1px solid #ffffff15;border-radius:8px;font-size:22px;font-weight:900;letter-spacing:.15em}
+.winter-preview{color:#dff4ff;background:radial-gradient(circle at 30% 30%,#ffffff44 0 2px,transparent 3px),radial-gradient(circle at 72% 60%,#9bdcff55 0 2px,transparent 3px),linear-gradient(135deg,#183a59,#0b1421)}
+.plain-preview{color:#8bcaff;background:linear-gradient(135deg,#17263a,#090e17)}
+.theme-status{margin:16px 0 4px;color:#a9c5df;font-size:11px}
+.settings-done{width:100%;margin-top:12px}
+@keyframes settingsFade{from{opacity:0}to{opacity:1}}@keyframes settingsRise{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+@media(max-width:480px){.settings-trigger{padding:9px 10px}.settings-trigger>span{font-size:9px}.settings-panel{padding:24px 18px}.theme-options{gap:8px}.theme-option{padding:9px}}
 </style></head>
 <body data-server="planet">
 
@@ -1195,13 +1223,13 @@ function playIceSound(){
   if(ctx.state!=='running')return;
   const now=ctx.currentTime;
   try{
-   const duration=.17;
+   const duration=.24;
    const buffer=ctx.createBuffer(1,Math.floor(ctx.sampleRate*duration),ctx.sampleRate);
    const data=buffer.getChannelData(0);
    for(let i=0;i<data.length;i++){const fade=1-i/data.length;data[i]=(Math.random()*2-1)*fade*fade}
    const source=ctx.createBufferSource(),filter=ctx.createBiquadFilter(),gain=ctx.createGain();
-   source.buffer=buffer;filter.type='highpass';filter.frequency.value=1050;filter.Q.value=.7;
-   gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(.105,now+.009);gain.gain.exponentialRampToValueAtTime(.0001,now+duration);
+   source.buffer=buffer;filter.type='highpass';filter.frequency.value=680+Math.random()*900;filter.Q.value=.55;
+   gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(.14,now+.009);gain.gain.exponentialRampToValueAtTime(.0001,now+duration);
    source.connect(filter);filter.connect(gain);gain.connect(ctx.destination);source.start(now);source.stop(now+duration);
    [1480,930].forEach((frequency,index)=>{
     const osc=ctx.createOscillator(),toneGain=ctx.createGain(),start=now+.018+index*.045;
@@ -1214,6 +1242,29 @@ function playIceSound(){
  if(ctx.state==='running')play();else ctx.resume().then(play).catch(()=>{});
 }
 document.addEventListener('pointerdown',()=>{ensureAudio()},{once:true,passive:true});
+function playButtonSound(){
+ const ctx=ensureAudio();if(!ctx)return;
+ const play=()=>{
+  if(ctx.state!=='running')return;
+  const now=ctx.currentTime;
+  try{
+   const osc=ctx.createOscillator(),gain=ctx.createGain(),filter=ctx.createBiquadFilter();
+   osc.type='sine';osc.frequency.setValueAtTime(620+Math.random()*180,now);osc.frequency.exponentialRampToValueAtTime(310+Math.random()*90,now+.075);
+   filter.type='lowpass';filter.frequency.value=2200;
+   gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(.045,now+.008);gain.gain.exponentialRampToValueAtTime(.0001,now+.105);
+   osc.connect(filter);filter.connect(gain);gain.connect(ctx.destination);osc.start(now);osc.stop(now+.11);
+   const overtone=ctx.createOscillator(),og=ctx.createGain();overtone.type='triangle';overtone.frequency.setValueAtTime(1120+Math.random()*220,now+.012);overtone.frequency.exponentialRampToValueAtTime(780,now+.09);
+   og.gain.setValueAtTime(.0001,now+.012);og.gain.exponentialRampToValueAtTime(.012,now+.02);og.gain.exponentialRampToValueAtTime(.0001,now+.1);
+   overtone.connect(og);og.connect(ctx.destination);overtone.start(now+.012);overtone.stop(now+.11);
+  }catch(error){}
+ };
+ if(ctx.state==='running')play();else ctx.resume().then(play).catch(()=>{});
+}
+document.addEventListener('click',event=>{
+ const control=event.target.closest('button,a,[role="button"]');
+ if(!control||control.classList.contains('snowflake')||control.disabled)return;
+ playButtonSound();
+},true);
 
 function openOrder(name,diamonds,ar){
  document.getElementById('orderTitle').textContent='ОФОРМЛЕНИЕ ПОКУПКИ';
@@ -1243,17 +1294,17 @@ function createGarland(){
  garland.replaceChildren();
  const ns='http://www.w3.org/2000/svg';
  const wire=document.createElementNS(ns,'svg');
- wire.setAttribute('class','garland-wire');wire.setAttribute('viewBox','0 0 1200 112');wire.setAttribute('preserveAspectRatio','none');
- const path=document.createElementNS(ns,'path');path.setAttribute('d','M-10 15 C 150 15 170 76 300 76 S 470 15 600 15 S 770 76 900 76 S 1070 15 1210 15');wire.appendChild(path);
- const highlight=document.createElementNS(ns,'path');highlight.setAttribute('d','M-10 13 C 150 13 170 74 300 74 S 470 13 600 13 S 770 74 900 74 S 1070 13 1210 13');wire.appendChild(highlight);
+ wire.setAttribute('class','garland-wire');wire.setAttribute('viewBox','0 0 1200 64');wire.setAttribute('preserveAspectRatio','none');
+ const path=document.createElementNS(ns,'path');path.setAttribute('d','M-10 8 C 150 8 170 37 300 37 S 470 8 600 8 S 770 37 900 37 S 1070 8 1210 8');wire.appendChild(path);
+ const highlight=document.createElementNS(ns,'path');highlight.setAttribute('d','M-10 6 C 150 6 170 35 300 35 S 470 6 600 6 S 770 35 900 35 S 1070 6 1210 6');wire.appendChild(highlight);
  garland.appendChild(wire);
  const colors=['#ff5268','#ffd166','#58c7ff','#b68cff','#61e6a8','#ff8bcb'];
  const count=Math.max(24,Math.min(48,Math.floor(window.innerWidth/28)));
  for(let i=0;i<count;i++){
   const x=5+i*(90/(count-1));
-  const y=15+61*(.5-.5*Math.cos((x/100)*Math.PI*4));
+  const y=8+29*(.5-.5*Math.cos((x/100)*Math.PI*4));
   const bulb=document.createElement('span');bulb.className='garland-bulb';
-  bulb.style.left=x+'%';bulb.style.top=(y+3)+'px';
+  bulb.style.left=x+'%';bulb.style.top=(y+2)+'px';
   bulb.style.setProperty('--delay',(-Math.random()*2.5)+'s');
   bulb.style.setProperty('--blink',(1.1+Math.random()*1.7)+'s');
   bulb.style.setProperty('--bulb',colors[i%colors.length]);
@@ -1265,12 +1316,17 @@ function createSnowflake(){
  if(!field||field.childElementCount>58)return;
  const flake=document.createElement('button');
  flake.type='button';flake.className='snowflake';flake.setAttribute('aria-label','Разбить снежинку');
- flake.textContent=['❄','✦','❅','❆','✧'][Math.floor(Math.random()*5)];
+ const kind=Math.random();
+ const glyphs=kind<.32?['❄','❅','❆','✳']:kind<.58?['✧','✦','✣']:kind<.78?['•','·','○']:['❉','❋','✼'];
+ flake.textContent=glyphs[Math.floor(Math.random()*glyphs.length)];
  flake.style.left=(Math.random()*100)+'%';
- flake.style.setProperty('--flake-size',(14+Math.random()*15)+'px');
- flake.style.setProperty('--flake-opacity',(0.72+Math.random()*.28).toFixed(2));
- flake.style.setProperty('--fall-time',(7+Math.random()*6)+'s');
- flake.style.setProperty('--drift',(-45+Math.random()*90)+'px');
+ flake.style.setProperty('--flake-size',(kind<.32?11+Math.random()*10:kind<.58?5+Math.random()*8:kind<.78?3+Math.random()*5:8+Math.random()*12)+'px');
+ flake.style.setProperty('--flake-opacity',(0.38+Math.random()*.58).toFixed(2));
+ flake.style.setProperty('--fall-time',(8+Math.random()*10)+'s');
+ flake.style.setProperty('--drift',(-95+Math.random()*190)+'px');
+ flake.style.setProperty('--flake-blur',(kind<.25?0:Math.random()*.8)+'px');
+ flake.style.fontWeight=kind<.5?'400':'300';
+ flake.style.transform='translateZ(0)';
  flake.addEventListener('click',event=>{
   event.preventDefault();event.stopPropagation();playIceSound();
   const rect=flake.getBoundingClientRect();
@@ -1297,6 +1353,7 @@ function makeSnow(){
 function setTheme(theme){
  const winter=theme==='winter';
  document.body.dataset.theme=winter?'winter':'plain';
+ const world=document.getElementById('xmasWorld');if(world)world.style.display=winter?'block':'none';
  try{localStorage.setItem('nineangel_theme_choice_v2',winter?'winter':'plain')}catch(e){}
  document.querySelectorAll('[data-theme-choice]').forEach(button=>button.classList.toggle('active',button.dataset.themeChoice===(winter?'winter':'plain')));
  const status=document.getElementById('themeStatus');
@@ -1307,7 +1364,7 @@ function openSettings(){document.getElementById('settingsModal').classList.add('
 function closeSettings(){document.getElementById('settingsModal').classList.remove('open');document.body.style.overflow=''}
 document.getElementById('settingsModal').addEventListener('click',event=>{if(event.target.id==='settingsModal')closeSettings()});
 createGarland();
-let savedTheme='winter';try{savedTheme=localStorage.getItem('nineangel_theme_choice_v2')||'winter'}catch(e){}
+let savedTheme='plain';try{savedTheme=localStorage.getItem('nineangel_theme_choice_v2')||'plain'}catch(e){}
 setTheme(savedTheme);
 
 if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){try{const targets=document.querySelectorAll('.hero-photo,.section-head,.live-panel,.merch-card,.ticket,.faq-item');const observer=new IntersectionObserver((entries,obs)=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');obs.unobserve(entry.target)}})},{threshold:.12,rootMargin:'0px 0px -36px 0px'});targets.forEach((el,i)=>{el.classList.add('reveal-item');el.style.setProperty('--reveal-delay',(i%3)*75+'ms');observer.observe(el)});document.body.classList.add('motion-ready')}catch(e){}}
