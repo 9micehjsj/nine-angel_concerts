@@ -1262,6 +1262,35 @@ footer{border-color:#6abaff26}
  .buttons .btn{flex:1 1 100%}
 }
 
+
+/* Force the album artwork into a true square frame on both server themes */
+body[data-server="planet"] .hero-photo,
+body[data-server="delta"] .hero-photo {
+  width: 100% !important;
+  aspect-ratio: 1 / 1 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+body[data-server="planet"] .hero-photo img,
+body[data-server="delta"] .hero-photo img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  object-fit: cover !important;
+  object-position: center !important;
+}
+@media (max-width: 760px) {
+  body[data-server="planet"] .hero-photo,
+  body[data-server="delta"] .hero-photo { aspect-ratio: 1 / 1 !important; }
+  body[data-server="planet"] .hero-photo img,
+  body[data-server="delta"] .hero-photo img { height: 100% !important; }
+}
+
 </style></head>
 <body data-server="planet">
 
