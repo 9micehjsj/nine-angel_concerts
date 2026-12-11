@@ -1556,12 +1556,58 @@ footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 /* HERO COVER SIZE REFINEMENT */
 .hero-photo{width:clamp(180px,26vw,300px)!important;max-width:300px!important;}
 @media(max-width:760px){.hero-photo{width:min(62vw,230px)!important;max-width:230px!important;}}
+
+/* THIRD PLANET — GOTHIC TOUR VISUAL */
+:root{--bg:#03070d;--surface:#080f1b;--surface2:#0b1727;--line:#287dce55;--acid:#38a5ff;--acid2:#b8e2ff;--white:#edf6ff;--muted:#8296aa}
+body{background:radial-gradient(ellipse at 50% 45%,#09264a 0,transparent 58%),#03070d;color:var(--white)}
+body:before{opacity:.09;background-image:linear-gradient(#45aaff0c 1px,transparent 1px),linear-gradient(90deg,#45aaff0c 1px,transparent 1px);background-size:70px 70px}
+header{height:76px;border-bottom:1px solid #287dce55}
+.logo{font-family:'UnifrakturCook',serif;font-size:34px;letter-spacing:0;color:#eaf6ff;text-shadow:0 0 18px #1688ff88}
+.logo b{color:var(--acid)}
+nav{font-family:'Unbounded',sans-serif;letter-spacing:.18em}
+.hero{min-height:calc(100vh - 76px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:25px;padding:105px 0 90px;background:radial-gradient(ellipse at 50% 65%,#1265b833,transparent 58%)}
+.hero>div:first-child{display:flex;flex-direction:column;align-items:center}
+.event-date{margin-bottom:20px!important;border-color:#329cff55!important;background:#07182a!important;color:#a8d9ff!important}
+.event-date span,.eyebrow{color:var(--acid)!important;letter-spacing:.42em!important}
+.hero .eyebrow{border:0!important;background:transparent!important}
+h1{font-family:'UnifrakturCook',serif!important;font-size:clamp(100px,22vw,300px)!important;line-height:.72!important;letter-spacing:-.025em!important;font-weight:700!important;margin:24px 0 18px!important;color:#edf6ff!important;text-shadow:0 0 28px #1688ff80,0 12px 55px #000!important;animation:gothicGlow 5s ease-in-out infinite!important}
+h1 span{background:linear-gradient(180deg,#fff 0%,#b7dfff 38%,#328fe0 70%,#dff2ff 100%)!important;background-clip:text!important;-webkit-background-clip:text!important;color:transparent!important}
+h1:before{content:attr(data-t);color:#1688ff!important;opacity:.16!important}
+h1:after{content:attr(data-t);color:#d7efff!important;opacity:.08!important}
+.hero-names{font-family:'Pirata One',serif;font-size:clamp(30px,5vw,62px);letter-spacing:.09em;color:#eaf5ff;margin:8px 0 12px;text-shadow:0 0 22px #1688ff66}
+.hero-names i{font-style:normal;color:var(--acid);padding:0 10px}
+.hero .lead{max-width:680px!important;text-align:center!important;font-size:13px!important;letter-spacing:.08em}
+.hero-photo{width:min(230px,48vw);margin:8px auto 0;order:2}
+.hero-photo:before{inset:-10px;filter:blur(24px);opacity:.7}
+.hero-photo img{height:auto!important;aspect-ratio:1/1;object-fit:cover;border-radius:2px!important;border:1px solid #4da6ff80!important;filter:saturate(.6) contrast(1.13) brightness(.83)!important;box-shadow:0 0 55px #167fe044!important}
+.hero .buttons{justify-content:center;margin-top:22px}
+.btn,.nav-cta{border-radius:0!important;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);text-transform:uppercase;letter-spacing:.2em}
+.btn.primary{background:linear-gradient(110deg,#0755a0,#48b4ff)!important;color:#020812!important;border-color:#54baff!important;box-shadow:0 0 28px #1688ff44!important}
+.btn.secondary,.nav-cta{border-color:#3a9fe9a0!important;background:#07182a!important;color:#c5e7ff!important}
+.planet-marquee{overflow:hidden;white-space:nowrap;border-block:1px solid #2689d455;background:#061426;padding:13px 0;color:#4daeff;font:26px 'Pirata One',serif;letter-spacing:.16em}
+.planet-marquee div{display:inline-block;min-width:max-content;animation:planetMarquee 28s linear infinite}
+.section h2,.signal-intro h2,.faq h2{font-family:'UnifrakturCook',serif!important;font-size:clamp(58px,9vw,112px)!important;letter-spacing:0!important;font-weight:700!important;text-shadow:0 0 28px #1688ff66!important}
+.section h2:after{background:linear-gradient(90deg,var(--acid),transparent)!important}
+.signal-kicker,.signal-overline,.signal-number{color:#55b6ff!important}
+.signal-card,.live-panel,.ticket,.merch-card,.faq-item{border-radius:0!important;border-color:#247fca55!important}
+.live-panel,.ticket,.merch-card{background:linear-gradient(145deg,#091b30,#050b13)!important}
+.live-art,.merch-art{background:radial-gradient(circle at 50% 50%,#167fe044,transparent 60%),linear-gradient(145deg,#0b2746,#050b13)!important}
+.live-word{font-family:'UnifrakturCook',serif!important;letter-spacing:0!important;text-shadow:0 0 35px #1688ff88!important}
+.live-word b,.ticket-price,.merch-bottom strong{color:var(--acid)!important}
+.merch-card:hover{border-color:#51b7ff!important;box-shadow:0 20px 60px #00152b!important}
+.modal-box{border-radius:0!important;border-color:#328fdc!important;background:linear-gradient(145deg,#0b1c30,#03070d)!important;box-shadow:0 0 70px #0879d844!important}
+.field input{border-radius:0!important}
+.warning{border-left-color:var(--acid)!important;background:#1688ff12!important}
+.server-switch,.server-gate{display:none!important}
+@keyframes planetMarquee{to{transform:translateX(-50%)}}
+@keyframes gothicGlow{50%{filter:drop-shadow(0 0 38px #1688ff99)}}
+@media(max-width:760px){.hero{padding:80px 0 65px;min-height:auto}.hero-photo{width:min(190px,52vw)}h1{font-size:clamp(88px,24vw,170px)!important}.hero-names{font-size:clamp(27px,7vw,42px)}.planet-marquee{font-size:22px}.event-date strong{font-size:9px!important;line-height:1.8}}
 </style></head>
 <body data-server="planet">
 
 <header class="wrap"><a class="logo" href="#">NINE <b>ANGEL</b></a><nav><a href="#live">LIVE</a><a href="#merch">МЕРЧ</a><a href="#tickets">БИЛЕТЫ</a><a href="#faq">FAQ</a></nav></header>
 <main>
-<section class="hero wrap"><div><div class="event-date"><span>БЛИЖАЙШИЕ ВЫХОДНЫЕ</span><strong>СУББОТА · 12 ДЕКАБРЯ <i>—</i> ВОСКРЕСЕНЬЕ · 13 ДЕКАБРЯ 2026</strong></div><div class="eyebrow">MINECRAFT LIVE EVENT · NINEVERSE</div><h1>ENTER THE<br><span>NINEVERSE.</span></h1><p class="lead planet-only">KAI ANGEL × 9MICE — музыкальное событие в Minecraft на сервере «Третья планета». Для покупки напиши организатору в Discord.</p><p class="lead delta-only">KAI ANGEL × 9MICE — музыкальное событие в Minecraft на сервере DeltaMine. Оплата через сайт сервера в кошелёк «Банк».</p><div class="buttons"><a class="btn primary" href="#tickets">КУПИТЬ БИЛЕТ ↗</a><a class="btn secondary" href="#live">О ПРОГРАММЕ</a></div></div><div class="hero-photo"><img src="https://coverartarchive.org/release/a0ca47b7-e05e-4633-9a2c-c9ccde54f377/46094273189.jpg" alt="Kai Angel — Shh… album cover" loading="eager" fetchpriority="high"></div></section>
+<section class="hero wrap"><div><div class="event-date"><span>† MINECRAFT LIVE EVENT †</span><strong>СУББОТА · 12 ДЕКАБРЯ <i>—</i> ВОСКРЕСЕНЬЕ · 13 ДЕКАБРЯ 2026</strong></div><div class="eyebrow">† THIRD PLANET · NINEVERSE †</div><h1 data-t="NINE ANGEL">NINE<br><span>ANGEL</span></h1><div class="hero-names">KAI ANGEL <i>✝</i> 9MICE</div><p class="lead planet-only">KAI ANGEL × 9MICE — музыкальное событие в Minecraft на сервере «Третья планета». Для покупки напиши организатору в Discord.</p><p class="lead delta-only">KAI ANGEL × 9MICE — музыкальное событие в Minecraft на сервере DeltaMine. Оплата через сайт сервера в кошелёк «Банк».</p><div class="buttons"><a class="btn primary" href="#tickets">КУПИТЬ БИЛЕТ ↗</a><a class="btn secondary" href="#live">О ПРОГРАММЕ</a></div></div><div class="hero-photo"><img src="https://coverartarchive.org/release/a0ca47b7-e05e-4633-9a2c-c9ccde54f377/46094273189.jpg" alt="Kai Angel — Shh… album cover" loading="eager" fetchpriority="high"></div></section>
 
 <section class="signal-section wrap" aria-labelledby="signal-title">
  <div class="signal-head"><span class="signal-kicker"><i></i> NINEVERSE TRANSMISSION / 009</span><span class="signal-code">KAI ANGEL × 9MICE</span></div>
