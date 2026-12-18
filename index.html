@@ -6,7 +6,7 @@
 <meta property="og:title" content="NINE ANGEL / ТРЕТЬЯ ПЛАНЕТА"><meta property="og:description" content="KAI ANGEL × 9MICE — NINEVERSE transmission на сервере «Третья планета»."><meta property="og:type" content="website">
 <title>NINE ANGEL — ТРЕТЬЯ ПЛАНЕТА / NINEVERSE</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#07090d;--panel:#0c1119;--panel2:#101824;--ink:#f1f5fb;--muted:#8793a4;--blue:#ff343a;--line:#492326;--mono:"IBM Plex Mono",monospace;--sans:"Manrope",Arial,sans-serif;--display:"Unbounded",Arial,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 82% 4%,#45171955,transparent 35%),linear-gradient(115deg,transparent 49.9%,#ff343a08 50%,transparent 50.1%);background-size:auto,100% 100%}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1240px,calc(100% - 64px));margin:auto}.mono,.eyebrow,.micro,.nav a,.btn,.price,.item-index{font-family:var(--mono)}.mono{letter-spacing:.08em}
@@ -161,6 +161,84 @@ h1 span,.section h2 em,.manifesto-big span,.price,.ticket-price{color:#b72b30}
 .past-status{color:#a8a19a}
 .next-status{color:#e6c6c2;border-color:#7d3032}
 @media(max-width:700px){.concert-grid{grid-template-columns:1fr}.concert-poster{aspect-ratio:1.3/1}.concert-info p{min-height:0}}
+
+/* FINAL VIPERR-inspired art direction: hard red, condensed type, analog glitch */
+:root{--bg:#070607;--panel:#100b0c;--panel2:#180d0e;--ink:#f2eee8;--muted:#a59b98;--line:#3a2021;--blue:#f01820;--sans:"Inter",Arial,sans-serif;--display:"Barlow Condensed",Impact,sans-serif;--mono:"IBM Plex Mono",monospace}
+html,body,body *{-webkit-user-select:none!important;user-select:none!important;-webkit-tap-highlight-color:transparent}
+::selection{background:transparent;color:inherit}
+body{background-color:#070607;background-image:radial-gradient(ellipse at 82% 18%,#8d101b25,transparent 36%),radial-gradient(ellipse at 8% 78%,#510b1120,transparent 38%)}
+body:before{z-index:8;opacity:.17;pointer-events:none;background:repeating-linear-gradient(0deg,#fff0 0px,#fff0 2px,#ffffff0a 3px,#fff0 4px);background-size:100% 4px;mask-image:linear-gradient(to bottom,black,transparent 90%)}
+body:after{content:"";position:fixed;inset:0;z-index:7;pointer-events:none;opacity:.10;background:linear-gradient(90deg,transparent 0 49.8%,#f01820 50%,transparent 50.2%);mix-blend-mode:screen}
+header{background:#080607ed;border-color:#3a2021}
+.brand,.brand-mark,.nav a,.header-code,.eyebrow,.section-no,.mono{font-family:var(--mono)}
+.brand{font-family:var(--display);font-size:23px;font-weight:900;letter-spacing:-.035em}
+.brand-mark{font-family:var(--display);font-size:17px;font-weight:900;color:#fff;border-color:#f01820;box-shadow:3px 3px 0 #f0182033}
+.nav a{font-size:10px;font-weight:600;letter-spacing:.13em;color:#c0b5b2}
+.nav a:hover{color:#ff343a;text-shadow:0 0 15px #f0182088}
+h1,.section h2,.manifesto-big,.live-info h3,.live-cell h3,.merch-body h3,.ticket-card h3,.concert-info h3,.faq-item b{font-family:var(--display);font-weight:900;text-transform:uppercase;letter-spacing:-.035em}
+h1{font-size:clamp(100px,15vw,194px);line-height:.76;letter-spacing:-.055em;font-weight:900;text-shadow:4px 0 #f0182022,-3px 0 #fff1}
+h1 span{position:relative;color:#f01820;text-shadow:0 0 28px #f0182055}
+h1 span:before,h1 span:after{content:"ANGEL";position:absolute;inset:0;pointer-events:none;opacity:0}
+h1 span:before{color:#fff;clip-path:inset(12% 0 66% 0);transform:translateX(-5px);animation:glitchA 4.8s steps(1,end) infinite}
+h1 span:after{color:#f01820;clip-path:inset(62% 0 13% 0);transform:translateX(5px);animation:glitchB 4.8s steps(1,end) infinite}
+@keyframes glitchA{0%,91%,94%,100%{opacity:0;transform:translateX(0)}92%{opacity:.9;transform:translateX(-7px)}93%{opacity:.6;transform:translateX(4px)}}
+@keyframes glitchB{0%,89%,94%,100%{opacity:0;transform:translateX(0)}90%{opacity:.9;transform:translateX(8px)}91%{opacity:.7;transform:translateX(-4px)}}
+.hero:after{font-family:var(--display);font-weight:900;color:#f0182009}
+.eyebrow,.section-no,.event-date,.hero-names,.poster-kicker,.poster-bottom,.concert-meta,.concert-status{font-family:var(--mono)}
+.lead,.section-desc,.manifesto-side,.live-info p,.concert-info p,.merch-body p,.ticket-card p,.ticket-aside p,.faq-item p{color:#b4aaa7}
+.btn{background:#f01820;color:#fff;border-color:#f01820;font-family:var(--mono);font-weight:700;box-shadow:0 0 22px #f0182024;transition:transform .22s,box-shadow .22s,filter .22s}
+.btn:hover{background:#ff3038;color:#fff;box-shadow:0 0 32px #f0182077;filter:contrast(1.1)}
+.btn.ghost{background:#10090a;color:#f2eee8;border-color:#754044}
+.btn.ghost:hover{background:#f01820;border-color:#f01820;color:#fff}
+.cover-frame{border-color:#a51a21;background:#10090a;box-shadow:14px 18px 0 #f0182015,0 30px 90px #000}
+.cover-frame:before{background:#f01820;color:#fff}
+.cover-frame img{filter:grayscale(.35) contrast(1.2) saturate(.75)}
+.marquee{background:#10090a;border-color:#3a2021}
+.marquee span{font-family:var(--mono);color:#c3b8b4}
+.marquee b,.section h2 em,.manifesto-big span,.price,.ticket-price{color:#f01820}
+.section{border-color:#3a2021}
+.concert-card,.merch-card,.ticket-aside,.live-feature{background:#100b0c;border-color:#392021}
+.concert-card:hover,.merch-card:hover{border-color:#f01820;box-shadow:0 12px 40px #f0182015}
+.concert-poster{filter:contrast(1.08)}
+.poster-past{background:linear-gradient(130deg,#4a090f,#0b0809 65%,#7d1018)}
+.poster-next{background:linear-gradient(130deg,#170b0d,#211012 55%,#5a0b12)}
+.poster-past strong,.poster-next strong{color:#f2eee8}
+.concert-poster i{background:#f01820;color:#fff}
+.concert-meta b,.next-status,.past-status{color:#ff454b}
+.concert-status{border-color:#653136}
+.venue-map{background:radial-gradient(ellipse at 50% 20%,#390b10 0,#10090a 66%);border-color:#7b252b}
+.zone{background:linear-gradient(140deg,#210d10,#10090a);border-color:#853037;color:#f2eee8}
+.zone:hover{background:linear-gradient(140deg,#4a0d14,#21090d);border-color:#ff343a;box-shadow:0 0 28px #f0182033}
+.zone-index,.zone b,.zone-vip .zone-index,.zone-vip b,.map-topline,.map-legend span,.map-note{color:#ff555b}
+.zone-vip,.zone-front{background:linear-gradient(135deg,#4b0d14,#21090d);border-color:#f01820}
+.stage{background:radial-gradient(ellipse at 50% 0,#6d1019,#21090d 74%);border-color:#f01820;box-shadow:inset 0 0 55px #f0182020,0 0 25px #f0182015}
+.stage span{color:#ff555b}
+.ticket-card{background:radial-gradient(ellipse at 90% 0,#4a0c13,#10090a 70%);border-color:#8e2029}
+.ticket-card:after{color:#f018200a}
+.modal{background:#050304e8}
+.modal-box{background:#100809;border-color:#f01820;box-shadow:0 30px 120px #000,0 0 50px #f0182020}
+.warning{background:#f0182010;border-left-color:#f01820}
+#scrollProgress{background:#f01820;box-shadow:0 0 14px #f01820}
+.hero-glow{background:#f0182030}
+.live-visual{background:radial-gradient(circle at center,#5a0d15 0,#21090d 48%,#080607 100%)}
+.live-visual:before,.live-visual:after{background:linear-gradient(90deg,transparent,#ff3038,transparent);box-shadow:0 0 30px #f01820}
+.live-stamp{font-family:var(--display);font-weight:900}
+.merch-art{background:radial-gradient(ellipse at 50% 50%,#3b0d12,#100809 70%)}
+.merch-art:before{border-color:#f0182033}
+.signature-art{filter:drop-shadow(0 0 14px #f0182066)}
+:focus-visible{outline:2px solid #ff555b!important;outline-offset:4px}
+button{touch-action:manipulation}
+button:active,.btn:active{transform:scale(.975)}
+.zone:after,.btn:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 35%,#ffffff18 50%,transparent 65%);transform:translateX(-130%);transition:transform .65s ease}
+.zone:hover:after,.btn:hover:after{transform:translateX(130%)}
+.btn{position:relative;overflow:hidden}
+.zone{isolation:isolate}
+.hero-copy,.cover-wrap,.concert-card,.merch-card{animation:riseIn .8s cubic-bezier(.16,1,.3,1) both}
+.cover-wrap{animation-delay:.12s}
+@keyframes riseIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:560px){h1{font-size:clamp(88px,21vw,130px)}}
+@media(prefers-reduced-motion:reduce){h1 span:before,h1 span:after,.hero-copy,.cover-wrap,.concert-card,.merch-card{animation:none!important}.zone:after,.btn:after{display:none}}
+
 </style>
 </head>
 <body><div id="scrollProgress" aria-hidden="true"></div>
