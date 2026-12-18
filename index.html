@@ -110,6 +110,18 @@ footer{border-top:1px solid #1c2a3a}
 @keyframes glow{from{transform:scale(.85);opacity:.45}to{transform:scale(1.18);opacity:.9}}
 @media(max-width:700px){.section{padding:82px 0}.map-front{grid-template-columns:1fr}.stage{grid-column:auto}.zone-front,.zone-rear{min-height:115px}.map-upper{padding:20px 0 16px}.map-legend{flex-direction:column;gap:12px}.hero{padding-top:64px}.hero-glow{width:230px;height:230px;right:0}}
 @media(prefers-reduced-motion:reduce){.hero-glow,.live-visual:before,.live-visual:after{animation:none}}
+
+/* Схема сцены: два отдельных боковых места */
+.map-front{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,1.35fr) minmax(0,1fr);grid-template-rows:minmax(180px,auto) auto;gap:14px;align-items:stretch}
+.map-front .stage{grid-column:2;grid-row:1;min-height:180px;align-self:stretch}
+.zone-side{grid-row:1;min-height:180px;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:18px 12px}
+.zone-side-left{grid-column:1}
+.zone-side-right{grid-column:3}
+.zone-side strong{font-family:var(--display);font-size:clamp(12px,1.3vw,17px);letter-spacing:-.07em}
+.zone-side small{line-height:1.5}
+.zone-side b{color:#a8d2ff;font-size:13px}
+.map-front .zone-front{grid-column:1/-1;grid-row:2;min-height:112px}
+@media(max-width:700px){.map-front{grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto}.map-front .stage{grid-column:1/-1;grid-row:1;min-height:145px}.zone-side{grid-row:2;min-height:135px}.zone-side-left{grid-column:1}.zone-side-right{grid-column:2}.map-front .zone-front{grid-column:1/-1;grid-row:3;min-height:110px}.zone-side strong{font-size:11px}}
 </style>
 </head>
 <body><div id="scrollProgress" aria-hidden="true"></div>
@@ -126,10 +138,13 @@ footer{border-top:1px solid #1c2a3a}
 </div></section>
 <section class="section wrap" id="tickets"><div class="section-head"><div><div class="section-no">04 / СХЕМА ПЛОЩАДКИ</div><h2>ТВОЁ<br><em>МЕСТО.</em></h2></div><p class="section-desc">Выбери место на схеме концертной площадки. Нажми на нужную зону, чтобы оформить билет.</p></div><div class="venue-map"><div class="map-topline"><span>ТРЕТЬЯ ПЛАНЕТА / АРЕНА NINEVERSE</span><span>СХЕМА ПЛОЩАДКИ · УСЛОВНО</span></div>
 <div class="map-upper"><button class="zone zone-vip" onclick="openOrder('VIP — верхняя площадка',32)"><span class="zone-index">03 / VIP</span><strong>VIP-ЗОНА</strong><small>Верхний уровень · лучший обзор</small><b>32 AR ↗</b></button></div>
-<div class="map-main"><div class="map-front"><div class="stage"><span>СЦЕНА / 009</span><strong>ГЛАВНАЯ<br>СЦЕНА</strong><small>KAI ANGEL × 9MICE</small></div>
-<button class="zone zone-front" onclick="openOrder('Обычный билет — перед сценой',16)"><span class="zone-index">01 / ПЕРЕДНИЙ СЕКТОР</span><strong>ПЕРЕД СЦЕНОЙ</strong><small>Обычный билет · ближе к выступлению</small><b>16 AR ↗</b></button>
-<button class="zone zone-rear" onclick="openOrder('Билет — задний сектор',24)"><span class="zone-index">02 / ЗАДНИЙ СЕКТОР</span><strong>ЗАДНИЙ СЕКТОР</strong><small>Больше пространства · вид на всю сцену</small><b>24 AR ↗</b></button></div></div>
-<div class="map-legend"><span><i class="legend-dot front-dot"></i>01 Обычный · перед сценой</span><span><i class="legend-dot side-dot"></i>02 Задний сектор</span><span><i class="legend-dot vip-dot"></i>03 VIP · верхний уровень</span></div><p class="map-note">Нажми на нужную зону, чтобы оформить билет через Discord.</p></div></section>
+<div class="map-main"><div class="map-front">
+<button class="zone zone-side zone-side-left" onclick="openOrder('Боковой билет — левая сторона сцены',24)"><span class="zone-index">01 / LEFT SIDE</span><strong>ЛЕВЫЙ БОКОВОЙ</strong><small>Сбоку от главной сцены</small><b>24 AR ↗</b></button>
+<div class="stage"><span>СЦЕНА / 009</span><strong>ГЛАВНАЯ<br>СЦЕНА</strong><small>KAI ANGEL × 9MICE</small></div>
+<button class="zone zone-side zone-side-right" onclick="openOrder('Боковой билет — правая сторона сцены',24)"><span class="zone-index">02 / RIGHT SIDE</span><strong>ПРАВЫЙ БОКОВОЙ</strong><small>Сбоку от главной сцены</small><b>24 AR ↗</b></button>
+<button class="zone zone-front" onclick="openOrder('Обычный билет — перед сценой',16)"><span class="zone-index">03 / FRONT</span><strong>ПЕРЕД СЦЕНОЙ</strong><small>Обычный билет · ближе к выступлению</small><b>16 AR ↗</b></button>
+</div></div>
+<div class="map-legend"><span><i class="legend-dot front-dot"></i>Обычный · перед сценой — 16 AR</span><span><i class="legend-dot side-dot"></i>Боковые места — 24 AR каждое</span><span><i class="legend-dot vip-dot"></i>VIP · верхний уровень — 32 AR</span></div><p class="map-note">Нажми на нужную зону, чтобы оформить билет через Discord.</p></div></section>
 <section class="section wrap" id="faq"><div class="faq-grid"><div><div class="section-no">05 / ИНФОРМАЦИЯ</div><h2>ВАЖНО<br><em>ЗНАТЬ.</em></h2></div><div><div class="faq-item"><b>Где пройдёт концерт?</b><p>Концерт пройдёт на сервере Minecraft «Третья планета». Инструкции по входу и место сбора будут опубликованы отдельно.</p></div><div class="faq-item"><b>Как оплатить покупку?</b><p>Напиши в личные сообщения Discord пользователю 9mice_viperr. Обычный билет — 16 AR; задний сектор — 24 AR; VIP — 32 AR. Головы — 10 AR; роспись — 8 AR.</p></div></div></div></section>
 </main>
 <footer><div class="wrap"><span>NINE ANGEL / NINEVERSE</span><span>KAI ANGEL × 9MICE</span><span>ТРЕТЬЯ ПЛАНЕТА · КОНЦЕРТ В MINECRAFT</span><span>© 2026</span></div></footer>
