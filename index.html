@@ -122,13 +122,65 @@ footer{border-top:1px solid #1c2a3a}
 .zone-side b{color:#a8d2ff;font-size:13px}
 .map-front .zone-front{grid-column:1/-1;grid-row:2;min-height:112px}
 @media(max-width:700px){.map-front{grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto}.map-front .stage{grid-column:1/-1;grid-row:1;min-height:145px}.zone-side{grid-row:2;min-height:135px}.zone-side-left{grid-column:1}.zone-side-right{grid-column:2}.map-front .zone-front{grid-column:1/-1;grid-row:3;min-height:110px}.zone-side strong{font-size:11px}}
+
+/* Афиша концертов: архив первого выступления и следующий анонс */
+:root{--bg:#090909;--ink:#eee9df;--muted:#a19d97;--blue:#a32429;--line:#34312e}
+body{background:#090909;background-image:radial-gradient(ellipse at 82% 18%,#45171930,transparent 36%)}
+body:before{display:none}
+header{background:#090909f2;border-bottom:1px solid #302d2a}
+.brand-mark{border-color:#a32429;color:#eee9df;box-shadow:none}
+.nav a{color:#aaa49c}
+.nav a:hover{color:#eee9df}
+.header-code,.eyebrow,.section-no,.zone-index,.map-topline{color:#bd7773}
+h1 span,.section h2 em,.manifesto-big span,.price,.ticket-price{color:#b72b30}
+.btn{background:#eee9df;border-color:#eee9df;color:#111;box-shadow:none}
+.btn:hover{background:#c9c1b6;box-shadow:none}
+.btn.ghost{background:transparent;color:#eee9df;border-color:#625b54}
+.btn.ghost:hover{border-color:#b72b30;color:#eee9df}
+.marquee{background:#111;border-color:#302d2a}
+.marquee span b{color:#b72b30}
+.section{border-color:#302d2a}
+.concert-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.concert-card{min-width:0;border:1px solid #3a3632;background:#101010;transition:border-color .25s,transform .25s}
+.concert-card:hover{transform:translateY(-4px);border-color:#a32429}
+.concert-poster{aspect-ratio:1.16/1;position:relative;overflow:hidden;padding:clamp(20px,3vw,34px);display:flex;flex-direction:column;justify-content:space-between;background:#171515}
+.concert-poster:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 70% 40%,#77716b44,transparent 42%),repeating-linear-gradient(135deg,transparent 0 17px,#ffffff08 18px 19px);mix-blend-mode:screen}
+.poster-past{background:linear-gradient(130deg,#240c0e,#0b0b0b 65%,#4a1114)}
+.poster-next{background:linear-gradient(130deg,#171717,#262321 55%,#350d10)}
+.poster-kicker,.poster-bottom{position:relative;z-index:1;font:9px var(--mono);letter-spacing:.18em;color:#d0c8bd}
+.concert-poster strong{position:relative;z-index:1;font:800 clamp(38px,6vw,76px)/.86 var(--display);letter-spacing:-.1em;color:#eee9df}
+.poster-past strong{color:#bd292e}
+.poster-next strong{color:#eee9df}
+.concert-poster i{position:absolute;z-index:2;right:18px;bottom:18px;font:700 9px var(--mono);font-style:normal;letter-spacing:.14em;padding:9px 11px;background:#a32429;color:#fff}
+.concert-info{padding:22px}
+.concert-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:9px var(--mono);letter-spacing:.12em;color:#a49c93}
+.concert-meta b{color:#a32429;font-weight:600}
+.concert-info h3{font:700 clamp(20px,2.4vw,30px)/1 var(--display);letter-spacing:-.07em;margin:23px 0 12px;color:#eee9df}
+.concert-info p{min-height:62px;color:#aaa39b;font-size:12px;line-height:1.75}
+.concert-status{display:inline-block;margin-top:12px;padding:10px 12px;border:1px solid #4b4540;font:9px var(--mono);letter-spacing:.12em}
+.past-status{color:#a8a19a}
+.next-status{color:#e6c6c2;border-color:#7d3032}
+@media(max-width:700px){.concert-grid{grid-template-columns:1fr}.concert-poster{aspect-ratio:1.3/1}.concert-info p{min-height:0}}
 </style>
 </head>
 <body><div id="scrollProgress" aria-hidden="true"></div>
-<header class="wrap"><a class="brand" href="#"><span class="brand-mark">N/A</span><span>NINE ANGEL<small>ТРЕТЬЯ ПЛАНЕТА / NINEVERSE</small></span></a><nav class="nav"><a href="#signal">СИГНАЛ</a><a href="#live">ВЫСТУПЛЕНИЕ</a><a href="#merch">МЕРЧ</a><a href="#tickets">БИЛЕТЫ</a></nav><span class="header-code">ПЕРЕДАЧА_009</span></header>
+<header class="wrap"><a class="brand" href="#"><span class="brand-mark">N/A</span><span>NINE ANGEL<small>ТРЕТЬЯ ПЛАНЕТА / NINEVERSE</small></span></a><nav class="nav"><a href="#signal">О СОБЫТИИ</a><a href="#concerts">КОНЦЕРТЫ</a><a href="#merch">МЕРЧ</a><a href="#tickets">БИЛЕТЫ</a></nav><span class="header-code">ПЕРЕДАЧА_009</span></header>
 <main>
 <section class="hero wrap"><div class="hero-glow" aria-hidden="true"></div><div class="hero-copy"><div class="event-date">КОНЦЕРТ В MINECRAFT<strong>ТРЕТЬЯ ПЛАНЕТА / NINEVERSE</strong></div><div class="eyebrow">ПЕРЕДАЧА NINEVERSE / 009</div><h1>NINE<span>ANGEL</span></h1><div class="hero-names">KAI ANGEL <span>×</span> 9MICE</div><p class="lead">Два дня. Одна частота. KAI ANGEL × 9MICE выходят на сцену внутри Minecraft. Это не просто концерт — это твоя точка входа в NINEVERSE.</p><div class="actions"><a class="btn" href="#tickets">ВЫБРАТЬ БИЛЕТ ↗</a><a class="btn ghost" href="#signal">О СОБЫТИИ</a></div></div><div class="cover-wrap"><div class="cover-frame"><img src="https://coverartarchive.org/release/a0ca47b7-e05e-4633-9a2c-c9ccde54f377/46094273189.jpg" alt="KAI ANGEL — Shh… cover" fetchpriority="high"><div class="cover-meta"><span>NINE ANGEL / ЖИВАЯ СЕРИЯ</span><strong>ТРЕТЬЯ ПЛАНЕТА</strong></div></div></div></section>
 <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>NINEVERSE <b>✳</b> KAI ANGEL <b>✳</b> 9MICE <b>✳</b> ТРЕТЬЯ ПЛАНЕТА <b>✳</b> КОНЦЕРТ NINE ANGEL <b>✳</b> NINEVERSE <b>✳</b> KAI ANGEL <b>✳</b> 9MICE <b>✳</b> ТРЕТЬЯ ПЛАНЕТА <b>✳</b></span><span>NINEVERSE <b>✳</b> KAI ANGEL <b>✳</b> 9MICE <b>✳</b> ТРЕТЬЯ ПЛАНЕТА <b>✳</b> КОНЦЕРТ NINE ANGEL <b>✳</b></span></div></div>
+<section class="section wrap" id="concerts">
+<div class="section-head"><div><div class="section-no">01 / АФИША</div><h2>БЛИЖАЙШИЕ<br><em>СОБЫТИЯ.</em></h2></div><p class="section-desc">История NINE ANGEL продолжается. Первый концерт уже состоялся — следующий анонсируем совсем скоро.</p></div>
+<div class="concert-grid">
+<article class="concert-card concert-past">
+<div class="concert-poster poster-past"><span class="poster-kicker">NINE ANGEL / LIVE 001</span><strong>ПЕРВЫЙ<br>КОНЦЕРТ</strong><span class="poster-bottom">KAI ANGEL × 9MICE</span><i>СОСТОЯЛСЯ</i></div>
+<div class="concert-info"><div class="concert-meta"><span>01 / ПЕРВОЕ ВЫСТУПЛЕНИЕ</span><b>ЗАВЕРШЕНО</b></div><h3>ПЕРВЫЙ КОНЦЕРТ</h3><p>Первое выступление NINE ANGEL на сервере «Третья планета» уже прошло. Спасибо всем, кто был частью этого события.</p><span class="concert-status past-status">● КОНЦЕРТ ПРОШЁЛ</span></div>
+</article>
+<article class="concert-card concert-next">
+<div class="concert-poster poster-next"><span class="poster-kicker">NINE ANGEL / LIVE 002</span><strong>НОВАЯ<br>ГЛАВА</strong><span class="poster-bottom">KAI ANGEL × 9MICE</span><i>COMING SOON</i></div>
+<div class="concert-info"><div class="concert-meta"><span>02 / СЛЕДУЮЩЕЕ ВЫСТУПЛЕНИЕ</span><b>СКОРО</b></div><h3>СЛЕДУЮЩИЙ КОНЦЕРТ</h3><p>Новая встреча уже готовится. Дата, программа и подробности появятся здесь после официального анонса.</p><span class="concert-status next-status">✳ АНОНС СКОРО</span></div>
+</article>
+</div>
+</section>
 <section class="section wrap" id="signal"><div class="section-head"><div><div class="section-no">01 / ПЕРЕДАЧА</div><h2>ЭТО БОЛЬШЕ,<br><em>ЧЕМ КОНЦЕРТ.</em></h2></div><p class="section-desc">NINEVERSE — точка встречи музыки и Minecraft. Здесь не смотрят со стороны: здесь становятся частью происходящего.</p></div><div class="manifesto"><div class="manifesto-big">Войди в частоту.<br>Почувствуй <span>момент.</span><br>Оставь свой след.</div><div class="manifesto-side"><b>О СОБЫТИИ / 009</b>Выступление KAI ANGEL × 9MICE на виртуальной сцене «Третьей планеты». Два дня музыки, игровая площадка и ограниченная коллекция мерча события.</div></div><div class="live-strip"><article class="live-cell"><span class="num">01 / ПРИХОД</span><h3>ВОЙТИ В МИР</h3><p>Подготовься к событию внутри Minecraft и приходи на сервер в дни концерта.</p></article><article class="live-cell"><span class="num">02 / МОМЕНТЫ</span><h3>ПОЙМАТЬ ВОЛНУ</h3><p>Музыка KAI ANGEL × 9MICE. Некоторые фрагменты прозвучат настоящим живым голосом.</p></article><article class="live-cell"><span class="num">03 / ТВОЙ СЛЕД</span><h3>ЗАБРАТЬ ЧАСТЬ</h3><p>Билет и коллекционный мерч NINE ANGEL — часть истории NINEVERSE.</p></article></div></section>
 <section class="section wrap" id="live"><div class="section-head"><div><div class="section-no">02 / ЖИВОЕ ВЫСТУПЛЕНИЕ</div><h2>ЖИВОЙ<br><em>ЗВУК.</em></h2></div><p class="section-desc">Часть программы прозвучит живым голосом — прямо во время встречи в Minecraft.</p></div><div class="live-feature"><div class="live-visual"><div class="live-stamp">ЖИВОЙ<span>/</span>ЗВУК</div></div><div class="live-info"><div class="eyebrow">ОДИН МИР / ОДНА ЧАСТОТА</div><h3>ОДИН ОБЩИЙ<br>МОМЕНТ.</h3><p>Выступление на виртуальной сцене «Третьей планеты». Присоединяйся к игрокам и стань частью концерта. Подробности программы появятся отдельно.</p></div></div></section>
 <section class="section wrap" id="merch"><div class="section-head"><div><div class="section-no">03 / КОЛЛЕКЦИЯ</div><h2>ВЕЩИ<br><em>СО СМЫСЛОМ.</em></h2></div><p class="section-desc">Коллекционные предметы NINE ANGEL. Оплата в AR.</p></div><div class="merch-grid">
@@ -145,7 +197,7 @@ footer{border-top:1px solid #1c2a3a}
 <button class="zone zone-front" onclick="openOrder('Обычный билет — перед сценой',16)"><span class="zone-index">03 / FRONT</span><strong>ПЕРЕД СЦЕНОЙ</strong><small>Обычный билет · ближе к выступлению</small><b>16 AR ↗</b></button>
 </div></div>
 <div class="map-legend"><span><i class="legend-dot front-dot"></i>Обычный · перед сценой — 16 AR</span><span><i class="legend-dot side-dot"></i>Боковые места — 24 AR каждое</span><span><i class="legend-dot vip-dot"></i>VIP · верхний уровень — 32 AR</span></div><p class="map-note">Нажми на нужную зону, чтобы оформить билет через Discord.</p></div></section>
-<section class="section wrap" id="faq"><div class="faq-grid"><div><div class="section-no">05 / ИНФОРМАЦИЯ</div><h2>ВАЖНО<br><em>ЗНАТЬ.</em></h2></div><div><div class="faq-item"><b>Где пройдёт концерт?</b><p>Концерт пройдёт на сервере Minecraft «Третья планета». Инструкции по входу и место сбора будут опубликованы отдельно.</p></div><div class="faq-item"><b>Как оплатить покупку?</b><p>Напиши в личные сообщения Discord пользователю 9mice_viperr. Обычный билет — 16 AR; задний сектор — 24 AR; VIP — 32 AR. Головы — 10 AR; роспись — 8 AR.</p></div></div></div></section>
+<section class="section wrap" id="faq"><div class="faq-grid"><div><div class="section-no">05 / ИНФОРМАЦИЯ</div><h2>ВАЖНО<br><em>ЗНАТЬ.</em></h2></div><div><div class="faq-item"><b>Где пройдёт концерт?</b><p>Концерт пройдёт на сервере Minecraft «Третья планета». Инструкции по входу и место сбора будут опубликованы отдельно.</p></div><div class="faq-item"><b>Как оплатить покупку?</b><p>Напиши в личные сообщения Discord пользователю 9mice_viperr. Обычный билет перед сценой — 16 AR; боковые места — 24 AR каждое; VIP — 32 AR. Головы — 10 AR; роспись — 8 AR.</p></div></div></div></section>
 </main>
 <footer><div class="wrap"><span>NINE ANGEL / NINEVERSE</span><span>KAI ANGEL × 9MICE</span><span>ТРЕТЬЯ ПЛАНЕТА · КОНЦЕРТ В MINECRAFT</span><span>© 2026</span></div></footer>
 <div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orderTitle"><div class="modal-box"><button class="close" onclick="closeModal()" aria-label="Закрыть">×</button><div class="eyebrow">NINE ANGEL / ОФОРМЛЕНИЕ</div><h3 id="orderTitle">ОФОРМЛЕНИЕ ПОКУПКИ</h3><p id="orderItem"></p><div class="total"><span>СТОИМОСТЬ</span><strong id="orderPrice"></strong></div><p>Чтобы оформить покупку, напиши мне в личные сообщения Discord:</p><div class="total"><span>DISCORD</span><strong>9mice_viperr</strong></div><p class="warning">Отправь название товара, сумму и свой игровой ник Minecraft. Я отвечу и объясню, как завершить покупку.</p><button class="btn" onclick="copyDiscord()">СКОПИРОВАТЬ НИК DISCORD</button><button class="btn ghost" onclick="closeModal()">ЗАКРЫТЬ</button><p id="copyFeedback" aria-live="polite"></p></div></div>
